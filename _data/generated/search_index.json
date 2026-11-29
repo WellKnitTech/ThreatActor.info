@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:50:14Z",
+  "generated_at": "2026-11-29T11:18:52Z",
   "actors": [
     {
       "kind": "actor",
@@ -15333,6 +15333,19 @@
       "permalink": "/dark-basin/",
       "description": "Dark Basin is a hack-for-hire group that has targeted thousands of individuals and hundreds of institutions on six continents. Targets include advocacy groups and journalists, elected and senior government officials, hedge funds, and multiple industries.\nDark Basin extensively tar",
       "country": "[\"India\"]",
+      "attck_techniques": [
+
+      ],
+      "targeted_sectors": [
+
+      ]
+    },
+    {
+      "kind": "actor",
+      "name": "DARK CARTOGRAPHER",
+      "permalink": "/dark-cartographer/",
+      "description": "DARK CARTOGRAPHER is using Discover-Tech’s infrastructure to exploit vulnerabilities across numerous mobile carriers to link device advertising IDs with phone numbers, mass-deanonymizing internet users. Notably, DARK CARTOGRAPHER’s infrastructure links to both a mercenary adtech v",
+      "country": null,
       "attck_techniques": [
 
       ],

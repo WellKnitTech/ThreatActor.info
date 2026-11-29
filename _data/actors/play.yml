@@ -22,7 +22,7 @@ sector_focus:
 - Technology
 first_seen: '2022'
 last_activity: '2025'
-last_updated: '2026-11-22'
+last_updated: '2026-11-29'
 risk_level: High
 confidence: high
 external_id: G1040
@@ -296,6 +296,9 @@ sources:
 - source: mitre-attack
   imported_at: '2026-11-22T10:36:39Z'
   dataset_url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
+- source: mitre-attack
+  imported_at: '2026-11-29T11:18:15Z'
+  dataset_url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
 provenance:
   misp_galaxy:
     meta_keys:
@@ -317,21 +320,21 @@ provenance:
     - 60f686d0-ae3d-5662-af32-119217dee2a7
     - 353be17b-d108-55e9-a0f1-2f4829183df0
     - fec32bbf-c4f8-499d-8e2a-743bcdd071e7
-    source_retrieved_at: '2026-11-22T10:36:51Z'
+    source_retrieved_at: '2026-11-29T11:18:22Z'
   mitre:
     attack_version: '20.1'
     attack_version_by_domain:
       enterprise: '20.1'
       ics: '20.1'
       mobile: '20.1'
-    relationships_imported_at: '2026-11-22T10:36:39Z'
+    relationships_imported_at: '2026-11-29T11:18:15Z'
     source_dataset_url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
     source_dataset_urls:
       enterprise: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
       ics: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack.json
       mobile: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack.json
     source_record_id: G1040
-    source_retrieved_at: '2026-11-22T10:36:39Z'
+    source_retrieved_at: '2026-11-29T11:18:15Z'
     stix_intrusion_set_id: intrusion-set--ecbf507f-6786-4121-a4cc-0fd6a8d3a29d
   ransomware_tool_matrix:
     community_reports:
@@ -366,7 +369,7 @@ provenance:
     - Tools/Offsec.md
     source_label: PLAY
     source_repository: https://github.com/BushidoUK/Ransomware-Tool-Matrix
-    source_retrieved_at: '2026-11-22T10:35:49Z'
+    source_retrieved_at: '2026-11-29T11:17:35Z'
     tools_by_category:
       Credential Theft:
       - HandleKatz
@@ -425,7 +428,7 @@ provenance:
     - Vulnerabilities/NetworkEdge.md
     source_label: PLAY
     source_repository: https://github.com/BushidoUK/Ransomware-Vulnerability-Matrix
-    source_retrieved_at: '2026-11-22T10:35:55Z'
+    source_retrieved_at: '2026-11-29T11:17:39Z'
     vulnerabilities_by_category:
       Microsoft Products:
       - vendor: MS Server Products
@@ -474,5 +477,5 @@ provenance:
   unit42_threat_actor_groups:
     source_name: Palo Alto Networks Unit 42 Threat Actor Groups
     source_dataset_url: https://unit42.paloaltonetworks.com/threat-actor-groups-tracked-by-palo-alto-networks-unit-42/
-    source_retrieved_at: '2026-11-22T10:36:26Z'
+    source_retrieved_at: '2026-11-29T11:18:04Z'
     source_record_id: Fiddling Scorpius
