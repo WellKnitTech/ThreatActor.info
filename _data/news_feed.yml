@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-29T09:50:08Z",
+  "updated": "2026-11-30T11:01:36Z",
   "window_days": 14,
   "display_items": 100,
-  "item_count_total": 977,
+  "item_count_total": 980,
   "item_count": 100,
   "retention": "additive_archive",
   "archive_dir": "data/news/archive",
@@ -24,7 +24,7 @@
     },
     {
       "month": "2026-11",
-      "item_count": 371,
+      "item_count": 374,
       "path": "data/news/archive/2026-11.json"
     }
   ],
@@ -57,256 +57,307 @@
     "BleepingComputer": {
       "ok": true,
       "items": 15,
-      "latency_ms": 674,
-      "fetch_ms": 141,
-      "parse_ms": 216,
+      "latency_ms": 568,
+      "fetch_ms": 202,
+      "parse_ms": 14,
       "url": "https://feeds.feedburner.com/BleepingComputer",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:02Z",
+      "last_success_at": "2026-11-30T10:59:06Z",
       "unhealthy": false
     },
     "The Hacker News": {
       "ok": true,
       "items": 15,
-      "latency_ms": 673,
-      "fetch_ms": 299,
-      "parse_ms": 360,
+      "latency_ms": 544,
+      "fetch_ms": 178,
+      "parse_ms": 348,
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:02Z",
+      "last_success_at": "2026-11-30T10:59:06Z",
       "unhealthy": false
     },
     "KrebsOnSecurity": {
       "ok": true,
       "items": 10,
-      "latency_ms": 661,
-      "fetch_ms": 222,
-      "parse_ms": 433,
+      "latency_ms": 543,
+      "fetch_ms": 218,
+      "parse_ms": 322,
       "url": "https://krebsonsecurity.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:02Z",
+      "last_success_at": "2026-11-30T10:59:06Z",
       "unhealthy": false
     },
     "DarkReading": {
       "ok": true,
       "items": 15,
-      "latency_ms": 1597,
-      "fetch_ms": 1587,
-      "parse_ms": 7,
+      "latency_ms": 551,
+      "fetch_ms": 489,
+      "parse_ms": 57,
       "url": "https://www.darkreading.com/rss.xml",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:03Z",
+      "last_success_at": "2026-11-30T10:59:06Z",
       "unhealthy": false
     },
     "SecurityWeek": {
       "ok": true,
       "items": 10,
-      "latency_ms": 643,
-      "fetch_ms": 148,
-      "parse_ms": 432,
+      "latency_ms": 522,
+      "fetch_ms": 104,
+      "parse_ms": 381,
       "url": "https://www.securityweek.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:02Z",
+      "last_success_at": "2026-11-30T10:59:06Z",
       "unhealthy": false
     },
     "The Record": {
       "ok": true,
       "items": 5,
-      "latency_ms": 656,
-      "fetch_ms": 207,
-      "parse_ms": 429,
+      "latency_ms": 527,
+      "fetch_ms": 138,
+      "parse_ms": 380,
       "url": "https://therecord.media/feed",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:02Z",
+      "last_success_at": "2026-11-30T10:59:06Z",
       "unhealthy": false
     },
     "CISA Advisories": {
       "ok": true,
       "items": 15,
-      "latency_ms": 95,
-      "fetch_ms": 69,
-      "parse_ms": 16,
+      "latency_ms": 90,
+      "fetch_ms": 66,
+      "parse_ms": 18,
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:02Z",
+      "last_success_at": "2026-11-30T10:59:06Z",
       "unhealthy": false
     },
     "Microsoft Security": {
       "ok": true,
       "items": 10,
-      "latency_ms": 106,
-      "fetch_ms": 95,
-      "parse_ms": 6,
+      "latency_ms": 115,
+      "fetch_ms": 91,
+      "parse_ms": 8,
       "url": "https://www.microsoft.com/en-us/security/blog/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:02Z",
+      "last_success_at": "2026-11-30T10:59:06Z",
       "unhealthy": false
     },
     "Cisco Talos": {
       "ok": true,
       "items": 15,
-      "latency_ms": 128,
-      "fetch_ms": 105,
-      "parse_ms": 12,
+      "latency_ms": 121,
+      "fetch_ms": 98,
+      "parse_ms": 15,
       "url": "https://blog.talosintelligence.com/rss/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:02Z",
+      "last_success_at": "2026-11-30T10:59:06Z",
       "unhealthy": false
     },
     "Securelist": {
       "ok": true,
       "items": 10,
-      "latency_ms": 1464,
-      "fetch_ms": 1449,
-      "parse_ms": 14,
+      "latency_ms": 1263,
+      "fetch_ms": 1246,
+      "parse_ms": 16,
       "url": "https://securelist.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:03Z",
+      "last_success_at": "2026-11-30T10:59:07Z",
       "unhealthy": false
     },
     "Malwarebytes": {
       "ok": true,
       "items": 15,
-      "latency_ms": 365,
-      "fetch_ms": 356,
-      "parse_ms": 8,
+      "latency_ms": 133,
+      "fetch_ms": 123,
+      "parse_ms": 9,
       "url": "https://www.malwarebytes.com/blog/feed",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:02Z",
+      "last_success_at": "2026-11-30T10:59:06Z",
       "unhealthy": false
     },
     "Unit 42": {
       "ok": true,
       "items": 15,
-      "latency_ms": 88,
-      "fetch_ms": 76,
-      "parse_ms": 11,
+      "latency_ms": 947,
+      "fetch_ms": 933,
+      "parse_ms": 13,
       "url": "https://unit42.paloaltonetworks.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:02Z",
+      "last_success_at": "2026-11-30T10:59:07Z",
       "unhealthy": false
     },
     "Palo Alto Networks": {
       "ok": true,
       "items": 10,
-      "latency_ms": 159,
-      "fetch_ms": 152,
-      "parse_ms": 7,
+      "latency_ms": 253,
+      "fetch_ms": 243,
+      "parse_ms": 9,
       "url": "https://blog.paloaltonetworks.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:02Z",
+      "last_success_at": "2026-11-30T10:59:06Z",
       "unhealthy": false
     },
     "Elastic Security": {
       "ok": true,
       "items": 15,
-      "latency_ms": 170,
-      "fetch_ms": 159,
-      "parse_ms": 10,
+      "latency_ms": 185,
+      "fetch_ms": 160,
+      "parse_ms": 24,
       "url": "https://www.elastic.co/security-labs/rss/feed.xml",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:02Z",
+      "last_success_at": "2026-11-30T10:59:06Z",
       "unhealthy": false
     },
     "Cloudflare": {
       "ok": true,
       "items": 15,
-      "latency_ms": 77,
-      "fetch_ms": 66,
-      "parse_ms": 11,
+      "latency_ms": 88,
+      "fetch_ms": 75,
+      "parse_ms": 14,
       "url": "https://blog.cloudflare.com/rss/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:02Z",
+      "last_success_at": "2026-11-30T10:59:06Z",
       "unhealthy": false
     },
     "Check Point": {
       "ok": true,
       "items": 10,
-      "latency_ms": 542,
-      "fetch_ms": 537,
+      "latency_ms": 212,
+      "fetch_ms": 207,
       "parse_ms": 5,
       "url": "https://blog.checkpoint.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:03Z",
+      "last_success_at": "2026-11-30T10:59:06Z",
       "unhealthy": false
     },
     "SentinelOne": {
       "ok": true,
       "items": 10,
-      "latency_ms": 157,
-      "fetch_ms": 140,
-      "parse_ms": 17,
+      "latency_ms": 158,
+      "fetch_ms": 149,
+      "parse_ms": 9,
       "url": "https://www.sentinelone.com/blog/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:02Z",
+      "last_success_at": "2026-11-30T10:59:06Z",
       "unhealthy": false
     },
     "Rapid7": {
       "ok": true,
       "items": 15,
-      "latency_ms": 277,
-      "fetch_ms": 268,
-      "parse_ms": 8,
+      "latency_ms": 198,
+      "fetch_ms": 188,
+      "parse_ms": 9,
       "url": "https://www.rapid7.com/blog/rss",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:03Z",
+      "last_success_at": "2026-11-30T10:59:06Z",
       "unhealthy": false
     },
     "Ars Technica": {
       "ok": true,
       "items": 15,
-      "latency_ms": 832,
-      "fetch_ms": 822,
-      "parse_ms": 10,
+      "latency_ms": 306,
+      "fetch_ms": 293,
+      "parse_ms": 12,
       "url": "https://arstechnica.com/security/rss",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:03Z",
+      "last_success_at": "2026-11-30T10:59:06Z",
       "unhealthy": false
     },
     "TechCrunch": {
       "ok": true,
       "items": 15,
-      "latency_ms": 81,
-      "fetch_ms": 72,
-      "parse_ms": 9,
+      "latency_ms": 95,
+      "fetch_ms": 84,
+      "parse_ms": 11,
       "url": "https://techcrunch.com/tag/security/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:02Z",
+      "last_success_at": "2026-11-30T10:59:06Z",
       "unhealthy": false
     },
     "Wired Security": {
       "ok": true,
       "items": 15,
-      "latency_ms": 133,
-      "fetch_ms": 126,
-      "parse_ms": 7,
+      "latency_ms": 90,
+      "fetch_ms": 81,
+      "parse_ms": 9,
       "url": "https://www.wired.com/feed/category/security/latest/rss",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:03Z",
+      "last_success_at": "2026-11-30T10:59:06Z",
       "unhealthy": false
     },
     "Beazley Security Labs Articles": {
       "ok": true,
       "items": 10,
-      "latency_ms": 782,
-      "fetch_ms": 777,
-      "parse_ms": 6,
+      "latency_ms": 862,
+      "fetch_ms": 855,
+      "parse_ms": 8,
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:04Z",
+      "last_success_at": "2026-11-30T10:59:08Z",
       "unhealthy": false
     },
     "Beazley Security Labs Advisories": {
       "ok": true,
       "items": 10,
-      "latency_ms": 448,
-      "fetch_ms": 442,
+      "latency_ms": 597,
+      "fetch_ms": 592,
       "parse_ms": 5,
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T09:48:04Z",
+      "last_success_at": "2026-11-30T10:59:08Z",
       "unhealthy": false
     }
   },
   "items": [
+    {
+      "title": "Boston Scientific Data Breach Exposes 177,000 People",
+      "link": "https://securityweek.com/boston-scientific-data-breach-exposes-177000-people",
+      "canonical_url": "https://securityweek.com/boston-scientific-data-breach-exposes-177000-people",
+      "date": "2026-11-30T10:02:45Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+      "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "canonical_url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "date": "2026-11-30T08:51:11Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+      "link": "https://securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack",
+      "canonical_url": "https://securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack",
+      "date": "2026-11-30T08:22:53Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
     {
       "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
       "link": "https://securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted",
@@ -1987,57 +2038,6 @@
       ],
       "tags": [
         "breach"
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Fake Instagram hacking tool leading to scams and malware",
-      "link": "https://youtube.com/watch?v=m32gQlmeZIo",
-      "canonical_url": "https://youtube.com/watch?v=m32gQlmeZIo",
-      "date": "2026-11-20T13:54:57Z",
-      "source": "BleepingComputer",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Hackers leak data linked to Visa, Mastercard, and JPMorgan customers",
-      "link": "https://malwarebytes.com/blog/data-breaches/2026/11/hackers-leak-data-linked-to-visa-mastercard-and-jpmorgan-customers",
-      "canonical_url": "https://malwarebytes.com/blog/data-breaches/2026/11/hackers-leak-data-linked-to-visa-mastercard-and-jpmorgan-customers",
-      "date": "2026-11-20T12:51:36Z",
-      "source": "Malwarebytes",
-      "weight": 1,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Linux KVM Flaw CVE-2026-99312 Lets Guest VMs Access Host Memory on AMD Hosts",
-      "link": "https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html",
-      "canonical_url": "https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html",
-      "date": "2026-11-20T12:20:00Z",
-      "source": "The Hacker News",
-      "weight": 2,
-      "cves": [
-        "CVE-2026-99312"
-      ],
-      "tags": [
-        "cve"
       ],
       "actors": [
 
