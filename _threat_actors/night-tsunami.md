@@ -35,3 +35,9 @@ Microsoft threat actor profile. Origin/Threat: Israel.
 ## References
 *References pending cataloguing.*
 
+## Recent News
+*Latest articles from security news feeds mentioning this actor.*
+
+- [NSO Group had ‘full access’ to data collected through spyware, Polish PM says](https://therecord.media/spyware-pegasus-poland-israel)
+  The Record — 2026-12-02
+

@@ -1,7 +1,288 @@
 {
   "month": "2026-12",
-  "item_count": 18,
+  "item_count": 35,
   "items": [
+    {
+      "title": "Perspectives on the Cryptographic Threat Horizon",
+      "link": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon",
+      "canonical_url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon",
+      "date": "2026-12-02T23:00:38Z",
+      "source": "Unit 42",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
+      "link": "https://therecord.media/spyware-pegasus-poland-israel",
+      "canonical_url": "https://therecord.media/spyware-pegasus-poland-israel",
+      "date": "2026-12-02T19:15:00Z",
+      "source": "The Record",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+        {
+          "name": "Night Tsunami",
+          "url": "/night-tsunami",
+          "matched_alias": "nso group"
+        }
+      ]
+    },
+    {
+      "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+      "link": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+      "canonical_url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+      "date": "2026-12-02T18:30:00Z",
+      "source": "The Record",
+      "cves": [
+
+      ],
+      "tags": [
+        "ransomware",
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Russian hackers target Kyiv electric utility website amid widespread power outages",
+      "link": "https://therecord.media/russia-kyiv-cyberattack-electricity",
+      "canonical_url": "https://therecord.media/russia-kyiv-cyberattack-electricity",
+      "date": "2026-12-02T15:45:00Z",
+      "source": "The Record",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "canonical_url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "date": "2026-12-02T15:30:43Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+      "link": "https://securityweek.com/chrome-158-update-patches-229-vulnerabilities",
+      "canonical_url": "https://securityweek.com/chrome-158-update-patches-229-vulnerabilities",
+      "date": "2026-12-02T13:59:24Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "21 critical vulnerabilities in the latest Chrome update",
+      "link": "https://malwarebytes.com/blog/bugs/2026/12/21-critical-vulnerabilities-in-the-latest-chrome-update",
+      "canonical_url": "https://malwarebytes.com/blog/bugs/2026/12/21-critical-vulnerabilities-in-the-latest-chrome-update",
+      "date": "2026-12-02T13:30:46Z",
+      "source": "Malwarebytes",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "canonical_url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "date": "2026-12-02T13:30:23Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+        {
+          "name": "Django",
+          "url": "/django",
+          "matched_alias": "django"
+        }
+      ]
+    },
+    {
+      "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+      "link": "https://securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat",
+      "canonical_url": "https://securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat",
+      "date": "2026-12-02T11:33:56Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+      "link": "https://securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance",
+      "canonical_url": "https://securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance",
+      "date": "2026-12-02T10:55:11Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
+      "link": "https://securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round",
+      "canonical_url": "https://securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round",
+      "date": "2026-12-02T10:47:13Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "canonical_url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "date": "2026-12-02T09:26:17Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+      "link": "https://securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals",
+      "canonical_url": "https://securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals",
+      "date": "2026-12-02T08:15:56Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical Remote Code Execution Vulnerability in Rejetto HTTP File Server Under Active Exploitation (CVE-2026-61500)",
+      "link": "https://labs.beazley.security/advisories/BSL-A1255",
+      "canonical_url": "https://labs.beazley.security/advisories/BSL-A1255",
+      "date": "2026-12-02T08:00:00Z",
+      "source": "Beazley Security Labs Advisories",
+      "cves": [
+        "CVE-2026-61500"
+      ],
+      "tags": [
+        "cve"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "canonical_url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "date": "2026-12-02T06:22:12Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Threat actors use AI-assisted framework to target Linux systems",
+      "link": "https://microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike",
+      "canonical_url": "https://microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike",
+      "date": "2026-12-01T22:34:57Z",
+      "source": "Microsoft Security",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "A Tipping Point: Incident Response and This Moment in Cybersecurity",
+      "link": "https://unit42.paloaltonetworks.com/black-october",
+      "canonical_url": "https://unit42.paloaltonetworks.com/black-october",
+      "date": "2026-12-01T21:45:59Z",
+      "source": "Unit 42",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
     {
       "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
       "link": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
