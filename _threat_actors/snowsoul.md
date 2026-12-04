@@ -30,3 +30,9 @@ SnowSoul is a financially motivated threat actor active since at least early 202
 ## References
 *References pending cataloguing.*
 
+## Recent News
+*Latest articles from security news feeds mentioning this actor.*
+
+- [SnowSoul Brings Multiple Ransomware Lockers Under a New Extortion Brand](https://blog.checkpoint.com/security/snowsoul-brings-multiple-ransomware-lockers-under-a-new-extortion-brand)
+  Check Point — 2026-12-03 — tags: ransomware, breach
+

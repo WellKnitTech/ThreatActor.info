@@ -1,5 +1,322 @@
 [
   {
+    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+    "canonical_url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+    "date": "2026-12-03T17:45:35Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+    "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+    "canonical_url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+    "date": "2026-12-03T17:43:10Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+    "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+    "canonical_url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+    "date": "2026-12-03T17:24:41Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+    "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+    "canonical_url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+    "date": "2026-12-03T17:04:49Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+    "link": "https://securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt",
+    "canonical_url": "https://securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt",
+    "date": "2026-12-03T16:51:28Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+      "breach"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+    "link": "https://therecord.media/france-cyberattack-bred-breach",
+    "canonical_url": "https://therecord.media/france-cyberattack-bred-breach",
+    "date": "2026-12-03T16:15:00Z",
+    "source": "The Record",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+    "link": "https://therecord.media/uk-cryptography-cyber-encryption",
+    "canonical_url": "https://therecord.media/uk-cryptography-cyber-encryption",
+    "date": "2026-12-03T15:15:00Z",
+    "source": "The Record",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+    "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+    "canonical_url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+    "date": "2026-12-03T14:13:09Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "UK moves forward on ransomware ban, waters down reporting requirements",
+    "link": "https://therecord.media/ransomware-united-kingdom-ban",
+    "canonical_url": "https://therecord.media/ransomware-united-kingdom-ban",
+    "date": "2026-12-03T13:30:00Z",
+    "source": "The Record",
+    "cves": [
+
+    ],
+    "tags": [
+      "ransomware"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "SnowSoul Brings Multiple Ransomware Lockers Under a New Extortion Brand",
+    "link": "https://blog.checkpoint.com/security/snowsoul-brings-multiple-ransomware-lockers-under-a-new-extortion-brand",
+    "canonical_url": "https://blog.checkpoint.com/security/snowsoul-brings-multiple-ransomware-lockers-under-a-new-extortion-brand",
+    "date": "2026-12-03T13:00:39Z",
+    "source": "Check Point",
+    "cves": [
+
+    ],
+    "tags": [
+      "ransomware",
+      "breach"
+    ],
+    "actors": [
+      {
+        "name": "SnowSoul",
+        "url": "/snowsoul",
+        "matched_alias": "snowsoul"
+      }
+    ]
+  },
+  {
+    "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+    "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+    "canonical_url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+    "date": "2026-12-03T12:34:55Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+    "link": "https://securityweek.com/django-patches-django4shell-flaw-leading-to-rce",
+    "canonical_url": "https://securityweek.com/django-patches-django4shell-flaw-leading-to-rce",
+    "date": "2026-12-03T12:13:50Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+      {
+        "name": "Django",
+        "url": "/django",
+        "matched_alias": "django"
+      }
+    ]
+  },
+  {
+    "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+    "link": "https://securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims",
+    "canonical_url": "https://securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims",
+    "date": "2026-12-03T12:01:49Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+      "ransomware"
+    ],
+    "actors": [
+      {
+        "name": "INC Ransom",
+        "url": "/apt1032",
+        "matched_alias": "inc ransomware"
+      }
+    ]
+  },
+  {
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "link": "https://cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "date": "2026-12-03T12:00:00Z",
+    "source": "CISA Advisories",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+    "link": "https://securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections",
+    "canonical_url": "https://securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections",
+    "date": "2026-12-03T10:32:11Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+    "canonical_url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+    "date": "2026-12-03T09:33:45Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+    "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+    "canonical_url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+    "date": "2026-12-03T08:56:46Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+      "breach"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+    "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+    "canonical_url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+    "date": "2026-12-03T05:44:47Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+    "link": "https://microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor",
+    "canonical_url": "https://microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor",
+    "date": "2026-12-03T02:34:26Z",
+    "source": "Microsoft Security",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
     "title": "Perspectives on the Cryptographic Threat Horizon",
     "link": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon",
     "canonical_url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon",
@@ -3091,22 +3408,6 @@
     "canonical_url": "https://malwarebytes.com/blog/news/2026/11/cnn-bbc-zoom-and-other-sites-served-malicious-code-in-supply-chain-attack",
     "date": "2026-11-17T12:51:03Z",
     "source": "Malwarebytes",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-    "link": "https://cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
-    "canonical_url": "https://cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
-    "date": "2026-11-17T12:00:00Z",
-    "source": "CISA Advisories",
     "cves": [
 
     ],
@@ -7846,298 +8147,6 @@
     "canonical_url": "https://bleepingcomputer.com/news/security/hackers-hijack-convertr-analytics-script-to-steal-payment-card-data",
     "date": "2026-10-27T20:57:25Z",
     "source": "BleepingComputer",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "SBOMs Alone Can't Reveal the Scope of a Supply Chain Attack",
-    "link": "https://darkreading.com/cyber-risk/sboms-alone-scope-supply-chain-attack",
-    "canonical_url": "https://darkreading.com/cyber-risk/sboms-alone-scope-supply-chain-attack",
-    "date": "2026-10-27T19:58:06Z",
-    "source": "DarkReading",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "CyberStrikeAI Uses 44 AI Agents to Automate Hacking Operations Against Japan Targets",
-    "link": "https://thehackernews.com/2026/10/cyberstrikeai-uses-44-ai-agents-to.html",
-    "canonical_url": "https://thehackernews.com/2026/10/cyberstrikeai-uses-44-ai-agents-to.html",
-    "date": "2026-10-27T18:26:46Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Tailscale warns of SSH flaws allowing root privilege escalation",
-    "link": "https://bleepingcomputer.com/news/security/tailscale-warns-of-serious-ssh-flaws-allowing-root-privilege-escalation",
-    "canonical_url": "https://bleepingcomputer.com/news/security/tailscale-warns-of-serious-ssh-flaws-allowing-root-privilege-escalation",
-    "date": "2026-10-27T14:09:46Z",
-    "source": "BleepingComputer",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Japan internet giant GMO says hackers posted stolen customer data",
-    "link": "https://techcrunch.com/2026/10/27/japan-internet-giant-gmo-says-hackers-posted-stolen-customer-data",
-    "canonical_url": "https://techcrunch.com/2026/10/27/japan-internet-giant-gmo-says-hackers-posted-stolen-customer-data",
-    "date": "2026-10-27T13:32:57Z",
-    "source": "TechCrunch",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Yoba Malware Abuses Signed ChatGPT and Claude Binaries to Target AI Users",
-    "link": "https://blog.checkpoint.com/research/yoba-malware-abuses-signed-chatgpt-and-claude-binaries-to-target-ai-users",
-    "canonical_url": "https://blog.checkpoint.com/research/yoba-malware-abuses-signed-chatgpt-and-claude-binaries-to-target-ai-users",
-    "date": "2026-10-27T13:00:10Z",
-    "source": "Check Point",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "An insecure neighbor: how a vulnerability chain led to an isolation bypass in cloud infrastructure",
-    "link": "https://securelist.com/cloud-infrastructure-isolation-bypass/121609",
-    "canonical_url": "https://securelist.com/cloud-infrastructure-isolation-bypass/121609",
-    "date": "2026-10-27T12:00:19Z",
-    "source": "Securelist",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Keystone to Destroy 18,835 Hardware Wallets After Hackers Steal Device Verification Key",
-    "link": "https://thehackernews.com/2026/10/keystone-to-destroy-18835-hardware.html",
-    "canonical_url": "https://thehackernews.com/2026/10/keystone-to-destroy-18835-hardware.html",
-    "date": "2026-10-27T11:46:00Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Lazarus Abuses South Korean Security Software to Deploy Malware Using Post-Quantum Encryption",
-    "link": "https://thehackernews.com/2026/10/lazarus-abuses-south-korean-security.html",
-    "canonical_url": "https://thehackernews.com/2026/10/lazarus-abuses-south-korean-security.html",
-    "date": "2026-10-27T11:32:31Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-      {
-        "name": "Lazarus Group",
-        "url": "/lazarus",
-        "matched_alias": "lazarus"
-      }
-    ]
-  },
-  {
-    "title": "Apple backports CoreGraphics zero-day patches to older iPhones",
-    "link": "https://bleepingcomputer.com/news/apple/apple-backports-coregraphics-zero-day-patches-to-older-iphones",
-    "canonical_url": "https://bleepingcomputer.com/news/apple/apple-backports-coregraphics-zero-day-patches-to-older-iphones",
-    "date": "2026-10-27T10:36:12Z",
-    "source": "BleepingComputer",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "CISA confirms PHP2Shell vulnerabilities now exploited in attacks",
-    "link": "https://bleepingcomputer.com/news/security/cisa-confirms-php2shell-vulnerabilities-now-exploited-in-attacks",
-    "canonical_url": "https://bleepingcomputer.com/news/security/cisa-confirms-php2shell-vulnerabilities-now-exploited-in-attacks",
-    "date": "2026-10-27T08:20:54Z",
-    "source": "BleepingComputer",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "CISA Confirms Active Exploitation of Two PHP2Shell Flaws Enabling Remote Code Execution",
-    "link": "https://thehackernews.com/2026/10/cisa-confirms-active-exploitation-of.html",
-    "canonical_url": "https://thehackernews.com/2026/10/cisa-confirms-active-exploitation-of.html",
-    "date": "2026-10-27T04:37:59Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Hackers Infect 953 Online Stores With Scanner-Evading JavaScript, Mostly on Magento",
-    "link": "https://thehackernews.com/2026/10/hackers-infect-953-online-stores-with.html",
-    "canonical_url": "https://thehackernews.com/2026/10/hackers-infect-953-online-stores-with.html",
-    "date": "2026-10-26T18:12:22Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "CVE-2026-111497: Critical out-of-bounds write in the Node.js Brotli decoder",
-    "link": "https://rapid7.com/blog/post/etr-cve-2026-111497-critical-out-of-bounds-write-in-the-node-js-brotli-decoder",
-    "canonical_url": "https://rapid7.com/blog/post/etr-cve-2026-111497-critical-out-of-bounds-write-in-the-node-js-brotli-decoder",
-    "date": "2026-10-26T17:32:46Z",
-    "source": "Rapid7",
-    "cves": [
-      "CVE-2026-111497"
-    ],
-    "tags": [
-      "cve"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Attackers Use Microsoft Teams IT Support Scams to Deploy Malware and Ransomware",
-    "link": "https://thehackernews.com/2026/10/attackers-use-microsoft-teams-it.html",
-    "canonical_url": "https://thehackernews.com/2026/10/attackers-use-microsoft-teams-it.html",
-    "date": "2026-10-26T15:52:40Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-      "ransomware"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Two Critical Wasmtime Flaws Could Let Malicious WebAssembly Modules Escape Sandboxes",
-    "link": "https://thehackernews.com/2026/10/two-critical-wasmtime-flaws-could-let.html",
-    "canonical_url": "https://thehackernews.com/2026/10/two-critical-wasmtime-flaws-could-let.html",
-    "date": "2026-10-26T11:52:41Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Patient records exposed in Quest breach: What you need to know",
-    "link": "https://malwarebytes.com/blog/data-breaches/2026/10/patient-records-exposed-in-quest-breach-what-you-need-to-know",
-    "canonical_url": "https://malwarebytes.com/blog/data-breaches/2026/10/patient-records-exposed-in-quest-breach-what-you-need-to-know",
-    "date": "2026-10-26T11:34:00Z",
-    "source": "Malwarebytes",
-    "cves": [
-
-    ],
-    "tags": [
-      "breach"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "uCreator Android Spyware Can Steal Telegram 2FA Passwords and Clone WeChat Accounts",
-    "link": "https://thehackernews.com/2026/10/ucreator-android-spyware-can-steal.html",
-    "canonical_url": "https://thehackernews.com/2026/10/ucreator-android-spyware-can-steal.html",
-    "date": "2026-10-26T09:54:02Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "OpenAI AI Agents Demonstrate VM Escapes and Secret Cross-Sandbox Communication",
-    "link": "https://thehackernews.com/2026/10/openai-ai-agents-demonstrate-vm-escapes.html",
-    "canonical_url": "https://thehackernews.com/2026/10/openai-ai-agents-demonstrate-vm-escapes.html",
-    "date": "2026-10-25T06:54:29Z",
-    "source": "The Hacker News",
     "cves": [
 
     ],

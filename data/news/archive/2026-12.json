@@ -1,7 +1,343 @@
 {
   "month": "2026-12",
-  "item_count": 35,
+  "item_count": 54,
   "items": [
+    {
+      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+      "canonical_url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+      "date": "2026-12-03T17:45:35Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "canonical_url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "date": "2026-12-03T17:43:10Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "canonical_url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "date": "2026-12-03T17:24:41Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "canonical_url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "date": "2026-12-03T17:04:49Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+      "link": "https://securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt",
+      "canonical_url": "https://securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt",
+      "date": "2026-12-03T16:51:28Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+      "link": "https://therecord.media/france-cyberattack-bred-breach",
+      "canonical_url": "https://therecord.media/france-cyberattack-bred-breach",
+      "date": "2026-12-03T16:15:00Z",
+      "source": "The Record",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+      "link": "https://therecord.media/uk-cryptography-cyber-encryption",
+      "canonical_url": "https://therecord.media/uk-cryptography-cyber-encryption",
+      "date": "2026-12-03T15:15:00Z",
+      "source": "The Record",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "canonical_url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "date": "2026-12-03T14:13:09Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "UK moves forward on ransomware ban, waters down reporting requirements",
+      "link": "https://therecord.media/ransomware-united-kingdom-ban",
+      "canonical_url": "https://therecord.media/ransomware-united-kingdom-ban",
+      "date": "2026-12-03T13:30:00Z",
+      "source": "The Record",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "SnowSoul Brings Multiple Ransomware Lockers Under a New Extortion Brand",
+      "link": "https://blog.checkpoint.com/security/snowsoul-brings-multiple-ransomware-lockers-under-a-new-extortion-brand",
+      "canonical_url": "https://blog.checkpoint.com/security/snowsoul-brings-multiple-ransomware-lockers-under-a-new-extortion-brand",
+      "date": "2026-12-03T13:00:39Z",
+      "source": "Check Point",
+      "weight": 1,
+      "cves": [
+
+      ],
+      "tags": [
+        "ransomware",
+        "breach"
+      ],
+      "actors": [
+        {
+          "name": "SnowSoul",
+          "url": "/snowsoul",
+          "matched_alias": "snowsoul"
+        }
+      ]
+    },
+    {
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "canonical_url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "date": "2026-12-03T12:34:55Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+      "link": "https://securityweek.com/django-patches-django4shell-flaw-leading-to-rce",
+      "canonical_url": "https://securityweek.com/django-patches-django4shell-flaw-leading-to-rce",
+      "date": "2026-12-03T12:13:50Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+        {
+          "name": "Django",
+          "url": "/django",
+          "matched_alias": "django"
+        }
+      ]
+    },
+    {
+      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+      "link": "https://securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims",
+      "canonical_url": "https://securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims",
+      "date": "2026-12-03T12:01:49Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "actors": [
+        {
+          "name": "INC Ransom",
+          "url": "/apt1032",
+          "matched_alias": "inc ransomware"
+        }
+      ]
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "link": "https://cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "date": "2026-12-03T12:00:00Z",
+      "source": "CISA Advisories",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+      "link": "https://securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections",
+      "canonical_url": "https://securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections",
+      "date": "2026-12-03T10:32:11Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "canonical_url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "date": "2026-12-03T09:33:45Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "canonical_url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "date": "2026-12-03T08:56:46Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+      "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+      "canonical_url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+      "date": "2026-12-03T05:44:47Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+      "link": "https://microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor",
+      "canonical_url": "https://microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor",
+      "date": "2026-12-03T02:34:26Z",
+      "source": "Microsoft Security",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
     {
       "title": "Perspectives on the Cryptographic Threat Horizon",
       "link": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon",
