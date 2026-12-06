@@ -1,5 +1,53 @@
 [
   {
+    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "canonical_url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "date": "2026-12-05T17:28:53Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "The State of Cybersecurity in the Age of AI",
+    "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "canonical_url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "date": "2026-12-05T11:16:48Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "date": "2026-12-05T11:04:59Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
     "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
     "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
     "canonical_url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
@@ -21,6 +69,22 @@
     "canonical_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
     "date": "2026-12-05T05:51:09Z",
     "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+    "link": "https://darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+    "canonical_url": "https://darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+    "date": "2026-12-04T18:59:17Z",
+    "source": "DarkReading",
     "cves": [
 
     ],
@@ -1255,6 +1319,22 @@
     ]
   },
   {
+    "title": "FreeRDP remote code execution attack via RDP connection",
+    "link": "https://youtube.com/watch?v=Z4Z3BP9gCeI",
+    "canonical_url": "https://youtube.com/watch?v=Z4Z3BP9gCeI",
+    "date": "2026-11-30T16:29:40Z",
+    "source": "BleepingComputer",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
     "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
     "link": "https://darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
     "canonical_url": "https://darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
@@ -2196,6 +2276,22 @@
     ]
   },
   {
+    "title": "Fake Instagram hacking tool leading to scams and malware",
+    "link": "https://youtube.com/watch?v=m32gQlmeZIo",
+    "canonical_url": "https://youtube.com/watch?v=m32gQlmeZIo",
+    "date": "2026-11-24T21:15:25Z",
+    "source": "BleepingComputer",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
     "title": "Colorado says cyberattack took down myColorado app, warns 150,000 had data stolen",
     "link": "https://therecord.media/mycolorado-app-down-data-breach",
     "canonical_url": "https://therecord.media/mycolorado-app-down-data-breach",
@@ -2206,6 +2302,22 @@
     ],
     "tags": [
 
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "MiTM attack in APT Linux Package Manager Demo",
+    "link": "https://youtube.com/watch?v=n_X6ajYuARY",
+    "canonical_url": "https://youtube.com/watch?v=n_X6ajYuARY",
+    "date": "2026-11-24T19:27:56Z",
+    "source": "BleepingComputer",
+    "cves": [
+
+    ],
+    "tags": [
+      "apt"
     ],
     "actors": [
 
@@ -2917,22 +3029,6 @@
     ],
     "tags": [
       "breach"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Fake Instagram hacking tool leading to scams and malware",
-    "link": "https://youtube.com/watch?v=m32gQlmeZIo",
-    "canonical_url": "https://youtube.com/watch?v=m32gQlmeZIo",
-    "date": "2026-11-20T13:54:57Z",
-    "source": "BleepingComputer",
-    "cves": [
-
-    ],
-    "tags": [
-
     ],
     "actors": [
 
@@ -8037,102 +8133,6 @@
     ],
     "tags": [
       "ransomware"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "CISA warns of Fragnesia Linux flaw chained in PHP2Shell attacks",
-    "link": "https://bleepingcomputer.com/news/security/cisa-warns-of-fragnesia-linux-flaw-chained-in-php2shell-attacks",
-    "canonical_url": "https://bleepingcomputer.com/news/security/cisa-warns-of-fragnesia-linux-flaw-chained-in-php2shell-attacks",
-    "date": "2026-10-29T13:59:48Z",
-    "source": "BleepingComputer",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Google's Gemini 4 Carbon Leads Benchmarks for Finding, Exploiting, and Patching Vulnerabilities",
-    "link": "https://thehackernews.com/2026/10/googles-gemini-4-carbon-leads.html",
-    "canonical_url": "https://thehackernews.com/2026/10/googles-gemini-4-carbon-leads.html",
-    "date": "2026-10-29T13:42:40Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Cloudflare DDoS Threat Report 2026 Q3: More swarms, fewer giants",
-    "link": "https://blog.cloudflare.com/ddos-threat-report-2026-q3",
-    "canonical_url": "https://blog.cloudflare.com/ddos-threat-report-2026-q3",
-    "date": "2026-10-29T12:55:00Z",
-    "source": "Cloudflare",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "A Hacker Targeted High-Stakes Poker Players With Malware That Exposed Their Cards",
-    "link": "https://wired.com/story/a-hacker-targeted-high-stakes-poker-players-with-malware-that-exposed-their-cards",
-    "canonical_url": "https://wired.com/story/a-hacker-targeted-high-stakes-poker-players-with-malware-that-exposed-their-cards",
-    "date": "2026-10-29T10:30:00Z",
-    "source": "Wired Security",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "NIK C2: The new AI-enabled command-and-control framework",
-    "link": "https://blog.talosintelligence.com/nik-c2-new-ai-enabled-framework",
-    "canonical_url": "https://blog.talosintelligence.com/nik-c2-new-ai-enabled-framework",
-    "date": "2026-10-29T10:00:00Z",
-    "source": "Cisco Talos",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Shadowy AI Relay Disables OpenAI Codex, Claude Code Sandboxes",
-    "link": "https://darkreading.com/threat-intelligence/ai-relay-service-openai-codex-claude-code-sandboxes",
-    "canonical_url": "https://darkreading.com/threat-intelligence/ai-relay-service-openai-codex-claude-code-sandboxes",
-    "date": "2026-10-29T10:00:00Z",
-    "source": "DarkReading",
-    "cves": [
-
-    ],
-    "tags": [
-
     ],
     "actors": [
 
