@@ -3,7 +3,7 @@ aliases: ["Yanluowang"]
 description: "Ransomware."
 url: "/yanluowang"
 country: "China"
-last_updated: "2026-11-29"
+last_updated: "2026-12-06"
 source_name: "MISP Galaxy"
 source_attribution: "Data sourced from MISP Galaxy threat-actor cluster (CC0 licensed)"
 source_record_url: "https://www.ransomlook.io/group/yanluowang"
@@ -12,7 +12,7 @@ provenance:
     sheet_id: "1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU"
     source_dataset_url: "https://apt.threattracking.com/"
     source_links: ["https://darktrace.com/blog/inside-the-yanluowang-leak-organization-members-and-tactics"]
-    source_retrieved_at: "2026-11-29T11:18:30Z"
+    source_retrieved_at: "2026-12-06T11:12:50Z"
     tab_name: "china"
   misp_galaxy:
     meta_keys: ["links","refs"]
@@ -21,7 +21,7 @@ provenance:
     source_dataset_url: "https://raw.githubusercontent.com/MISP/misp-galaxy/main/clusters/ransomware.json"
     source_record_id: "476de1fe-d9b7-441a-8cb9-e6648189be3b"
     source_record_ids: ["476de1fe-d9b7-441a-8cb9-e6648189be3b"]
-    source_retrieved_at: "2026-11-29T11:18:22Z"
+    source_retrieved_at: "2026-12-06T11:12:39Z"
   ransomware_tool_matrix:
     references:
       - title: "blog.talosintelligence.com"
@@ -37,7 +37,7 @@ provenance:
     source_files: ["ThreatIntel/ExtraThreatIntel.md","Tools/CredentialTheft.md","Tools/DiscoveryEnum.md","Tools/LOLBAS.md","Tools/Networking.md","Tools/Offsec.md","Tools/RMM-Tools.md"]
     source_label: "Yanluowang"
     source_repository: "https://github.com/BushidoUK/Ransomware-Tool-Matrix"
-    source_retrieved_at: "2026-11-29T11:17:35Z"
+    source_retrieved_at: "2026-12-06T11:11:40Z"
     tools_by_category:
       Credential Theft: ["GrabChrome","GrabFF","KeeThief","Mimikatz","NirSoft WebBrowserPassView"]
       Discovery: ["AdFind","Cent Browser","S3 Browser","SoftPerfect NetScan"]

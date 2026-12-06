@@ -6,7 +6,7 @@ country: "Unknown"
 sector_focus: ["Healthcare","Logistics","Manufacturing","Government"]
 first_seen: "2024"
 last_activity: "2025"
-last_updated: "2026-11-29"
+last_updated: "2026-12-06"
 risk_level: "High"
 source_name: "MISP Galaxy"
 source_attribution: "Manually curated from open source intelligence"
@@ -24,7 +24,7 @@ provenance:
     source_dataset_url: "https://raw.githubusercontent.com/MISP/misp-galaxy/main/clusters/ransomware.json"
     source_record_id: "156a6b97-c64f-5742-a530-ea8415c746e3"
     source_record_ids: ["156a6b97-c64f-5742-a530-ea8415c746e3"]
-    source_retrieved_at: "2026-11-29T11:18:22Z"
+    source_retrieved_at: "2026-12-06T11:12:39Z"
   ransomware_tool_matrix:
     references:
       - title: "It's Not Safe to Pay SafePay"
@@ -36,7 +36,7 @@ provenance:
     source_files: ["GroupProfiles/SafePay.md"]
     source_label: "Safe Pay"
     source_repository: "https://github.com/BushidoUK/Ransomware-Tool-Matrix"
-    source_retrieved_at: "2026-11-29T11:17:35Z"
+    source_retrieved_at: "2026-12-06T11:11:40Z"
     tools_by_category:
       Discovery: ["Invoke-ShareFinder"]
       Exfiltration: ["7zip","FileZilla","WinRAR"]

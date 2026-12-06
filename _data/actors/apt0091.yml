@@ -169,6 +169,9 @@ sources:
   - source: "mitre-attack"
     imported_at: "2026-11-29T11:18:15Z"
     dataset_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
+  - source: "mitre-attack"
+    imported_at: "2026-12-06T11:12:30Z"
+    dataset_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 provenance:
   mitre:
     attack_version: "20.1"
@@ -176,14 +179,14 @@ provenance:
       enterprise: "20.1"
       ics: "20.1"
       mobile: "20.1"
-    relationships_imported_at: "2026-11-29T11:18:15Z"
+    relationships_imported_at: "2026-12-06T11:12:30Z"
     source_dataset_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
     source_dataset_urls:
       enterprise: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
       ics: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack.json"
       mobile: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack.json"
     source_record_id: "G0091"
-    source_retrieved_at: "2026-11-29T11:18:15Z"
+    source_retrieved_at: "2026-12-06T11:12:30Z"
     stix_intrusion_set_id: "intrusion-set--d13c8a7f-740b-4efa-a232-de7d6bb05321"
   reddrip7_apt_digital_weapon:
     actor_folder: "Silence"
@@ -191,5 +194,5 @@ provenance:
     ioc_hashes_url: "https://raw.githubusercontent.com/RedDrip7/APT_Digital_Weapon/master/Silence/Silence_hash.md"
     source_attribution: "Indicators of compromise were reviewed from RedDrip7/APT_Digital_Weapon and are treated as secondary, community-curated leads requiring independent verification before operational use."
     source_dataset_url: "https://github.com/RedDrip7/APT_Digital_Weapon"
-    source_retrieved_at: "2026-11-29T11:18:32Z"
+    source_retrieved_at: "2026-12-06T11:12:53Z"
 source: "MITRE ATT&CK"

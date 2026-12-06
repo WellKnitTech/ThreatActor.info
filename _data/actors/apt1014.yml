@@ -162,6 +162,9 @@ sources:
   - source: "mitre-attack"
     imported_at: "2026-11-29T11:18:15Z"
     dataset_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
+  - source: "mitre-attack"
+    imported_at: "2026-12-06T11:12:30Z"
+    dataset_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 provenance:
   mitre:
     attack_version: "20.1"
@@ -169,13 +172,13 @@ provenance:
       enterprise: "20.1"
       ics: "20.1"
       mobile: "20.1"
-    relationships_imported_at: "2026-11-29T11:18:15Z"
+    relationships_imported_at: "2026-12-06T11:12:30Z"
     source_dataset_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
     source_dataset_urls:
       enterprise: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
       ics: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack.json"
       mobile: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack.json"
     source_record_id: "G1014"
-    source_retrieved_at: "2026-11-29T11:18:15Z"
+    source_retrieved_at: "2026-12-06T11:12:30Z"
     stix_intrusion_set_id: "intrusion-set--b7f627e2-0817-4cd5-8d50-e75f8aa85cc6"
 source: "MITRE ATT&CK"
