@@ -1,7 +1,101 @@
 {
   "month": "2026-12",
-  "item_count": 78,
+  "item_count": 83,
   "items": [
+    {
+      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+      "link": "https://securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks",
+      "canonical_url": "https://securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks",
+      "date": "2026-12-07T10:49:47Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "canonical_url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "date": "2026-12-07T08:28:10Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+        {
+          "name": "Patchwork",
+          "url": "/apt0040",
+          "matched_alias": "patchwork"
+        },
+        {
+          "name": "QUILTED TIGER",
+          "url": "/quilted-tiger",
+          "matched_alias": "patchwork"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "link": "https://securityweek.com/microsoft-warns-of-exploited-exchange-zero-day",
+      "canonical_url": "https://securityweek.com/microsoft-warns-of-exploited-exchange-zero-day",
+      "date": "2026-12-07T07:48:45Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "canonical_url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "date": "2026-12-07T06:16:21Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+        "CVE-2026-145693"
+      ],
+      "tags": [
+        "cve"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "canonical_url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "date": "2026-12-07T05:42:14Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
     {
       "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
       "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",

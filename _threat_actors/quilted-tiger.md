@@ -41,3 +41,9 @@ Dropping Elephant (also known as “Chinastrats” and “Patchwork“) is a rel
 ## References
 *References pending cataloguing.*
 
+## Recent News
+*Latest articles from security news feeds mentioning this actor.*
+
+- [Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor](https://thehackernews.com/2026/12/patchwork-hackers-target-123.html)
+  The Hacker News — 2026-12-07
+

@@ -1,5 +1,94 @@
 [
   {
+    "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+    "link": "https://securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks",
+    "canonical_url": "https://securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks",
+    "date": "2026-12-07T10:49:47Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+    "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "canonical_url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "date": "2026-12-07T08:28:10Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+      {
+        "name": "Patchwork",
+        "url": "/apt0040",
+        "matched_alias": "patchwork"
+      },
+      {
+        "name": "QUILTED TIGER",
+        "url": "/quilted-tiger",
+        "matched_alias": "patchwork"
+      }
+    ]
+  },
+  {
+    "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+    "link": "https://securityweek.com/microsoft-warns-of-exploited-exchange-zero-day",
+    "canonical_url": "https://securityweek.com/microsoft-warns-of-exploited-exchange-zero-day",
+    "date": "2026-12-07T07:48:45Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+    "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+    "canonical_url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+    "date": "2026-12-07T06:16:21Z",
+    "source": "The Hacker News",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "tags": [
+      "cve"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+    "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+    "canonical_url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+    "date": "2026-12-07T05:42:14Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
     "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
     "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
     "canonical_url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
@@ -8053,86 +8142,6 @@
     ],
     "tags": [
       "cve"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "A quiet week in infosec <.<",
-    "link": "https://blog.talosintelligence.com/a-quiet-week-in-infosec",
-    "canonical_url": "https://blog.talosintelligence.com/a-quiet-week-in-infosec",
-    "date": "2026-10-29T18:00:00Z",
-    "source": "Cisco Talos",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Tracking AI adoption in North Korean threat actor tradecraft",
-    "link": "https://microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft",
-    "canonical_url": "https://microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft",
-    "date": "2026-10-29T16:00:00Z",
-    "source": "Microsoft Security",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Threat Modeling With 4 Simple Questions on a White Board",
-    "link": "https://darkreading.com/cyber-risk/threat-modeling-4-simple-questions",
-    "canonical_url": "https://darkreading.com/cyber-risk/threat-modeling-4-simple-questions",
-    "date": "2026-10-29T15:44:04Z",
-    "source": "DarkReading",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Backdoor or Confused Agent? What We Learned Replaying the Qwen Incident",
-    "link": "https://blog.checkpoint.com/ai-security/qwen-incident-backdoor-ai-agents",
-    "canonical_url": "https://blog.checkpoint.com/ai-security/qwen-incident-backdoor-ai-agents",
-    "date": "2026-10-29T14:09:53Z",
-    "source": "Check Point",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "IR trends Q3 2026: Actors impersonate IT help desks in vishing attacks as ransomware activity increases",
-    "link": "https://blog.talosintelligence.com/ir-trends-q3-2026",
-    "canonical_url": "https://blog.talosintelligence.com/ir-trends-q3-2026",
-    "date": "2026-10-29T14:00:00Z",
-    "source": "Cisco Talos",
-    "cves": [
-
-    ],
-    "tags": [
-      "ransomware"
     ],
     "actors": [
 

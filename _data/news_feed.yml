@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-06T09:53:27Z",
+  "updated": "2026-12-07T10:59:46Z",
   "window_days": 14,
   "display_items": 100,
-  "item_count_total": 1064,
+  "item_count_total": 1069,
   "item_count": 100,
   "retention": "additive_archive",
   "archive_dir": "data/news/archive",
@@ -29,7 +29,7 @@
     },
     {
       "month": "2026-12",
-      "item_count": 78,
+      "item_count": 83,
       "path": "data/news/archive/2026-12.json"
     }
   ],
@@ -62,256 +62,350 @@
     "BleepingComputer": {
       "ok": true,
       "items": 15,
-      "latency_ms": 516,
-      "fetch_ms": 269,
-      "parse_ms": 18,
+      "latency_ms": 498,
+      "fetch_ms": 97,
+      "parse_ms": 185,
       "url": "https://feeds.feedburner.com/BleepingComputer",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:46Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "The Hacker News": {
       "ok": true,
       "items": 15,
-      "latency_ms": 486,
-      "fetch_ms": 318,
-      "parse_ms": 165,
+      "latency_ms": 454,
+      "fetch_ms": 143,
+      "parse_ms": 308,
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:46Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "KrebsOnSecurity": {
       "ok": true,
       "items": 10,
-      "latency_ms": 468,
-      "fetch_ms": 95,
-      "parse_ms": 370,
+      "latency_ms": 470,
+      "fetch_ms": 158,
+      "parse_ms": 309,
       "url": "https://krebsonsecurity.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:46Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "DarkReading": {
       "ok": true,
       "items": 15,
-      "latency_ms": 515,
-      "fetch_ms": 502,
-      "parse_ms": 9,
+      "latency_ms": 496,
+      "fetch_ms": 313,
+      "parse_ms": 181,
       "url": "https://www.darkreading.com/rss.xml",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:46Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "SecurityWeek": {
       "ok": true,
       "items": 10,
-      "latency_ms": 485,
-      "fetch_ms": 124,
-      "parse_ms": 349,
+      "latency_ms": 445,
+      "fetch_ms": 73,
+      "parse_ms": 317,
       "url": "https://www.securityweek.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:46Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "The Record": {
       "ok": true,
       "items": 5,
-      "latency_ms": 448,
-      "fetch_ms": 71,
-      "parse_ms": 369,
+      "latency_ms": 444,
+      "fetch_ms": 125,
+      "parse_ms": 316,
       "url": "https://therecord.media/feed",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:46Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "CISA Advisories": {
       "ok": true,
       "items": 15,
-      "latency_ms": 90,
-      "fetch_ms": 68,
-      "parse_ms": 20,
+      "latency_ms": 96,
+      "fetch_ms": 74,
+      "parse_ms": 21,
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:46Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "Microsoft Security": {
       "ok": true,
       "items": 10,
-      "latency_ms": 165,
-      "fetch_ms": 153,
-      "parse_ms": 10,
+      "latency_ms": 109,
+      "fetch_ms": 82,
+      "parse_ms": 9,
       "url": "https://www.microsoft.com/en-us/security/blog/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:46Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "Cisco Talos": {
       "ok": true,
       "items": 15,
-      "latency_ms": 96,
-      "fetch_ms": 76,
-      "parse_ms": 14,
+      "latency_ms": 131,
+      "fetch_ms": 99,
+      "parse_ms": 13,
       "url": "https://blog.talosintelligence.com/rss/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:46Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "Securelist": {
       "ok": true,
       "items": 10,
-      "latency_ms": 1064,
-      "fetch_ms": 1043,
+      "latency_ms": 1054,
+      "fetch_ms": 1034,
       "parse_ms": 19,
       "url": "https://securelist.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:47Z",
+      "last_success_at": "2026-12-07T10:57:04Z",
       "unhealthy": false
     },
     "Malwarebytes": {
       "ok": true,
       "items": 15,
-      "latency_ms": 169,
-      "fetch_ms": 157,
-      "parse_ms": 11,
+      "latency_ms": 212,
+      "fetch_ms": 197,
+      "parse_ms": 14,
       "url": "https://www.malwarebytes.com/blog/feed",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:46Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "Unit 42": {
       "ok": true,
       "items": 15,
-      "latency_ms": 105,
-      "fetch_ms": 87,
-      "parse_ms": 16,
+      "latency_ms": 82,
+      "fetch_ms": 66,
+      "parse_ms": 17,
       "url": "https://unit42.paloaltonetworks.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:46Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "Palo Alto Networks": {
       "ok": true,
       "items": 10,
-      "latency_ms": 214,
-      "fetch_ms": 203,
-      "parse_ms": 10,
+      "latency_ms": 268,
+      "fetch_ms": 257,
+      "parse_ms": 11,
       "url": "https://blog.paloaltonetworks.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:47Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "Elastic Security": {
       "ok": true,
       "items": 15,
-      "latency_ms": 242,
-      "fetch_ms": 214,
-      "parse_ms": 26,
+      "latency_ms": 235,
+      "fetch_ms": 216,
+      "parse_ms": 17,
       "url": "https://www.elastic.co/security-labs/rss/feed.xml",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:47Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "Cloudflare": {
       "ok": true,
       "items": 15,
-      "latency_ms": 95,
-      "fetch_ms": 78,
-      "parse_ms": 17,
+      "latency_ms": 81,
+      "fetch_ms": 65,
+      "parse_ms": 16,
       "url": "https://blog.cloudflare.com/rss/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:46Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "Check Point": {
       "ok": true,
       "items": 10,
-      "latency_ms": 142,
-      "fetch_ms": 134,
-      "parse_ms": 8,
+      "latency_ms": 148,
+      "fetch_ms": 136,
+      "parse_ms": 11,
       "url": "https://blog.checkpoint.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:47Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "SentinelOne": {
       "ok": true,
       "items": 10,
-      "latency_ms": 150,
-      "fetch_ms": 140,
+      "latency_ms": 165,
+      "fetch_ms": 155,
       "parse_ms": 10,
       "url": "https://www.sentinelone.com/blog/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:47Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "Rapid7": {
       "ok": true,
       "items": 15,
-      "latency_ms": 165,
-      "fetch_ms": 150,
-      "parse_ms": 11,
+      "latency_ms": 156,
+      "fetch_ms": 144,
+      "parse_ms": 12,
       "url": "https://www.rapid7.com/blog/rss",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:47Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "Ars Technica": {
       "ok": true,
       "items": 15,
-      "latency_ms": 418,
-      "fetch_ms": 401,
-      "parse_ms": 16,
+      "latency_ms": 482,
+      "fetch_ms": 463,
+      "parse_ms": 15,
       "url": "https://arstechnica.com/security/rss",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:47Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "TechCrunch": {
       "ok": true,
       "items": 15,
-      "latency_ms": 78,
-      "fetch_ms": 64,
-      "parse_ms": 14,
+      "latency_ms": 81,
+      "fetch_ms": 68,
+      "parse_ms": 13,
       "url": "https://techcrunch.com/tag/security/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:47Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "Wired Security": {
       "ok": true,
       "items": 15,
-      "latency_ms": 87,
-      "fetch_ms": 76,
+      "latency_ms": 109,
+      "fetch_ms": 97,
       "parse_ms": 11,
       "url": "https://www.wired.com/feed/category/security/latest/rss",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:47Z",
+      "last_success_at": "2026-12-07T10:57:03Z",
       "unhealthy": false
     },
     "Beazley Security Labs Articles": {
       "ok": true,
       "items": 10,
-      "latency_ms": 466,
-      "fetch_ms": 459,
+      "latency_ms": 1062,
+      "fetch_ms": 1055,
       "parse_ms": 7,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:48Z",
+      "last_success_at": "2026-12-07T10:57:05Z",
       "unhealthy": false
     },
     "Beazley Security Labs Advisories": {
       "ok": true,
       "items": 10,
-      "latency_ms": 401,
-      "fetch_ms": 395,
+      "latency_ms": 941,
+      "fetch_ms": 934,
       "parse_ms": 6,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T09:50:48Z",
+      "last_success_at": "2026-12-07T10:57:05Z",
       "unhealthy": false
     }
   },
   "items": [
+    {
+      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+      "link": "https://securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks",
+      "canonical_url": "https://securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks",
+      "date": "2026-12-07T10:49:47Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "canonical_url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "date": "2026-12-07T08:28:10Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+        {
+          "name": "Patchwork",
+          "url": "/apt0040",
+          "matched_alias": "patchwork"
+        },
+        {
+          "name": "QUILTED TIGER",
+          "url": "/quilted-tiger",
+          "matched_alias": "patchwork"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "link": "https://securityweek.com/microsoft-warns-of-exploited-exchange-zero-day",
+      "canonical_url": "https://securityweek.com/microsoft-warns-of-exploited-exchange-zero-day",
+      "date": "2026-12-07T07:48:45Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "canonical_url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "date": "2026-12-07T06:16:21Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+        "CVE-2026-145693"
+      ],
+      "tags": [
+        "cve"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "canonical_url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "date": "2026-12-07T05:42:14Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
     {
       "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
       "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
@@ -1949,94 +2043,37 @@
       "actors": [
 
       ]
-    },
-    {
-      "title": "Software giant SAP confirms cyber incident amid reports of source code breach",
-      "link": "https://therecord.media/sap-germany-cyberattack-github",
-      "canonical_url": "https://therecord.media/sap-germany-cyberattack-github",
-      "date": "2026-11-27T13:15:00Z",
-      "source": "The Record",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-        "breach"
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Malware steals Gmail messages using a fake Google Sheets extension",
-      "link": "https://malwarebytes.com/blog/news/2026/11/malware-steals-gmail-messages-using-a-fake-google-sheets-extension",
-      "canonical_url": "https://malwarebytes.com/blog/news/2026/11/malware-steals-gmail-messages-using-a-fake-google-sheets-extension",
-      "date": "2026-11-27T12:09:14Z",
-      "source": "Malwarebytes",
-      "weight": 1,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "100,000 Potentially Impacted by Colorado Data Breach",
-      "link": "https://securityweek.com/100000-potentially-impacted-by-colorado-data-breach",
-      "canonical_url": "https://securityweek.com/100000-potentially-impacted-by-colorado-data-breach",
-      "date": "2026-11-27T09:30:54Z",
-      "source": "SecurityWeek",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-        "breach"
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "canonical_url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "date": "2026-11-27T09:29:30Z",
-      "source": "The Hacker News",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Hex Package Manager Warns of Potential Data Breach",
-      "link": "https://securityweek.com/hex-package-manager-warns-of-potential-data-breach",
-      "canonical_url": "https://securityweek.com/hex-package-manager-warns-of-potential-data-breach",
-      "date": "2026-11-27T07:44:49Z",
-      "source": "SecurityWeek",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-        "breach"
-      ],
-      "actors": [
-
-      ]
     }
   ],
   "actor_news": {
+    "Patchwork": [
+      {
+        "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+        "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+        "date": "2026-12-07T08:28:10Z",
+        "source": "The Hacker News",
+        "cves": [
+
+        ],
+        "tags": [
+
+        ]
+      }
+    ],
+    "QUILTED TIGER": [
+      {
+        "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+        "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+        "date": "2026-12-07T08:28:10Z",
+        "source": "The Hacker News",
+        "cves": [
+
+        ],
+        "tags": [
+
+        ]
+      }
+    ],
     "SnowSoul": [
       {
         "title": "SnowSoul Brings Multiple Ransomware Lockers Under a New Extortion Brand",
