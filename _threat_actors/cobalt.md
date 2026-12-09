@@ -31,3 +31,9 @@ A criminal group dubbed Cobalt is behind synchronized ATM heists that saw machin
 ## References
 *References pending cataloguing.*
 
+## Recent News
+*Latest articles from security news feeds mentioning this actor.*
+
+- [Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack](https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html)
+  The Hacker News — 2026-12-08
+
