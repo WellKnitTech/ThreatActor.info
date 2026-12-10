@@ -1,7 +1,471 @@
 {
   "month": "2026-12",
-  "item_count": 132,
+  "item_count": 162,
   "items": [
+    {
+      "title": "Cybersecurity 2027 | The Year Ahead in Agents, Trust and Resilience",
+      "link": "https://sentinelone.com/blog/cybersecurity-2027-the-year-ahead-in-agents-trust-and-resilience",
+      "canonical_url": "https://sentinelone.com/blog/cybersecurity-2027-the-year-ahead-in-agents-trust-and-resilience",
+      "date": "2026-12-10T15:37:56Z",
+      "source": "SentinelOne",
+      "weight": 1,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+      "link": "https://securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev",
+      "canonical_url": "https://securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev",
+      "date": "2026-12-10T14:28:05Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+      "link": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+      "canonical_url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+      "date": "2026-12-10T14:21:00Z",
+      "source": "The Record",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
+      "link": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238",
+      "canonical_url": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238",
+      "date": "2026-12-10T14:00:31Z",
+      "source": "Securelist",
+      "weight": 2,
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "tags": [
+        "cve"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "German police dismantle Chaos ransomware network, four arrested in Ukraine",
+      "link": "https://therecord.media/germany-ransomware-blacksuit-chaos",
+      "canonical_url": "https://therecord.media/germany-ransomware-blacksuit-chaos",
+      "date": "2026-12-10T13:30:00Z",
+      "source": "The Record",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+      "link": "https://securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data",
+      "canonical_url": "https://securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data",
+      "date": "2026-12-10T13:25:16Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)",
+      "link": "https://rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
+      "canonical_url": "https://rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
+      "date": "2026-12-10T13:13:46Z",
+      "source": "Rapid7",
+      "weight": 1,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "New Mac malware hides your browser from you while hackers use it",
+      "link": "https://malwarebytes.com/blog/threat-intel/2026/12/new-mac-malware-hides-your-browser-from-you-while-hackers-use-it",
+      "canonical_url": "https://malwarebytes.com/blog/threat-intel/2026/12/new-mac-malware-hides-your-browser-from-you-while-hackers-use-it",
+      "date": "2026-12-10T13:00:54Z",
+      "source": "Malwarebytes",
+      "weight": 1,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+      "link": "https://securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs",
+      "canonical_url": "https://securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs",
+      "date": "2026-12-10T12:14:25Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Check Point Research observed mass exploitation attempts of NemesIIS (CVE-2026-142748) impacting 11% of organizations worldwide",
+      "link": "https://blog.checkpoint.com/security/check-point-research-observed-mass-exploitation-attempts-of-nemesiis-cve-2026-142748",
+      "canonical_url": "https://blog.checkpoint.com/security/check-point-research-observed-mass-exploitation-attempts-of-nemesiis-cve-2026-142748",
+      "date": "2026-12-10T12:09:19Z",
+      "source": "Check Point",
+      "weight": 1,
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "tags": [
+        "cve"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+      "link": "https://securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability",
+      "canonical_url": "https://securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability",
+      "date": "2026-12-10T11:32:54Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+      "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+      "canonical_url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+      "date": "2026-12-10T11:19:29Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+      "link": "https://securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities",
+      "canonical_url": "https://securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities",
+      "date": "2026-12-10T10:47:11Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+      "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+      "date": "2026-12-10T10:45:54Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+      "link": "https://securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability",
+      "canonical_url": "https://securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability",
+      "date": "2026-12-10T07:40:54Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "canonical_url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "date": "2026-12-10T07:27:01Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "canonical_url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "date": "2026-12-10T06:41:22Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "canonical_url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "date": "2026-12-10T06:25:53Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "date": "2026-12-10T06:20:08Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+      "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation",
+      "canonical_url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation",
+      "date": "2026-12-10T00:22:19Z",
+      "source": "Cisco Talos",
+      "weight": 2,
+      "cves": [
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ],
+      "tags": [
+        "cve"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical Remote Code Execution Vulnerability in F5 BIG-IP APM (CVE-2026-145717)",
+      "link": "https://labs.beazley.security/advisories/BSL-A1261",
+      "canonical_url": "https://labs.beazley.security/advisories/BSL-A1261",
+      "date": "2026-12-09T23:00:00Z",
+      "source": "Beazley Security Labs Advisories",
+      "weight": 2,
+      "cves": [
+        "CVE-2026-145717"
+      ],
+      "tags": [
+        "cve"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+      "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
+      "canonical_url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
+      "date": "2026-12-09T22:30:29Z",
+      "source": "Unit 42",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+      "link": "https://darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+      "canonical_url": "https://darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+      "date": "2026-12-09T21:14:07Z",
+      "source": "DarkReading",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+        {
+          "name": "Cobalt",
+          "url": "/cobalt",
+          "matched_alias": "cobalt"
+        }
+      ]
+    },
+    {
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "canonical_url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "date": "2026-12-09T17:28:54Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Update Chrome to fix six critical vulnerabilities",
+      "link": "https://malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities",
+      "canonical_url": "https://malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities",
+      "date": "2026-12-09T16:33:04Z",
+      "source": "Malwarebytes",
+      "weight": 1,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+      "link": "https://darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+      "canonical_url": "https://darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+      "date": "2026-12-09T15:41:45Z",
+      "source": "DarkReading",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "canonical_url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "date": "2026-12-09T14:27:04Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
     {
       "title": "Australia Post Data Breach Impacts 5.3 Million People",
       "link": "https://securityweek.com/australia-post-data-breach-impacts-5-3-million-people",
@@ -122,6 +586,23 @@
       ]
     },
     {
+      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+      "link": "https://cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+      "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-09T12:00:00Z",
+      "source": "CISA Advisories",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
       "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
       "link": "https://securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure",
       "canonical_url": "https://securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure",
@@ -201,6 +682,23 @@
       ],
       "tags": [
 
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical Code Injection Vulnerability in Cisco Secure Email Gateway Under Active Exploitation (CVE-2026-131530)",
+      "link": "https://labs.beazley.security/advisories/BSL-A1260",
+      "canonical_url": "https://labs.beazley.security/advisories/BSL-A1260",
+      "date": "2026-12-09T08:00:00Z",
+      "source": "Beazley Security Labs Advisories",
+      "weight": 2,
+      "cves": [
+        "CVE-2026-131530"
+      ],
+      "tags": [
+        "cve"
       ],
       "actors": [
 
@@ -557,6 +1055,23 @@
       "date": "2026-12-08T09:59:15Z",
       "source": "Elastic Security",
       "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "The ARTEX Wake-Up Call: Why Response Speed Is Cybersecurity’s New Metric",
+      "link": "https://paloaltonetworks.com/blog/2026/12/the-artex-wake-up-call-why-response-speed-is-cybersecuritys-new-metric",
+      "canonical_url": "https://paloaltonetworks.com/blog/2026/12/the-artex-wake-up-call-why-response-speed-is-cybersecuritys-new-metric",
+      "date": "2026-12-08T09:38:31Z",
+      "source": "Palo Alto Networks",
+      "weight": 1,
       "cves": [
 
       ],
