@@ -1,5 +1,505 @@
 [
   {
+    "title": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
+    "link": "https://elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
+    "canonical_url": "https://elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
+    "date": "2026-12-11T16:45:00Z",
+    "source": "Elastic Security",
+    "cves": [
+
+    ],
+    "tags": [
+      "ransomware"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "date": "2026-12-11T16:41:37Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+    "link": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+    "canonical_url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+    "date": "2026-12-11T16:28:00Z",
+    "source": "The Record",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero",
+    "link": "https://rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
+    "canonical_url": "https://rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
+    "date": "2026-12-11T16:27:18Z",
+    "source": "Rapid7",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "tags": [
+      "cve"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Nestlé confirms hackers accessed employee, consumer, and partner data",
+    "link": "https://malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data",
+    "canonical_url": "https://malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data",
+    "date": "2026-12-11T16:07:06Z",
+    "source": "Malwarebytes",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Hackers reportedly breached two Pentagon networks",
+    "link": "https://malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks",
+    "canonical_url": "https://malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks",
+    "date": "2026-12-11T14:30:18Z",
+    "source": "Malwarebytes",
+    "cves": [
+
+    ],
+    "tags": [
+      "breach"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+    "link": "https://securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time",
+    "canonical_url": "https://securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time",
+    "date": "2026-12-11T14:15:00Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "2027 Cybersecurity Predictions: AI, Attackers, and Exposure",
+    "link": "https://rapid7.com/blog/post/it-2027-cybersecurity-predictions-ai-attackers-exposure",
+    "canonical_url": "https://rapid7.com/blog/post/it-2027-cybersecurity-predictions-ai-attackers-exposure",
+    "date": "2026-12-11T14:00:00Z",
+    "source": "Rapid7",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+    "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "canonical_url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "date": "2026-12-11T13:37:18Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+    "link": "https://securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack",
+    "canonical_url": "https://securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack",
+    "date": "2026-12-11T13:32:50Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+    "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model",
+    "canonical_url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model",
+    "date": "2026-12-11T13:07:34Z",
+    "source": "KrebsOnSecurity",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+    "link": "https://securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure",
+    "canonical_url": "https://securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure",
+    "date": "2026-12-11T12:15:28Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+      "ransomware"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+    "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "canonical_url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "date": "2026-12-11T12:00:03Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+      "breach"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Avant Data Breach Impacts Close to 11 Million People",
+    "link": "https://securityweek.com/avant-data-breach-impacts-close-to-11-million-people",
+    "canonical_url": "https://securityweek.com/avant-data-breach-impacts-close-to-11-million-people",
+    "date": "2026-12-11T11:54:55Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+      "breach"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
+    "link": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+    "canonical_url": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+    "date": "2026-12-11T11:30:00Z",
+    "source": "The Record",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+    "link": "https://securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability",
+    "canonical_url": "https://securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability",
+    "date": "2026-12-11T10:42:05Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Post-quantum Readiness Starts With Visibility: What Rapid7 Vulnerability Management Can Already Show You",
+    "link": "https://rapid7.com/blog/post/post-quantum-readiness-starts-with-visibility-what-rapid7-vulnerability-management-can-already-show-you",
+    "canonical_url": "https://rapid7.com/blog/post/post-quantum-readiness-starts-with-visibility-what-rapid7-vulnerability-management-can-already-show-you",
+    "date": "2026-12-11T09:59:24Z",
+    "source": "Rapid7",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+    "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+    "canonical_url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+    "date": "2026-12-11T09:19:37Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+    "link": "https://securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says",
+    "canonical_url": "https://securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says",
+    "date": "2026-12-11T08:15:39Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+    "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+    "canonical_url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+    "date": "2026-12-11T07:19:57Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+    "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+    "canonical_url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+    "date": "2026-12-11T07:06:30Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+    "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+    "canonical_url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+    "date": "2026-12-11T06:35:13Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+    "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "canonical_url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "date": "2026-12-11T05:03:54Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Microsoft Releases Update to Address CVE-2026-105519",
+    "link": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519",
+    "canonical_url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519",
+    "date": "2026-12-11T01:30:30Z",
+    "source": "Cisco Talos",
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "tags": [
+      "cve"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
+    "link": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
+    "canonical_url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
+    "date": "2026-12-10T22:01:00Z",
+    "source": "The Record",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+    "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries",
+    "canonical_url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries",
+    "date": "2026-12-10T21:02:53Z",
+    "source": "Ars Technica",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
+    "link": "https://elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis",
+    "canonical_url": "https://elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis",
+    "date": "2026-12-10T20:00:00Z",
+    "source": "Elastic Security",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Planning for the holidays, and your next cybersecurity event",
+    "link": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event",
+    "canonical_url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event",
+    "date": "2026-12-10T19:00:00Z",
+    "source": "Cisco Talos",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+    "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
+    "canonical_url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
+    "date": "2026-12-10T18:07:29Z",
+    "source": "Unit 42",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+    "canonical_url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+    "date": "2026-12-10T18:07:02Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Emperador Ransomware Attack Spills From One Company to Another",
+    "link": "https://darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+    "canonical_url": "https://darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+    "date": "2026-12-10T16:33:02Z",
+    "source": "DarkReading",
+    "cves": [
+
+    ],
+    "tags": [
+      "ransomware"
+    ],
+    "actors": [
+      {
+        "name": "Emperador",
+        "url": "/emperador",
+        "matched_alias": "emperador"
+      }
+    ]
+  },
+  {
     "title": "Cybersecurity 2027 | The Year Ahead in Agents, Trust and Resilience",
     "link": "https://sentinelone.com/blog/cybersecurity-2027-the-year-ahead-in-agents-trust-and-resilience",
     "canonical_url": "https://sentinelone.com/blog/cybersecurity-2027-the-year-ahead-in-agents-trust-and-resilience",
@@ -160,6 +660,38 @@
     ]
   },
   {
+    "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+    "link": "https://cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+    "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+    "date": "2026-12-10T12:00:00Z",
+    "source": "CISA Advisories",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "link": "https://cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "date": "2026-12-10T12:00:00Z",
+    "source": "CISA Advisories",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
     "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
     "link": "https://securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability",
     "canonical_url": "https://securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability",
@@ -304,6 +836,38 @@
     ]
   },
   {
+    "title": "Critical Vulnerabilities in Citrix Products: December 2026 NetScaler Security Bulletin",
+    "link": "https://labs.beazley.security/advisories/BSL-A1262",
+    "canonical_url": "https://labs.beazley.security/advisories/BSL-A1262",
+    "date": "2026-12-10T06:00:00Z",
+    "source": "Beazley Security Labs Advisories",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Microsoft Releases Out-of-Band IIS Update for Actively Exploited Flaw (CVE-2026-105519)",
+    "link": "https://labs.beazley.security/advisories/BSL-A1263",
+    "canonical_url": "https://labs.beazley.security/advisories/BSL-A1263",
+    "date": "2026-12-10T06:00:00Z",
+    "source": "Beazley Security Labs Advisories",
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "tags": [
+      "cve"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
     "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
     "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation",
     "canonical_url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation",
@@ -331,22 +895,6 @@
     ],
     "tags": [
       "cve"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
-    "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
-    "canonical_url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
-    "date": "2026-12-09T22:30:29Z",
-    "source": "Unit 42",
-    "cves": [
-
-    ],
-    "tags": [
-
     ],
     "actors": [
 
@@ -4433,22 +4981,6 @@
     ]
   },
   {
-    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-    "link": "https://cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-    "canonical_url": "https://cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-    "date": "2026-11-20T12:00:00Z",
-    "source": "CISA Advisories",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
     "title": "SBC Medical Group Data Breach Impacts Over 2 Million",
     "link": "https://securityweek.com/sbc-medical-group-data-breach-impacts-over-2-million",
     "canonical_url": "https://securityweek.com/sbc-medical-group-data-breach-impacts-over-2-million",
@@ -7590,550 +8122,6 @@
     "link": "https://thehackernews.com/2026/11/hackers-hide-linux-backdoor-in-control.html",
     "canonical_url": "https://thehackernews.com/2026/11/hackers-hide-linux-backdoor-in-control.html",
     "date": "2026-11-06T05:58:54Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Threat actors use agentic AI tooling to find and abuse exposed secrets",
-    "link": "https://microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets",
-    "canonical_url": "https://microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets",
-    "date": "2026-11-05T23:46:50Z",
-    "source": "Microsoft Security",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Meet *sshole, the vulnerability that lets hackers SSH into Linux devices",
-    "link": "https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password",
-    "canonical_url": "https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password",
-    "date": "2026-11-05T23:09:36Z",
-    "source": "Ars Technica",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Queens Public Library says ransomware attack disrupted Wi-Fi, on-site computers",
-    "link": "https://therecord.media/queens-library-ransomware-causes-disruptions",
-    "canonical_url": "https://therecord.media/queens-library-ransomware-causes-disruptions",
-    "date": "2026-11-05T22:08:00Z",
-    "source": "The Record",
-    "cves": [
-
-    ],
-    "tags": [
-      "ransomware"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "What We Missed: Knicks Phishing Test Goes Out of Bounds",
-    "link": "https://darkreading.com/cyber-risk/what-we-missed-knicks-phishing-test-out-of-bounds",
-    "canonical_url": "https://darkreading.com/cyber-risk/what-we-missed-knicks-phishing-test-out-of-bounds",
-    "date": "2026-11-05T21:00:47Z",
-    "source": "DarkReading",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "APT29's Watering Holes Target Thousands of Mobile Users",
-    "link": "https://darkreading.com/mobile-security/apt29-watering-holes-target-mobile-users",
-    "canonical_url": "https://darkreading.com/mobile-security/apt29-watering-holes-target-mobile-users",
-    "date": "2026-11-05T20:05:39Z",
-    "source": "DarkReading",
-    "cves": [
-
-    ],
-    "tags": [
-      "apt"
-    ],
-    "actors": [
-      {
-        "name": "APT29",
-        "url": "/apt29",
-        "matched_alias": "apt29"
-      }
-    ]
-  },
-  {
-    "title": "Russian state-linked hackers target iPhone, Android devices in zero-click espionage campaign",
-    "link": "https://therecord.media/russia-hackers-smartphone-cyberattacks",
-    "canonical_url": "https://therecord.media/russia-hackers-smartphone-cyberattacks",
-    "date": "2026-11-05T17:00:00Z",
-    "source": "The Record",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Email threat landscape: Q3 2026 trends and insights",
-    "link": "https://microsoft.com/en-us/security/blog/2026/11/05/email-threat-landscape-q3-2026-trends-and-insights",
-    "canonical_url": "https://microsoft.com/en-us/security/blog/2026/11/05/email-threat-landscape-q3-2026-trends-and-insights",
-    "date": "2026-11-05T16:00:00Z",
-    "source": "Microsoft Security",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "ThreatsDay: Apache OFBiz RCE, DreamHost Breach, DeFi Site Hijacks + 17 More Stories",
-    "link": "https://thehackernews.com/2026/11/threatsday-apache-ofbiz-rce-dreamhost.html",
-    "canonical_url": "https://thehackernews.com/2026/11/threatsday-apache-ofbiz-rce-dreamhost.html",
-    "date": "2026-11-05T14:41:10Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-      "breach"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Bank Phishing Sites Show Fake ‘Suspended’ Pages to Evade Takedowns",
-    "link": "https://securityweek.com/bank-phishing-sites-show-fake-suspended-pages-to-evade-takedowns",
-    "canonical_url": "https://securityweek.com/bank-phishing-sites-show-fake-suspended-pages-to-evade-takedowns",
-    "date": "2026-11-05T13:22:12Z",
-    "source": "SecurityWeek",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Cyberattack Hits French Blood Bank Site but No Blood Products Are Compromised",
-    "link": "https://securityweek.com/cyberattack-hits-french-blood-bank-site-but-no-blood-products-are-compromised",
-    "canonical_url": "https://securityweek.com/cyberattack-hits-french-blood-bank-site-but-no-blood-products-are-compromised",
-    "date": "2026-11-05T12:58:32Z",
-    "source": "SecurityWeek",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Zyxel Switch Hacks Blamed on Patched Flaw Actually Exploited a Zero-Day",
-    "link": "https://securityweek.com/zyxel-switch-hacks-blamed-on-patched-flaw-actually-exploited-a-zero-day",
-    "canonical_url": "https://securityweek.com/zyxel-switch-hacks-blamed-on-patched-flaw-actually-exploited-a-zero-day",
-    "date": "2026-11-05T10:56:41Z",
-    "source": "SecurityWeek",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Russia-Linked Hackers Hit iOS, Android Devices With Exploit Chains via Watering Holes",
-    "link": "https://securityweek.com/russia-linked-hackers-hit-ios-android-devices-with-exploit-chains-via-watering-holes",
-    "canonical_url": "https://securityweek.com/russia-linked-hackers-hit-ios-android-devices-with-exploit-chains-via-watering-holes",
-    "date": "2026-11-05T10:37:13Z",
-    "source": "SecurityWeek",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "OpenAI Finds GPT-6 Astra Quietly Holding Back on Internal Red-Teaming, Exploit Tasks",
-    "link": "https://securityweek.com/openai-finds-gpt-6-astra-quietly-holding-back-on-internal-red-teaming-exploit-tasks",
-    "canonical_url": "https://securityweek.com/openai-finds-gpt-6-astra-quietly-holding-back-on-internal-red-teaming-exploit-tasks",
-    "date": "2026-11-05T10:02:00Z",
-    "source": "SecurityWeek",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "The SOC Files 5: Ghost in the pipeline, or a fileless SharePoint breach by Storm-2603",
-    "link": "https://securelist.com/storm-2603-fileless-toolshell-attack/121467",
-    "canonical_url": "https://securelist.com/storm-2603-fileless-toolshell-attack/121467",
-    "date": "2026-11-05T10:00:11Z",
-    "source": "Securelist",
-    "cves": [
-
-    ],
-    "tags": [
-      "breach"
-    ],
-    "actors": [
-      {
-        "name": "Storm-2603",
-        "url": "/storm-2603",
-        "matched_alias": "storm-2603"
-      }
-    ]
-  },
-  {
-    "title": "Zyxel GS1900 Patch Fails to Block Zero-Day Exploit Allowing Root Command Execution",
-    "link": "https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html",
-    "canonical_url": "https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html",
-    "date": "2026-11-05T07:06:33Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Hackers Exploit Patched Apple Flaw to Deliver Info-Stealing Malware, CISA Says",
-    "link": "https://thehackernews.com/2026/11/hackers-exploit-patched-apple-flaw-to.html",
-    "canonical_url": "https://thehackernews.com/2026/11/hackers-exploit-patched-apple-flaw-to.html",
-    "date": "2026-11-05T05:17:04Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Hackers exploited iOS and Android flaws to infect phones",
-    "link": "https://arstechnica.com/security/2026/11/hackers-exploited-ios-and-android-flaws-to-infect-phones",
-    "canonical_url": "https://arstechnica.com/security/2026/11/hackers-exploited-ios-and-android-flaws-to-infect-phones",
-    "date": "2026-11-04T22:26:49Z",
-    "source": "Ars Technica",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Canadian extradited to US for allegedly hacking schools in at least four states",
-    "link": "https://therecord.media/canadian-nationals-accused-us-education-hacks-cryptomining",
-    "canonical_url": "https://therecord.media/canadian-nationals-accused-us-education-hacks-cryptomining",
-    "date": "2026-11-04T19:17:00Z",
-    "source": "The Record",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "French bank confirms cyber heist, hackers suspected to have stolen an estimated $133 million",
-    "link": "https://therecord.media/french-bank-confirms-cyber-heist",
-    "canonical_url": "https://therecord.media/french-bank-confirms-cyber-heist",
-    "date": "2026-11-04T18:58:00Z",
-    "source": "The Record",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Debian and Ubuntu APT Flaw Lets MitM Attackers Swap Verified Packages and Run Code as Root",
-    "link": "https://thehackernews.com/2026/11/debian-and-ubuntu-apt-flaw-lets-mitm.html",
-    "canonical_url": "https://thehackernews.com/2026/11/debian-and-ubuntu-apt-flaw-lets-mitm.html",
-    "date": "2026-11-04T17:00:46Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-      "apt"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "SonicWall Won't Patch EoL GMS Flaws That Could Expose Files, Alter Database Records",
-    "link": "https://thehackernews.com/2026/11/sonicwall-wont-patch-eol-gms-flaws-that.html",
-    "canonical_url": "https://thehackernews.com/2026/11/sonicwall-wont-patch-eol-gms-flaws-that.html",
-    "date": "2026-11-04T17:00:38Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Google, Partners Disrupt 1.3 Million-Device-Strong XCPE Botnet",
-    "link": "https://darkreading.com/endpoint-security/google-13-million-device-strong-xcpe-botnet",
-    "canonical_url": "https://darkreading.com/endpoint-security/google-13-million-device-strong-xcpe-botnet",
-    "date": "2026-11-04T16:24:08Z",
-    "source": "DarkReading",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Ukrainian news outlet Kyiv Independent hit by suspected Russian cyberattack",
-    "link": "https://therecord.media/ukraine-kyiv-independent-cyberattack",
-    "canonical_url": "https://therecord.media/ukraine-kyiv-independent-cyberattack",
-    "date": "2026-11-04T16:15:00Z",
-    "source": "The Record",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Binance says hackers who stole billions in crypto spent months planning heist",
-    "link": "https://arstechnica.com/information-technology/2026/11/binance-says-hackers-who-stole-billions-in-crypto-spent-months-planning-heist",
-    "canonical_url": "https://arstechnica.com/information-technology/2026/11/binance-says-hackers-who-stole-billions-in-crypto-spent-months-planning-heist",
-    "date": "2026-11-04T16:06:03Z",
-    "source": "Ars Technica",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "APT29-Linked Hackers Hijack Web Analytics Script to Deliver iOS and Android Exploits",
-    "link": "https://thehackernews.com/2026/11/apt29-linked-hackers-hijack-web.html",
-    "canonical_url": "https://thehackernews.com/2026/11/apt29-linked-hackers-hijack-web.html",
-    "date": "2026-11-04T14:27:52Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-      "apt"
-    ],
-    "actors": [
-      {
-        "name": "APT29",
-        "url": "/apt29",
-        "matched_alias": "apt29"
-      }
-    ]
-  },
-  {
-    "title": "Cyberattack wipes cloud data at major Russian hosting provider Beget",
-    "link": "https://therecord.media/russia-cyberattack-beget-cloud",
-    "canonical_url": "https://therecord.media/russia-cyberattack-beget-cloud",
-    "date": "2026-11-04T14:00:00Z",
-    "source": "The Record",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "HYFLOCK Ransomware Evolves with New Builds and Encryption Weaknesses",
-    "link": "https://blog.checkpoint.com/security/hyflock-ransomware-evolves-with-new-builds-and-encryption-weaknesses",
-    "canonical_url": "https://blog.checkpoint.com/security/hyflock-ransomware-evolves-with-new-builds-and-encryption-weaknesses",
-    "date": "2026-11-04T13:00:18Z",
-    "source": "Check Point",
-    "cves": [
-
-    ],
-    "tags": [
-      "ransomware"
-    ],
-    "actors": [
-      {
-        "name": "Hyflock",
-        "url": "/hyflock",
-        "matched_alias": "hyflock"
-      }
-    ]
-  },
-  {
-    "title": "Modernising threat hunting: Using Semantic Search to Find Risky AI Agent Behavior",
-    "link": "https://elastic.co/security-labs/blog/ai-agent-session-monitoring-embedding-models",
-    "canonical_url": "https://elastic.co/security-labs/blog/ai-agent-session-monitoring-embedding-models",
-    "date": "2026-11-04T12:45:02Z",
-    "source": "Elastic Security",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "China-Aligned Hackers Hijack Sogou Input Method DNS Requests to Deploy DarkVigil Backdoor",
-    "link": "https://thehackernews.com/2026/11/china-aligned-hackers-hijack-sogou.html",
-    "canonical_url": "https://thehackernews.com/2026/11/china-aligned-hackers-hijack-sogou.html",
-    "date": "2026-11-04T11:24:31Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Malicious cPGuard Updates Served in OpsShield Supply Chain Attack",
-    "link": "https://securityweek.com/malicious-cpguard-updates-served-in-opsshield-supply-chain-attack",
-    "canonical_url": "https://securityweek.com/malicious-cpguard-updates-served-in-opsshield-supply-chain-attack",
-    "date": "2026-11-04T10:54:48Z",
-    "source": "SecurityWeek",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Russian Police Arrest 3 Suspected VasyGrek Hackers, Dismantle Criminal Infrastructure",
-    "link": "https://thehackernews.com/2026/11/russian-police-arrest-3-suspected.html",
-    "canonical_url": "https://thehackernews.com/2026/11/russian-police-arrest-3-suspected.html",
-    "date": "2026-11-04T08:17:11Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "High-Severity Remote Code Execution Vulnerability in WordPress Core Under Active Exploitation (CVE-2026-119977)",
-    "link": "https://labs.beazley.security/advisories/BSL-A1241",
-    "canonical_url": "https://labs.beazley.security/advisories/BSL-A1241",
-    "date": "2026-11-04T08:00:00Z",
-    "source": "Beazley Security Labs Advisories",
-    "cves": [
-      "CVE-2026-119977"
-    ],
-    "tags": [
-      "cve"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Google Issues Patches for Critical Android Flaw That Could Allow RCE Without User Interaction",
-    "link": "https://thehackernews.com/2026/11/google-patches-critical-android-flaw.html",
-    "canonical_url": "https://thehackernews.com/2026/11/google-patches-critical-android-flaw.html",
-    "date": "2026-11-04T07:46:15Z",
     "source": "The Hacker News",
     "cves": [
 

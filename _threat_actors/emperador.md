@@ -30,3 +30,9 @@ Emperador is an active extortion or ransomware group tracked by RansomLook.
 ## References
 *References pending cataloguing.*
 
+## Recent News
+*Latest articles from security news feeds mentioning this actor.*
+
+- [Emperador Ransomware Attack Spills From One Company to Another](https://darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another)
+  DarkReading — 2026-12-10 — tags: ransomware
+

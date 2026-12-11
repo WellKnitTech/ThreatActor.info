@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-10T16:21:15Z",
+  "updated": "2026-12-11T17:37:40Z",
   "window_days": 14,
   "display_items": 100,
   "item_count": 100,
-  "item_count_total": 1146,
+  "item_count_total": 1179,
   "retention": "additive_archive",
   "archive_dir": "data/news/archive",
   "archive_months": [
@@ -27,13 +27,13 @@
     },
     {
       "month": "2026-11",
-      "item_count": 378,
+      "item_count": 377,
       "path": "data/news/archive/2026-11.json",
       "api_path": "/api/news/by-month/2026-11.json"
     },
     {
       "month": "2026-12",
-      "item_count": 162,
+      "item_count": 196,
       "path": "data/news/archive/2026-12.json",
       "api_path": "/api/news/by-month/2026-12.json"
     }
@@ -67,256 +67,756 @@
     "BleepingComputer": {
       "ok": true,
       "items": 15,
-      "latency_ms": 881,
-      "fetch_ms": 108,
-      "parse_ms": 22,
+      "latency_ms": 626,
+      "fetch_ms": 349,
+      "parse_ms": 10,
       "url": "https://feeds.feedburner.com/BleepingComputer",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:19Z",
+      "last_success_at": "2026-12-11T17:35:38Z",
       "unhealthy": false
     },
     "The Hacker News": {
       "ok": true,
       "items": 15,
-      "latency_ms": 383,
-      "fetch_ms": 374,
+      "latency_ms": 376,
+      "fetch_ms": 366,
       "parse_ms": 5,
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:19Z",
+      "last_success_at": "2026-12-11T17:35:38Z",
       "unhealthy": false
     },
     "KrebsOnSecurity": {
       "ok": true,
       "items": 10,
-      "latency_ms": 342,
-      "fetch_ms": 128,
-      "parse_ms": 202,
+      "latency_ms": 284,
+      "fetch_ms": 146,
+      "parse_ms": 133,
       "url": "https://krebsonsecurity.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:19Z",
+      "last_success_at": "2026-12-11T17:35:38Z",
       "unhealthy": false
     },
     "DarkReading": {
       "ok": true,
       "items": 15,
-      "latency_ms": 564,
-      "fetch_ms": 555,
-      "parse_ms": 6,
+      "latency_ms": 613,
+      "fetch_ms": 603,
+      "parse_ms": 5,
       "url": "https://www.darkreading.com/rss.xml",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:19Z",
+      "last_success_at": "2026-12-11T17:35:38Z",
       "unhealthy": false
     },
     "SecurityWeek": {
       "ok": true,
       "items": 10,
-      "latency_ms": 343,
-      "fetch_ms": 151,
-      "parse_ms": 187,
+      "latency_ms": 283,
+      "fetch_ms": 78,
+      "parse_ms": 190,
       "url": "https://www.securityweek.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:19Z",
+      "last_success_at": "2026-12-11T17:35:38Z",
       "unhealthy": false
     },
     "The Record": {
       "ok": true,
       "items": 5,
-      "latency_ms": 343,
+      "latency_ms": 286,
       "fetch_ms": 184,
-      "parse_ms": 156,
+      "parse_ms": 101,
       "url": "https://therecord.media/feed",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:19Z",
+      "last_success_at": "2026-12-11T17:35:38Z",
       "unhealthy": false
     },
     "CISA Advisories": {
       "ok": true,
       "items": 15,
-      "latency_ms": 100,
-      "fetch_ms": 43,
-      "parse_ms": 57,
+      "latency_ms": 152,
+      "fetch_ms": 126,
+      "parse_ms": 25,
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:19Z",
+      "last_success_at": "2026-12-11T17:35:38Z",
       "unhealthy": false
     },
     "Microsoft Security": {
       "ok": true,
       "items": 10,
-      "latency_ms": 200,
-      "fetch_ms": 192,
-      "parse_ms": 8,
+      "latency_ms": 216,
+      "fetch_ms": 209,
+      "parse_ms": 7,
       "url": "https://www.microsoft.com/en-us/security/blog/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:19Z",
+      "last_success_at": "2026-12-11T17:35:38Z",
       "unhealthy": false
     },
     "Cisco Talos": {
       "ok": true,
       "items": 15,
-      "latency_ms": 190,
-      "fetch_ms": 179,
-      "parse_ms": 8,
+      "latency_ms": 79,
+      "fetch_ms": 70,
+      "parse_ms": 9,
       "url": "https://blog.talosintelligence.com/rss/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:19Z",
+      "last_success_at": "2026-12-11T17:35:38Z",
       "unhealthy": false
     },
     "Securelist": {
       "ok": true,
       "items": 10,
-      "latency_ms": 1348,
-      "fetch_ms": 1338,
-      "parse_ms": 10,
+      "latency_ms": 1423,
+      "fetch_ms": 1411,
+      "parse_ms": 12,
       "url": "https://securelist.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:20Z",
+      "last_success_at": "2026-12-11T17:35:39Z",
       "unhealthy": false
     },
     "Malwarebytes": {
       "ok": true,
       "items": 15,
-      "latency_ms": 206,
-      "fetch_ms": 199,
-      "parse_ms": 6,
+      "latency_ms": 100,
+      "fetch_ms": 93,
+      "parse_ms": 7,
       "url": "https://www.malwarebytes.com/blog/feed",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:19Z",
+      "last_success_at": "2026-12-11T17:35:38Z",
       "unhealthy": false
     },
     "Unit 42": {
       "ok": true,
       "items": 15,
-      "latency_ms": 96,
-      "fetch_ms": 86,
+      "latency_ms": 86,
+      "fetch_ms": 77,
       "parse_ms": 9,
       "url": "https://unit42.paloaltonetworks.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:19Z",
+      "last_success_at": "2026-12-11T17:35:38Z",
       "unhealthy": false
     },
     "Palo Alto Networks": {
       "ok": true,
       "items": 10,
-      "latency_ms": 288,
-      "fetch_ms": 282,
-      "parse_ms": 5,
+      "latency_ms": 324,
+      "fetch_ms": 318,
+      "parse_ms": 6,
       "url": "https://blog.paloaltonetworks.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:19Z",
+      "last_success_at": "2026-12-11T17:35:38Z",
       "unhealthy": false
     },
     "Elastic Security": {
       "ok": true,
       "items": 15,
-      "latency_ms": 164,
-      "fetch_ms": 155,
-      "parse_ms": 9,
+      "latency_ms": 368,
+      "fetch_ms": 357,
+      "parse_ms": 10,
       "url": "https://www.elastic.co/security-labs/rss/feed.xml",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:19Z",
+      "last_success_at": "2026-12-11T17:35:38Z",
       "unhealthy": false
     },
     "Cloudflare": {
       "ok": true,
       "items": 15,
-      "latency_ms": 129,
-      "fetch_ms": 121,
-      "parse_ms": 8,
+      "latency_ms": 82,
+      "fetch_ms": 72,
+      "parse_ms": 10,
       "url": "https://blog.cloudflare.com/rss/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:19Z",
+      "last_success_at": "2026-12-11T17:35:38Z",
       "unhealthy": false
     },
     "Check Point": {
       "ok": true,
       "items": 10,
-      "latency_ms": 164,
-      "fetch_ms": 159,
+      "latency_ms": 56,
+      "fetch_ms": 52,
       "parse_ms": 4,
       "url": "https://blog.checkpoint.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:19Z",
+      "last_success_at": "2026-12-11T17:35:38Z",
       "unhealthy": false
     },
     "SentinelOne": {
       "ok": true,
       "items": 10,
-      "latency_ms": 185,
-      "fetch_ms": 179,
-      "parse_ms": 7,
+      "latency_ms": 100,
+      "fetch_ms": 92,
+      "parse_ms": 6,
       "url": "https://www.sentinelone.com/blog/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:20Z",
+      "last_success_at": "2026-12-11T17:35:38Z",
       "unhealthy": false
     },
     "Rapid7": {
       "ok": true,
       "items": 15,
-      "latency_ms": 416,
-      "fetch_ms": 410,
-      "parse_ms": 6,
+      "latency_ms": 167,
+      "fetch_ms": 159,
+      "parse_ms": 8,
       "url": "https://www.rapid7.com/blog/rss",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:20Z",
+      "last_success_at": "2026-12-11T17:35:38Z",
       "unhealthy": false
     },
     "Ars Technica": {
       "ok": true,
       "items": 15,
-      "latency_ms": 726,
-      "fetch_ms": 716,
-      "parse_ms": 9,
+      "latency_ms": 532,
+      "fetch_ms": 521,
+      "parse_ms": 11,
       "url": "https://arstechnica.com/security/rss",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:20Z",
+      "last_success_at": "2026-12-11T17:35:39Z",
       "unhealthy": false
     },
     "TechCrunch": {
       "ok": true,
       "items": 15,
-      "latency_ms": 412,
-      "fetch_ms": 405,
-      "parse_ms": 7,
+      "latency_ms": 51,
+      "fetch_ms": 38,
+      "parse_ms": 10,
       "url": "https://techcrunch.com/tag/security/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:20Z",
+      "last_success_at": "2026-12-11T17:35:38Z",
       "unhealthy": false
     },
     "Wired Security": {
       "ok": true,
       "items": 15,
-      "latency_ms": 92,
-      "fetch_ms": 83,
-      "parse_ms": 9,
+      "latency_ms": 84,
+      "fetch_ms": 58,
+      "parse_ms": 25,
       "url": "https://www.wired.com/feed/category/security/latest/rss",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:20Z",
+      "last_success_at": "2026-12-11T17:35:38Z",
       "unhealthy": false
     },
     "Beazley Security Labs Articles": {
       "ok": true,
       "items": 10,
-      "latency_ms": 580,
-      "fetch_ms": 575,
-      "parse_ms": 4,
+      "latency_ms": 387,
+      "fetch_ms": 381,
+      "parse_ms": 6,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:21Z",
+      "last_success_at": "2026-12-11T17:35:40Z",
       "unhealthy": false
     },
     "Beazley Security Labs Advisories": {
       "ok": true,
       "items": 10,
-      "latency_ms": 559,
-      "fetch_ms": 556,
-      "parse_ms": 3,
+      "latency_ms": 435,
+      "fetch_ms": 430,
+      "parse_ms": 4,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-10T16:19:21Z",
+      "last_success_at": "2026-12-11T17:35:40Z",
       "unhealthy": false
     }
   },
   "items": [
+    {
+      "title": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
+      "link": "https://elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
+      "canonical_url": "https://elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
+      "date": "2026-12-11T16:45:00Z",
+      "source": "Elastic Security",
+      "cves": [
+
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "date": "2026-12-11T16:41:37Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+      "link": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+      "canonical_url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+      "date": "2026-12-11T16:28:00Z",
+      "source": "The Record",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero",
+      "link": "https://rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
+      "canonical_url": "https://rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
+      "date": "2026-12-11T16:27:18Z",
+      "source": "Rapid7",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "tags": [
+        "cve"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Nestlé confirms hackers accessed employee, consumer, and partner data",
+      "link": "https://malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data",
+      "canonical_url": "https://malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data",
+      "date": "2026-12-11T16:07:06Z",
+      "source": "Malwarebytes",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Hackers reportedly breached two Pentagon networks",
+      "link": "https://malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks",
+      "canonical_url": "https://malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks",
+      "date": "2026-12-11T14:30:18Z",
+      "source": "Malwarebytes",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+      "link": "https://securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time",
+      "canonical_url": "https://securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time",
+      "date": "2026-12-11T14:15:00Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "2027 Cybersecurity Predictions: AI, Attackers, and Exposure",
+      "link": "https://rapid7.com/blog/post/it-2027-cybersecurity-predictions-ai-attackers-exposure",
+      "canonical_url": "https://rapid7.com/blog/post/it-2027-cybersecurity-predictions-ai-attackers-exposure",
+      "date": "2026-12-11T14:00:00Z",
+      "source": "Rapid7",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "date": "2026-12-11T13:37:18Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+      "link": "https://securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack",
+      "canonical_url": "https://securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack",
+      "date": "2026-12-11T13:32:50Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model",
+      "canonical_url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model",
+      "date": "2026-12-11T13:07:34Z",
+      "source": "KrebsOnSecurity",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+      "link": "https://securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure",
+      "canonical_url": "https://securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure",
+      "date": "2026-12-11T12:15:28Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "canonical_url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "date": "2026-12-11T12:00:03Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Avant Data Breach Impacts Close to 11 Million People",
+      "link": "https://securityweek.com/avant-data-breach-impacts-close-to-11-million-people",
+      "canonical_url": "https://securityweek.com/avant-data-breach-impacts-close-to-11-million-people",
+      "date": "2026-12-11T11:54:55Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
+      "link": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+      "canonical_url": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+      "date": "2026-12-11T11:30:00Z",
+      "source": "The Record",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+      "link": "https://securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability",
+      "canonical_url": "https://securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability",
+      "date": "2026-12-11T10:42:05Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Post-quantum Readiness Starts With Visibility: What Rapid7 Vulnerability Management Can Already Show You",
+      "link": "https://rapid7.com/blog/post/post-quantum-readiness-starts-with-visibility-what-rapid7-vulnerability-management-can-already-show-you",
+      "canonical_url": "https://rapid7.com/blog/post/post-quantum-readiness-starts-with-visibility-what-rapid7-vulnerability-management-can-already-show-you",
+      "date": "2026-12-11T09:59:24Z",
+      "source": "Rapid7",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "canonical_url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "date": "2026-12-11T09:19:37Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+      "link": "https://securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says",
+      "canonical_url": "https://securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says",
+      "date": "2026-12-11T08:15:39Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+      "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "canonical_url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "date": "2026-12-11T07:19:57Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "canonical_url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "date": "2026-12-11T07:06:30Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "date": "2026-12-11T06:35:13Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "canonical_url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "date": "2026-12-11T05:03:54Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Microsoft Releases Update to Address CVE-2026-105519",
+      "link": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519",
+      "canonical_url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519",
+      "date": "2026-12-11T01:30:30Z",
+      "source": "Cisco Talos",
+      "cves": [
+        "CVE-2026-105519"
+      ],
+      "tags": [
+        "cve"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
+      "link": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
+      "canonical_url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
+      "date": "2026-12-10T22:01:00Z",
+      "source": "The Record",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries",
+      "canonical_url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries",
+      "date": "2026-12-10T21:02:53Z",
+      "source": "Ars Technica",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
+      "link": "https://elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis",
+      "canonical_url": "https://elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis",
+      "date": "2026-12-10T20:00:00Z",
+      "source": "Elastic Security",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Planning for the holidays, and your next cybersecurity event",
+      "link": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event",
+      "canonical_url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event",
+      "date": "2026-12-10T19:00:00Z",
+      "source": "Cisco Talos",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+      "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
+      "canonical_url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
+      "date": "2026-12-10T18:07:29Z",
+      "source": "Unit 42",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+      "canonical_url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+      "date": "2026-12-10T18:07:02Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Emperador Ransomware Attack Spills From One Company to Another",
+      "link": "https://darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+      "canonical_url": "https://darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+      "date": "2026-12-10T16:33:02Z",
+      "source": "DarkReading",
+      "cves": [
+
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "actors": [
+        {
+          "name": "Emperador",
+          "url": "/emperador",
+          "matched_alias": "emperador"
+        }
+      ]
+    },
     {
       "title": "Cybersecurity 2027 | The Year Ahead in Agents, Trust and Resilience",
       "link": "https://sentinelone.com/blog/cybersecurity-2027-the-year-ahead-in-agents-trust-and-resilience",
@@ -478,6 +978,38 @@
       ]
     },
     {
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "link": "https://cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-10T12:00:00Z",
+      "source": "CISA Advisories",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+      "link": "https://cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+      "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+      "date": "2026-12-10T12:00:00Z",
+      "source": "CISA Advisories",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
       "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
       "link": "https://securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability",
       "canonical_url": "https://securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability",
@@ -622,6 +1154,38 @@
       ]
     },
     {
+      "title": "Microsoft Releases Out-of-Band IIS Update for Actively Exploited Flaw (CVE-2026-105519)",
+      "link": "https://labs.beazley.security/advisories/BSL-A1263",
+      "canonical_url": "https://labs.beazley.security/advisories/BSL-A1263",
+      "date": "2026-12-10T06:00:00Z",
+      "source": "Beazley Security Labs Advisories",
+      "cves": [
+        "CVE-2026-105519"
+      ],
+      "tags": [
+        "cve"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical Vulnerabilities in Citrix Products: December 2026 NetScaler Security Bulletin",
+      "link": "https://labs.beazley.security/advisories/BSL-A1262",
+      "canonical_url": "https://labs.beazley.security/advisories/BSL-A1262",
+      "date": "2026-12-10T06:00:00Z",
+      "source": "Beazley Security Labs Advisories",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
       "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
       "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation",
       "canonical_url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation",
@@ -649,22 +1213,6 @@
       ],
       "tags": [
         "cve"
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
-      "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
-      "canonical_url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
-      "date": "2026-12-09T22:30:29Z",
-      "source": "Unit 42",
-      "cves": [
-
-      ],
-      "tags": [
-
       ],
       "actors": [
 
@@ -1372,563 +1920,6 @@
       "canonical_url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
       "date": "2026-12-08T06:10:57Z",
       "source": "The Hacker News",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "State Department confirms cyberattack on diplomat payment system",
-      "link": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system",
-      "canonical_url": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system",
-      "date": "2026-12-08T00:00:00Z",
-      "source": "The Record",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
-      "link": "https://darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
-      "canonical_url": "https://darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
-      "date": "2026-12-07T22:53:21Z",
-      "source": "DarkReading",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-      "canonical_url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-      "date": "2026-12-07T17:50:04Z",
-      "source": "The Hacker News",
-      "cves": [
-
-      ],
-      "tags": [
-        "breach"
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "UN Refugee Agency says 660,000 impacted by data breach",
-      "link": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
-      "canonical_url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
-      "date": "2026-12-07T16:22:00Z",
-      "source": "The Record",
-      "cves": [
-
-      ],
-      "tags": [
-        "breach"
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-      "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-      "canonical_url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-      "date": "2026-12-07T16:12:42Z",
-      "source": "The Hacker News",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
-      "link": "https://darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
-      "canonical_url": "https://darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
-      "date": "2026-12-07T15:55:18Z",
-      "source": "DarkReading",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Greece takes tax portal offline amid investigation into cyberattack",
-      "link": "https://therecord.media/greece-tax-portal-myaade-disruption",
-      "canonical_url": "https://therecord.media/greece-tax-portal-myaade-disruption",
-      "date": "2026-12-07T14:32:00Z",
-      "source": "The Record",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "canonical_url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "date": "2026-12-07T12:56:26Z",
-      "source": "The Hacker News",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Hackers claim they leaked Liberty Mutual customers’ home photos",
-      "link": "https://malwarebytes.com/blog/data-breaches/2026/12/hackers-claim-they-leaked-liberty-mutual-customers-home-photos",
-      "canonical_url": "https://malwarebytes.com/blog/data-breaches/2026/12/hackers-claim-they-leaked-liberty-mutual-customers-home-photos",
-      "date": "2026-12-07T12:36:16Z",
-      "source": "Malwarebytes",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-      "link": "https://securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack",
-      "canonical_url": "https://securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack",
-      "date": "2026-12-07T12:00:38Z",
-      "source": "SecurityWeek",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "link": "https://cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "date": "2026-12-07T12:00:00Z",
-      "source": "CISA Advisories",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "canonical_url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "date": "2026-12-07T11:39:40Z",
-      "source": "The Hacker News",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-        {
-          "name": "Night Tsunami",
-          "url": "/night-tsunami",
-          "matched_alias": "nso group"
-        }
-      ]
-    },
-    {
-      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-      "link": "https://securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev",
-      "canonical_url": "https://securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev",
-      "date": "2026-12-07T11:03:36Z",
-      "source": "SecurityWeek",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-      "link": "https://securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks",
-      "canonical_url": "https://securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks",
-      "date": "2026-12-07T10:49:47Z",
-      "source": "SecurityWeek",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "canonical_url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "date": "2026-12-07T08:28:10Z",
-      "source": "The Hacker News",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-        {
-          "name": "Patchwork",
-          "url": "/apt0040",
-          "matched_alias": "patchwork"
-        },
-        {
-          "name": "QUILTED TIGER",
-          "url": "/quilted-tiger",
-          "matched_alias": "patchwork"
-        }
-      ]
-    },
-    {
-      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-      "link": "https://securityweek.com/microsoft-warns-of-exploited-exchange-zero-day",
-      "canonical_url": "https://securityweek.com/microsoft-warns-of-exploited-exchange-zero-day",
-      "date": "2026-12-07T07:48:45Z",
-      "source": "SecurityWeek",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-      "canonical_url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-      "date": "2026-12-07T06:16:21Z",
-      "source": "The Hacker News",
-      "cves": [
-        "CVE-2026-145693"
-      ],
-      "tags": [
-        "cve"
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "canonical_url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "date": "2026-12-07T05:42:14Z",
-      "source": "The Hacker News",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Critical Vulnerability in Microsoft Exchange Server Under Active Exploitation (CVE-2026-145693)",
-      "link": "https://labs.beazley.security/advisories/BSL-A1258",
-      "canonical_url": "https://labs.beazley.security/advisories/BSL-A1258",
-      "date": "2026-12-06T23:00:00Z",
-      "source": "Beazley Security Labs Advisories",
-      "cves": [
-        "CVE-2026-145693"
-      ],
-      "tags": [
-        "cve"
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "canonical_url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "date": "2026-12-05T17:28:53Z",
-      "source": "The Hacker News",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "The State of Cybersecurity in the Age of AI",
-      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "canonical_url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "date": "2026-12-05T11:16:48Z",
-      "source": "The Hacker News",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "date": "2026-12-05T11:04:59Z",
-      "source": "The Hacker News",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "canonical_url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "date": "2026-12-05T05:55:22Z",
-      "source": "The Hacker News",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "canonical_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "date": "2026-12-05T05:51:09Z",
-      "source": "The Hacker News",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
-      "link": "https://darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
-      "canonical_url": "https://darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
-      "date": "2026-12-04T18:59:17Z",
-      "source": "DarkReading",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 49 (2026)",
-      "link": "https://sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8",
-      "canonical_url": "https://sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8",
-      "date": "2026-12-04T18:30:09Z",
-      "source": "SentinelOne",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "canonical_url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "date": "2026-12-04T16:16:11Z",
-      "source": "The Hacker News",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Extortion gang emails LifeStance patients a link to leaked data",
-      "link": "https://malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data",
-      "canonical_url": "https://malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data",
-      "date": "2026-12-04T15:52:15Z",
-      "source": "Malwarebytes",
-      "cves": [
-
-      ],
-      "tags": [
-        "breach"
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-      "link": "https://securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities",
-      "canonical_url": "https://securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities",
-      "date": "2026-12-04T15:13:53Z",
-      "source": "SecurityWeek",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Texas investigating cyberattack on state environmental agency",
-      "link": "https://therecord.media/texas-cyberattack-environmental-outage",
-      "canonical_url": "https://therecord.media/texas-cyberattack-environmental-outage",
-      "date": "2026-12-04T15:00:00Z",
-      "source": "The Record",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Roblox Infostealer: How Malicious Extensions Put AI Accounts and Personal Data at Risk",
-      "link": "https://blog.checkpoint.com/security/roblox-infostealer-how-malicious-extensions-put-ai-accounts-and-personal-data-at-risk",
-      "canonical_url": "https://blog.checkpoint.com/security/roblox-infostealer-how-malicious-extensions-put-ai-accounts-and-personal-data-at-risk",
-      "date": "2026-12-04T13:00:48Z",
-      "source": "Check Point",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "canonical_url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "date": "2026-12-04T12:02:04Z",
-      "source": "The Hacker News",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "link": "https://cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-04T12:00:00Z",
-      "source": "CISA Advisories",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-      "link": "https://securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack",
-      "canonical_url": "https://securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack",
-      "date": "2026-12-04T11:50:11Z",
-      "source": "SecurityWeek",
       "cves": [
 
       ],
