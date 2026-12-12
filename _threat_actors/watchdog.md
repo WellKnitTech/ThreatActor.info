@@ -30,3 +30,9 @@ Thief Libra is a cloud-focused threat group that has a history of cryptojacking 
 ## References
 *References pending cataloguing.*
 
+## Recent News
+*Latest articles from security news feeds mentioning this actor.*
+
+- [CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says](https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies)
+  The Record — 2026-12-11
+

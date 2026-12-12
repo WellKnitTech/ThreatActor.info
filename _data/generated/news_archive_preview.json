@@ -1,5 +1,153 @@
 [
   {
+    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "canonical_url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "date": "2026-12-12T10:53:27Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+      "breach"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "canonical_url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "date": "2026-12-12T10:10:06Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "canonical_url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "date": "2026-12-12T09:44:28Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+    "link": "https://microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance",
+    "canonical_url": "https://microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance",
+    "date": "2026-12-11T21:40:18Z",
+    "source": "Microsoft Security",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+    "link": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+    "canonical_url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+    "date": "2026-12-11T21:22:00Z",
+    "source": "The Record",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+      {
+        "name": "Watchdog",
+        "url": "/watchdog",
+        "matched_alias": "watchdog"
+      }
+    ]
+  },
+  {
+    "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+    "link": "https://darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+    "canonical_url": "https://darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+    "date": "2026-12-11T21:13:30Z",
+    "source": "DarkReading",
+    "cves": [
+
+    ],
+    "tags": [
+      "ransomware"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+    "link": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+    "canonical_url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+    "date": "2026-12-11T21:02:00Z",
+    "source": "The Record",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+    "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
+    "canonical_url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
+    "date": "2026-12-11T18:38:29Z",
+    "source": "Unit 42",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 50 (2026)",
+    "link": "https://sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-50-8",
+    "canonical_url": "https://sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-50-8",
+    "date": "2026-12-11T18:21:50Z",
+    "source": "SentinelOne",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
     "title": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
     "link": "https://elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
     "canonical_url": "https://elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
@@ -208,6 +356,22 @@
     ]
   },
   {
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "link": "https://cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "date": "2026-12-11T12:00:00Z",
+    "source": "CISA Advisories",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
     "title": "Avant Data Breach Impacts Close to 11 Million People",
     "link": "https://securityweek.com/avant-data-breach-impacts-close-to-11-million-people",
     "canonical_url": "https://securityweek.com/avant-data-breach-impacts-close-to-11-million-people",
@@ -352,6 +516,22 @@
     ]
   },
   {
+    "title": "Critical Remote Code Execution Vulnerability in Vite Under Active Exploitation (CVE-2026-140097)",
+    "link": "https://labs.beazley.security/advisories/BSL-A1264",
+    "canonical_url": "https://labs.beazley.security/advisories/BSL-A1264",
+    "date": "2026-12-11T06:00:00Z",
+    "source": "Beazley Security Labs Advisories",
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "tags": [
+      "cve"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
     "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
     "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
     "canonical_url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
@@ -437,22 +617,6 @@
     "canonical_url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event",
     "date": "2026-12-10T19:00:00Z",
     "source": "Cisco Talos",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
-    "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
-    "canonical_url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
-    "date": "2026-12-10T18:07:29Z",
-    "source": "Unit 42",
     "cves": [
 
     ],
@@ -1762,22 +1926,6 @@
     "canonical_url": "https://securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack",
     "date": "2026-12-07T12:00:38Z",
     "source": "SecurityWeek",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-    "link": "https://cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-    "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-    "date": "2026-12-07T12:00:00Z",
-    "source": "CISA Advisories",
     "cves": [
 
     ],
@@ -7979,150 +8127,6 @@
     "canonical_url": "https://securityweek.com/japan-announces-emergency-cybersecurity-package-following-a-wave-of-attacks",
     "date": "2026-11-06T18:28:41Z",
     "source": "SecurityWeek",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "FBI agent pleads guilty to stealing $2.4 million in crypto from nation-state hackers",
-    "link": "https://therecord.media/fbi-agent-pleads-guilty-to-stealing-from-nation-state-hackers",
-    "canonical_url": "https://therecord.media/fbi-agent-pleads-guilty-to-stealing-from-nation-state-hackers",
-    "date": "2026-11-06T16:53:00Z",
-    "source": "The Record",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Hackers Target OpenSSH SSHole Flaw Within Hours of Disclosure, Gain Root on Honeypot",
-    "link": "https://thehackernews.com/2026/11/hackers-exploited-openssh-sshole-flaw.html",
-    "canonical_url": "https://thehackernews.com/2026/11/hackers-exploited-openssh-sshole-flaw.html",
-    "date": "2026-11-06T15:21:49Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "DigiCert Data Breach Impacts Business Customer Information",
-    "link": "https://securityweek.com/digicert-data-breach-impacts-business-customer-information",
-    "canonical_url": "https://securityweek.com/digicert-data-breach-impacts-business-customer-information",
-    "date": "2026-11-06T14:00:07Z",
-    "source": "SecurityWeek",
-    "cves": [
-
-    ],
-    "tags": [
-      "breach"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Metasploit Wrapup: Unauth RCE modules in Network Perimeter Devices and much more",
-    "link": "https://rapid7.com/blog/post/pt-metasploit-wrapup-unauth-rce-modules-in-network-perimeter-devices-and-much-more",
-    "canonical_url": "https://rapid7.com/blog/post/pt-metasploit-wrapup-unauth-rce-modules-in-network-perimeter-devices-and-much-more",
-    "date": "2026-11-06T13:52:11Z",
-    "source": "Rapid7",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Grocery Giant Ahold Delhaize Estimates Financial Toll of October Cyberattack",
-    "link": "https://securityweek.com/grocery-giant-ahold-delhaize-estimates-financial-toll-of-october-cyberattack",
-    "canonical_url": "https://securityweek.com/grocery-giant-ahold-delhaize-estimates-financial-toll-of-october-cyberattack",
-    "date": "2026-11-06T12:47:55Z",
-    "source": "SecurityWeek",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Microsoft Paint RCE Fix Now Available, but Windows Update Won't Deliver It",
-    "link": "https://thehackernews.com/2026/11/microsoft-paint-rce-fix-now-available.html",
-    "canonical_url": "https://thehackernews.com/2026/11/microsoft-paint-rce-fix-now-available.html",
-    "date": "2026-11-06T12:06:43Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "OpenAI Model Wrote Its Own Network Code to Get Around Sandbox Restrictions",
-    "link": "https://securityweek.com/openai-model-wrote-its-own-network-code-to-get-around-sandbox-restrictions",
-    "canonical_url": "https://securityweek.com/openai-model-wrote-its-own-network-code-to-get-around-sandbox-restrictions",
-    "date": "2026-11-06T09:33:51Z",
-    "source": "SecurityWeek",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Chainalysis Breach Exposes All Users' Credentials, Forces Shutdown of Key Services",
-    "link": "https://thehackernews.com/2026/11/chainalysis-breach-exposes-all-users.html",
-    "canonical_url": "https://thehackernews.com/2026/11/chainalysis-breach-exposes-all-users.html",
-    "date": "2026-11-06T08:04:49Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-      "breach"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Hackers Hide Linux Backdoor in Control Web Panel Server to Execute Commands Without Logs",
-    "link": "https://thehackernews.com/2026/11/hackers-hide-linux-backdoor-in-control.html",
-    "canonical_url": "https://thehackernews.com/2026/11/hackers-hide-linux-backdoor-in-control.html",
-    "date": "2026-11-06T05:58:54Z",
-    "source": "The Hacker News",
     "cves": [
 
     ],

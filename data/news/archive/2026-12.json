@@ -1,7 +1,164 @@
 {
   "month": "2026-12",
-  "item_count": 196,
+  "item_count": 205,
   "items": [
+    {
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "date": "2026-12-12T10:53:27Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "canonical_url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "date": "2026-12-12T10:10:06Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "canonical_url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "date": "2026-12-12T09:44:28Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+      "link": "https://microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance",
+      "canonical_url": "https://microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance",
+      "date": "2026-12-11T21:40:18Z",
+      "source": "Microsoft Security",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+      "link": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+      "canonical_url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+      "date": "2026-12-11T21:22:00Z",
+      "source": "The Record",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+        {
+          "name": "Watchdog",
+          "url": "/watchdog",
+          "matched_alias": "watchdog"
+        }
+      ]
+    },
+    {
+      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+      "link": "https://darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+      "canonical_url": "https://darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+      "date": "2026-12-11T21:13:30Z",
+      "source": "DarkReading",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+      "link": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+      "canonical_url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+      "date": "2026-12-11T21:02:00Z",
+      "source": "The Record",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+      "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
+      "canonical_url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
+      "date": "2026-12-11T18:38:29Z",
+      "source": "Unit 42",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 50 (2026)",
+      "link": "https://sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-50-8",
+      "canonical_url": "https://sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-50-8",
+      "date": "2026-12-11T18:21:50Z",
+      "source": "SentinelOne",
+      "weight": 1,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
     {
       "title": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
       "link": "https://elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
@@ -224,6 +381,23 @@
       ]
     },
     {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "link": "https://cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "date": "2026-12-11T12:00:00Z",
+      "source": "CISA Advisories",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
       "title": "Avant Data Breach Impacts Close to 11 Million People",
       "link": "https://securityweek.com/avant-data-breach-impacts-close-to-11-million-people",
       "canonical_url": "https://securityweek.com/avant-data-breach-impacts-close-to-11-million-people",
@@ -377,6 +551,23 @@
       ]
     },
     {
+      "title": "Critical Remote Code Execution Vulnerability in Vite Under Active Exploitation (CVE-2026-140097)",
+      "link": "https://labs.beazley.security/advisories/BSL-A1264",
+      "canonical_url": "https://labs.beazley.security/advisories/BSL-A1264",
+      "date": "2026-12-11T06:00:00Z",
+      "source": "Beazley Security Labs Advisories",
+      "weight": 2,
+      "cves": [
+        "CVE-2026-140097"
+      ],
+      "tags": [
+        "cve"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
       "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
       "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
       "canonical_url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
@@ -467,23 +658,6 @@
       "canonical_url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event",
       "date": "2026-12-10T19:00:00Z",
       "source": "Cisco Talos",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
-      "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
-      "canonical_url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
-      "date": "2026-12-10T18:07:29Z",
-      "source": "Unit 42",
       "weight": 2,
       "cves": [
 
@@ -1874,23 +2048,6 @@
       "canonical_url": "https://securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack",
       "date": "2026-12-07T12:00:38Z",
       "source": "SecurityWeek",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "link": "https://cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "date": "2026-12-07T12:00:00Z",
-      "source": "CISA Advisories",
       "weight": 2,
       "cves": [
 
