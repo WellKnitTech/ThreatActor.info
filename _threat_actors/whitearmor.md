@@ -1,7 +1,7 @@
 ---
 layout: threat_actor
 title: "Whitearmor"
-aliases: ["Whitearmor"]
+aliases: ["Whitearmor","whitearmor"]
 description: "Whitearmor is an active extortion or ransomware group tracked by RansomLook."
 permalink: /whitearmor/
 ---

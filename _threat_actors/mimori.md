@@ -1,7 +1,7 @@
 ---
 layout: threat_actor
 title: "Mimori"
-aliases: ["Mimori"]
+aliases: ["Mimori","mimori"]
 description: "Mimori is an active extortion or ransomware group tracked by RansomLook."
 permalink: /mimori/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: threat_actor
 title: "Scarlettgroup"
-aliases: ["Scarlettgroup"]
+aliases: ["Scarlettgroup","scarlettgroup"]
 description: "Scarlettgroup is an active extortion or ransomware group tracked by RansomLook."
 permalink: /scarlettgroup/
 ---

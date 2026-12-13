@@ -30,7 +30,7 @@ sector_focus:
 - Technology
 first_seen: '2023'
 last_activity: '2025'
-last_updated: '2026-12-06'
+last_updated: '2026-12-13'
 risk_level: High
 confidence: high
 external_id: G1024
@@ -245,6 +245,9 @@ sources:
 - source: mitre-attack
   imported_at: '2026-12-06T11:12:30Z'
   dataset_url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
+- source: mitre-attack
+  imported_at: '2026-12-13T16:57:04Z'
+  dataset_url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
 cisa_kev_cves:
 - cve: CVE-2019-6693
   dateAdded: '2025-06-25'
@@ -298,7 +301,7 @@ provenance:
       Collection (https://github.com/BushidoUK/Breach-Report-Collection), which is
       used here as a report index. Copyright in linked reports remains with the original
       publishers.
-    source_retrieved_at: '2026-12-06T11:12:59Z'
+    source_retrieved_at: '2026-12-13T16:57:43Z'
     reports:
     - organization: Nissan Australia
       breach_date: December 2023
@@ -320,14 +323,14 @@ provenance:
       enterprise: '20.1'
       ics: '20.1'
       mobile: '20.1'
-    relationships_imported_at: '2026-12-06T11:12:30Z'
+    relationships_imported_at: '2026-12-13T16:57:04Z'
     source_dataset_url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
     source_dataset_urls:
       enterprise: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
       ics: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack.json
       mobile: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack.json
     source_record_id: G1024
-    source_retrieved_at: '2026-12-06T11:12:30Z'
+    source_retrieved_at: '2026-12-13T16:57:04Z'
     stix_intrusion_set_id: intrusion-set--46bb06cb-f2d9-4b37-8c92-a27e224ad90d
   ransomware_tool_matrix:
     community_reports:
@@ -405,7 +408,7 @@ provenance:
     - Tools/RMM-Tools.md
     source_label: Akira
     source_repository: https://github.com/BushidoUK/Ransomware-Tool-Matrix
-    source_retrieved_at: '2026-12-06T11:11:40Z'
+    source_retrieved_at: '2026-12-13T16:56:08Z'
     tools_by_category:
       Credential Theft:
       - DonPAPI
@@ -532,7 +535,7 @@ provenance:
     - Vulnerabilities/Virtualization.md
     source_label: Akira
     source_repository: https://github.com/BushidoUK/Ransomware-Vulnerability-Matrix
-    source_retrieved_at: '2026-12-06T11:11:46Z'
+    source_retrieved_at: '2026-12-13T16:56:13Z'
     vulnerabilities_by_category:
       Applications:
       - vendor: Veeam
@@ -691,5 +694,5 @@ provenance:
   unit42_threat_actor_groups:
     source_name: Palo Alto Networks Unit 42 Threat Actor Groups
     source_dataset_url: https://unit42.paloaltonetworks.com/threat-actor-groups-tracked-by-palo-alto-networks-unit-42/
-    source_retrieved_at: '2026-12-06T11:12:16Z'
+    source_retrieved_at: '2026-12-13T16:56:49Z'
     source_record_id: Howling Scorpius
