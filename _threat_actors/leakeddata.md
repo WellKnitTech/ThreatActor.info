@@ -1,7 +1,7 @@
 ---
 layout: threat_actor
 title: "Leakeddata"
-aliases: ["Leakeddata"]
+aliases: ["Leakeddata","leakeddata"]
 description: "Leakeddata is an active extortion or ransomware group tracked by RansomLook."
 permalink: /leakeddata/
 ---

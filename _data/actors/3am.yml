@@ -33,7 +33,7 @@ provenance:
     source_dataset_url: https://apt.threattracking.com/
     source_links:
     - https://www.bleepingcomputer.com/news/security/hackers-use-new-3am-ransomware-to-save-failed-lockbit-attack/
-    source_retrieved_at: '2026-12-06T11:12:50Z'
+    source_retrieved_at: '2026-12-13T16:57:31Z'
     tab_name: unknown
   source_dataset_url: https://www.ransomlook.io/api/groups
   source_record_id: 3am
@@ -46,5 +46,5 @@ provenance:
   unit42_threat_actor_groups:
     source_name: Palo Alto Networks Unit 42 Threat Actor Groups
     source_dataset_url: https://unit42.paloaltonetworks.com/threat-actor-groups-tracked-by-palo-alto-networks-unit-42/
-    source_retrieved_at: '2026-12-06T11:12:16Z'
+    source_retrieved_at: '2026-12-13T16:56:49Z'
     source_record_id: Procedural Scorpius

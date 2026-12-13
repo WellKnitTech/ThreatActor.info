@@ -1,0 +1,17 @@
+name: "united legion"
+aliases: ["united legion"]
+description: "联合军团 UL / United Legion\r<br/>SNOWSOUL (claimed RSA-2048/AES-256 encryption) and QINGLONG (claimed Kyber plus AES-256, written in Go).\r<br/>It says affiliates pay a 10% commission and lists email and qTox contact options.\r<br/>"
+url: "/united-legion"
+source_name: "MISP Galaxy"
+source_attribution: "Data sourced from MISP Galaxy threat-actor cluster (CC0 licensed)"
+malware:
+  - name: "UNITEDRAKE"
+provenance:
+  misp_galaxy:
+    meta_keys: ["links","refs"]
+    source_cluster: "ransomware.json"
+    source_clusters: ["ransomware.json"]
+    source_dataset_url: "https://raw.githubusercontent.com/MISP/misp-galaxy/main/clusters/ransomware.json"
+    source_record_id: "ee10adfd-ae11-5a93-9e43-1687c76a0540"
+    source_record_ids: ["ee10adfd-ae11-5a93-9e43-1687c76a0540"]
+    source_retrieved_at: "2026-12-13T16:57:17Z"

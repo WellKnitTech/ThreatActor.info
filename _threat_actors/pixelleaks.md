@@ -1,7 +1,7 @@
 ---
 layout: threat_actor
 title: "Pixelleaks"
-aliases: ["PixelLeaks","Pixelleaks"]
+aliases: ["PixelLeaks","Pixelleaks","pixelleaks"]
 description: "Pixelleaks is an active extortion or ransomware group tracked by RansomLook."
 permalink: /pixelleaks/
 ---

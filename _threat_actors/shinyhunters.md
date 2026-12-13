@@ -298,5 +298,5 @@ ShinyHunters is a cyber criminal collective that has been active since at least 
 - [Dutch police arrest ShinyHunters hacker accused of planning two murders](https://techcrunch.com/2026/09/29/dutch-police-arrest-shinyhunters-hacker-accused-of-planning-two-murders)
   TechCrunch — 2026-09-29
 
-*18 matched articles total. [Browse all security news](/news/archive/).*
+*18 matched articles total. [Browse all security news](/news/archive/).* 
 

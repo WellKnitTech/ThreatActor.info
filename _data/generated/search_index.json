@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:30:35Z",
+  "generated_at": "2026-12-13T16:58:07Z",
   "actors": [
     {
       "kind": "actor",
@@ -49069,6 +49069,19 @@
       "permalink": "/united-front-work-department/",
       "description": "United Front Work Department (UFWD)",
       "country": "China",
+      "attck_techniques": [
+
+      ],
+      "targeted_sectors": [
+
+      ]
+    },
+    {
+      "kind": "actor",
+      "name": "united legion",
+      "permalink": "/united-legion/",
+      "description": "联合军团 UL / United Legion\r<br/>SNOWSOUL (claimed RSA-2048/AES-256 encryption) and QINGLONG (claimed Kyber plus AES-256, written in Go).\r<br/>It says affiliates pay a 10% commission and lists email and qTox contact options.\r<br/>",
+      "country": null,
       "attck_techniques": [
 
       ],
