@@ -1,7 +1,271 @@
 {
   "month": "2026-12",
-  "item_count": 206,
+  "item_count": 221,
   "items": [
+    {
+      "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+      "link": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
+      "canonical_url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
+      "date": "2026-12-14T14:45:00Z",
+      "source": "The Record",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+      "link": "https://securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco",
+      "canonical_url": "https://securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco",
+      "date": "2026-12-14T14:27:10Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+      "link": "https://securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents",
+      "canonical_url": "https://securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents",
+      "date": "2026-12-14T14:20:20Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+      "link": "https://securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication",
+      "canonical_url": "https://securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication",
+      "date": "2026-12-14T13:30:05Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "canonical_url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "date": "2026-12-14T13:16:33Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+        {
+          "name": "Kryptos",
+          "url": "/kryptos",
+          "matched_alias": "kryptos"
+        },
+        {
+          "name": "Predator",
+          "url": "/predator",
+          "matched_alias": "predator"
+        }
+      ]
+    },
+    {
+      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "canonical_url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "date": "2026-12-14T13:16:08Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Check Point’s Cybersecurity Predictions 2027: Security at Machine Speed and the Ten Shifts CISOs and Boards Must Prepare For",
+      "link": "https://blog.checkpoint.com/security/check-points-cybersecurity-predictions-2027-security-at-machine-speed-and-the-ten-shifts-cisos-and-boards-must-prepare-for",
+      "canonical_url": "https://blog.checkpoint.com/security/check-points-cybersecurity-predictions-2027-security-at-machine-speed-and-the-ten-shifts-cisos-and-boards-must-prepare-for",
+      "date": "2026-12-14T13:00:06Z",
+      "source": "Check Point",
+      "weight": 1,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "MedCom Solutions Data Breach Affects 500,000 People",
+      "link": "https://securityweek.com/medcom-solutions-data-breach-affects-500000-people",
+      "canonical_url": "https://securityweek.com/medcom-solutions-data-breach-affects-500000-people",
+      "date": "2026-12-14T12:19:01Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+      "link": "https://securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach",
+      "canonical_url": "https://securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach",
+      "date": "2026-12-14T12:06:52Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+      "link": "https://securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june",
+      "canonical_url": "https://securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june",
+      "date": "2026-12-14T11:00:00Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+      "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+      "canonical_url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+      "date": "2026-12-14T10:59:08Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+      "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+      "canonical_url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+      "date": "2026-12-14T10:03:00Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+      "link": "https://securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states",
+      "canonical_url": "https://securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states",
+      "date": "2026-12-14T09:26:25Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "canonical_url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "date": "2026-12-14T07:57:25Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+      "link": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+      "canonical_url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+      "date": "2026-12-14T00:00:00Z",
+      "source": "The Record",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
     {
       "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
       "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
