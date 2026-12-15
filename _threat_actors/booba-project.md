@@ -30,3 +30,9 @@ The Booba Project is a ransomware group that has claimed responsibility for atta
 ## References
 *References pending cataloguing.*
 
+## Recent News
+*Latest articles from security news feeds mentioning this actor.*
+
+- [Booba Project: A New Extortion Group Targeting Healthcare](https://unit42.paloaltonetworks.com/booba-project-extortion)
+  Unit 42 — 2026-12-14 — tags: breach
+

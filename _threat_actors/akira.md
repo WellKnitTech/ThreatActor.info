@@ -145,6 +145,14 @@ Akira is a ransomware variant and ransomware deployment entity active since at l
 [13] [BushidoToken Breach Report Collection - BHI Energy breach report (October 2023) via documentcloud.org](https://www.documentcloud.org/documents/24075435-bhi-notice)
    Source index: https://github.com/BushidoUK/Breach-Report-Collection; adversary label: Akira (Ransomware).
 
+## Recent News
+*Latest articles from security news feeds mentioning this actor.*
+
+- [Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested](https://securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested)
+  SecurityWeek — 2026-12-15 — tags: ransomware
+- [Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html)
+  The Hacker News — 2026-12-14 — tags: ransomware
+
 ## CISA Known Exploited Vulnerabilities (KEV)
 *The following CVEs are known to be exploited by this actor, listed in the CISA KEV catalog.*
 

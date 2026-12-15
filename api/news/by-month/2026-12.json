@@ -1,7 +1,411 @@
 {
   "month": "2026-12",
-  "item_count": 221,
+  "item_count": 245,
   "items": [
+    {
+      "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+      "link": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+      "canonical_url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+      "date": "2026-12-15T18:26:00Z",
+      "source": "The Record",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "canonical_url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "date": "2026-12-15T16:22:43Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "link": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum",
+      "canonical_url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum",
+      "date": "2026-12-15T15:00:08Z",
+      "source": "Unit 42",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+      "link": "https://securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores",
+      "canonical_url": "https://securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores",
+      "date": "2026-12-15T13:24:51Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+      "link": "https://securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks",
+      "canonical_url": "https://securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks",
+      "date": "2026-12-15T13:19:29Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+      "link": "https://securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations",
+      "canonical_url": "https://securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations",
+      "date": "2026-12-15T12:54:33Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "canonical_url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "date": "2026-12-15T12:40:00Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+      "link": "https://securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple",
+      "canonical_url": "https://securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple",
+      "date": "2026-12-15T12:28:46Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "link": "https://cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-15T12:00:00Z",
+      "source": "CISA Advisories",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+      "link": "https://securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days",
+      "canonical_url": "https://securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days",
+      "date": "2026-12-15T11:37:57Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+        {
+          "name": "Predator",
+          "url": "/predator",
+          "matched_alias": "predator"
+        }
+      ]
+    },
+    {
+      "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+      "link": "https://securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested",
+      "canonical_url": "https://securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested",
+      "date": "2026-12-15T11:29:22Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "actors": [
+        {
+          "name": "Akira",
+          "url": "/akira",
+          "matched_alias": "akira ransomware"
+        }
+      ]
+    },
+    {
+      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+      "canonical_url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+      "date": "2026-12-15T11:00:00Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "EVE Online breach exposes players’ real names",
+      "link": "https://malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names",
+      "canonical_url": "https://malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names",
+      "date": "2026-12-15T10:32:54Z",
+      "source": "Malwarebytes",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "canonical_url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "date": "2026-12-15T09:27:30Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+      "link": "https://securelist.com/tr/valleyrat-targets-belarus/122281",
+      "canonical_url": "https://securelist.com/tr/valleyrat-targets-belarus/122281",
+      "date": "2026-12-15T08:48:06Z",
+      "source": "Securelist",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+        {
+          "name": "Void Arachne",
+          "url": "/void-arachne",
+          "matched_alias": "silver fox"
+        }
+      ]
+    },
+    {
+      "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+      "link": "https://securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel",
+      "canonical_url": "https://securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel",
+      "date": "2026-12-15T07:56:38Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+      "link": "https://unit42.paloaltonetworks.com/booba-project-extortion",
+      "canonical_url": "https://unit42.paloaltonetworks.com/booba-project-extortion",
+      "date": "2026-12-14T23:00:26Z",
+      "source": "Unit 42",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+        {
+          "name": "Booba Project",
+          "url": "/booba-project",
+          "matched_alias": "booba project"
+        }
+      ]
+    },
+    {
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered",
+      "canonical_url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered",
+      "date": "2026-12-14T21:38:06Z",
+      "source": "Ars Technica",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+      "link": "https://darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+      "canonical_url": "https://darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+      "date": "2026-12-14T20:49:59Z",
+      "source": "DarkReading",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+      "link": "https://therecord.media/ransomware-kazu-morocco-arrest",
+      "canonical_url": "https://therecord.media/ransomware-kazu-morocco-arrest",
+      "date": "2026-12-14T20:00:00Z",
+      "source": "The Record",
+      "cves": [
+
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "link": "https://microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds",
+      "canonical_url": "https://microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds",
+      "date": "2026-12-14T18:45:07Z",
+      "source": "Microsoft Security",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "NIC Inventory Model: Vulnerability Data that Keeps Pace with Changing Networks",
+      "link": "https://rapid7.com/blog/post/pt-nic-inventory-model-vulnerability-data-keeps-pace-with-changing-networks",
+      "canonical_url": "https://rapid7.com/blog/post/pt-nic-inventory-model-vulnerability-data-keeps-pace-with-changing-networks",
+      "date": "2026-12-14T16:57:52Z",
+      "source": "Rapid7",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+      "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "canonical_url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "date": "2026-12-14T16:52:05Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "actors": [
+        {
+          "name": "Akira",
+          "url": "/akira",
+          "matched_alias": "akira ransomware"
+        }
+      ]
+    },
+    {
+      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+      "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+      "canonical_url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+      "date": "2026-12-14T15:37:39Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
     {
       "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
       "link": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
