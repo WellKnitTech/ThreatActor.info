@@ -1,7 +1,235 @@
 {
   "month": "2026-12",
-  "item_count": 245,
+  "item_count": 259,
   "items": [
+    {
+      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+      "link": "https://securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu",
+      "canonical_url": "https://securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu",
+      "date": "2026-12-16T13:05:45Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+      "link": "https://securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability",
+      "canonical_url": "https://securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability",
+      "date": "2026-12-16T12:30:20Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+      "link": "https://securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward",
+      "canonical_url": "https://securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward",
+      "date": "2026-12-16T11:31:30Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+      "link": "https://securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks",
+      "canonical_url": "https://securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks",
+      "date": "2026-12-16T11:18:31Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "date": "2026-12-16T10:24:02Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+      "link": "https://securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day",
+      "canonical_url": "https://securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day",
+      "date": "2026-12-16T09:30:43Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
+      "link": "https://securelist.com/python-pickle-exploitation/122317",
+      "canonical_url": "https://securelist.com/python-pickle-exploitation/122317",
+      "date": "2026-12-16T08:00:30Z",
+      "source": "Securelist",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Hackers target Israeli company with military ties in destructive cyberattack",
+      "link": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
+      "canonical_url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
+      "date": "2026-12-16T07:00:00Z",
+      "source": "The Record",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "canonical_url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "date": "2026-12-16T05:46:48Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
+      "link": "https://therecord.media/trend-micro-nemesiis-breach",
+      "canonical_url": "https://therecord.media/trend-micro-nemesiis-breach",
+      "date": "2026-12-16T00:00:00Z",
+      "source": "The Record",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical Remote Code Execution Vulnerability in Oracle Database Server (CVE-2026-127507)",
+      "link": "https://labs.beazley.security/advisories/BSL-A1265",
+      "canonical_url": "https://labs.beazley.security/advisories/BSL-A1265",
+      "date": "2026-12-15T23:00:00Z",
+      "source": "Beazley Security Labs Advisories",
+      "cves": [
+        "CVE-2026-127507"
+      ],
+      "tags": [
+        "cve"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+      "link": "https://darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+      "canonical_url": "https://darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+      "date": "2026-12-15T22:27:20Z",
+      "source": "DarkReading",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+        {
+          "name": "Kryptos",
+          "url": "/kryptos",
+          "matched_alias": "kryptos"
+        }
+      ]
+    },
+    {
+      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+      "link": "https://darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+      "canonical_url": "https://darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+      "date": "2026-12-15T22:06:45Z",
+      "source": "DarkReading",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+      "link": "https://darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+      "canonical_url": "https://darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+      "date": "2026-12-15T21:06:58Z",
+      "source": "DarkReading",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
     {
       "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
       "link": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
