@@ -1,7 +1,245 @@
 {
   "month": "2026-12",
-  "item_count": 259,
+  "item_count": 276,
   "items": [
+    {
+      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+      "link": "https://darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+      "canonical_url": "https://darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+      "date": "2026-12-17T06:00:00Z",
+      "source": "DarkReading",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "date": "2026-12-17T05:16:22Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "The Phish That Passed Every Check: What SoftSeal Means For Your Security Strategy",
+      "link": "https://blog.checkpoint.com/email-security/the-phish-that-passed-every-check-what-softseal-means-for-your-security-strategy",
+      "canonical_url": "https://blog.checkpoint.com/email-security/the-phish-that-passed-every-check-what-softseal-means-for-your-security-strategy",
+      "date": "2026-12-16T23:31:30Z",
+      "source": "Check Point",
+      "weight": 1,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+      "link": "https://darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+      "canonical_url": "https://darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+      "date": "2026-12-16T22:23:17Z",
+      "source": "DarkReading",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+      "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+      "canonical_url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+      "date": "2026-12-16T20:52:00Z",
+      "source": "The Record",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "canonical_url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "date": "2026-12-16T19:26:51Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "canonical_url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "date": "2026-12-16T18:49:03Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
+      "link": "https://rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
+      "canonical_url": "https://rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
+      "date": "2026-12-16T17:31:30Z",
+      "source": "Rapid7",
+      "weight": 1,
+      "cves": [
+        "CVE-2026-131524"
+      ],
+      "tags": [
+        "cve"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "City of Omaha and surrounding county government offices closed after cyberattack",
+      "link": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+      "canonical_url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+      "date": "2026-12-16T17:24:00Z",
+      "source": "The Record",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "canonical_url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "date": "2026-12-16T17:00:55Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "date": "2026-12-16T16:56:17Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "How the Elastic InfoSec team collects Linux security telemetry from 2 million containers a day with Auditbeat",
+      "link": "https://elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring",
+      "canonical_url": "https://elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring",
+      "date": "2026-12-16T15:30:00Z",
+      "source": "Elastic Security",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "canonical_url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "date": "2026-12-16T15:16:11Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "link": "https://securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack",
+      "canonical_url": "https://securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack",
+      "date": "2026-12-16T14:22:28Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
     {
       "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
       "link": "https://securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu",
@@ -25,6 +263,23 @@
       "canonical_url": "https://securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability",
       "date": "2026-12-16T12:30:20Z",
       "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "link": "https://cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-16T12:00:00Z",
+      "source": "CISA Advisories",
       "weight": 2,
       "cves": [
 
@@ -133,6 +388,41 @@
       ],
       "tags": [
 
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical Remote Code Execution Vulnerabilies in Cisco Secure Firewall ASA and FTD (CVE-2026-131524, CVE-2026-131525)",
+      "link": "https://labs.beazley.security/advisories/BSL-A1266",
+      "canonical_url": "https://labs.beazley.security/advisories/BSL-A1266",
+      "date": "2026-12-16T06:00:00Z",
+      "source": "Beazley Security Labs Advisories",
+      "weight": 2,
+      "cves": [
+        "CVE-2026-131524",
+        "CVE-2026-131525"
+      ],
+      "tags": [
+        "cve"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical Authorization Bypass Vulnerability in Claris FileMaker Server Under Active Exploitation (CVE-2026-86934)",
+      "link": "https://labs.beazley.security/advisories/BSL-A1267",
+      "canonical_url": "https://labs.beazley.security/advisories/BSL-A1267",
+      "date": "2026-12-16T06:00:00Z",
+      "source": "Beazley Security Labs Advisories",
+      "weight": 2,
+      "cves": [
+        "CVE-2026-86934"
+      ],
+      "tags": [
+        "cve"
       ],
       "actors": [
 
