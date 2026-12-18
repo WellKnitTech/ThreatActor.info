@@ -40,6 +40,10 @@ Caramel Tsunami is a threat actor that specializes in spyware attacks. They have
 ## Recent News
 *Latest articles from security news feeds mentioning this actor.*
 
+- [Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say](https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat)
+  The Record — 2026-12-17
+- [Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests](https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html)
+  The Hacker News — 2026-12-17
 - [Targeted ads installed Candiru spyware in zero-click attacks](https://bleepingcomputer.com/news/security/zero-click-attacks-used-targeted-ads-to-deliver-candiru-spyware)
   BleepingComputer — 2026-10-16
 - [Citizen Lab Traces Zero-Click Candiru Spyware Infections at Al Jazeera to Targeted Online Ads](https://thehackernews.com/2026/10/citizen-lab-traces-zero-click-candiru.html)
