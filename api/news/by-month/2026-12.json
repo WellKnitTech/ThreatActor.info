@@ -1,7 +1,307 @@
 {
   "month": "2026-12",
-  "item_count": 302,
+  "item_count": 321,
   "items": [
+    {
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "date": "2026-12-19T06:49:06Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
+      "link": "https://elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke",
+      "canonical_url": "https://elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke",
+      "date": "2026-12-18T23:42:23Z",
+      "source": "Elastic Security",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+      "link": "https://darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "canonical_url": "https://darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "date": "2026-12-18T21:36:22Z",
+      "source": "DarkReading",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation",
+      "canonical_url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation",
+      "date": "2026-12-18T20:48:59Z",
+      "source": "Ars Technica",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 51 (2026)",
+      "link": "https://sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-51-8",
+      "canonical_url": "https://sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-51-8",
+      "date": "2026-12-18T18:06:17Z",
+      "source": "SentinelOne",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "canonical_url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "date": "2026-12-18T17:45:31Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "date": "2026-12-18T17:44:35Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Booking.com data breach puts customers’ passports and IDs at risk",
+      "link": "https://malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
+      "canonical_url": "https://malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
+      "date": "2026-12-18T15:02:26Z",
+      "source": "Malwarebytes",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+      "link": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement",
+      "canonical_url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement",
+      "date": "2026-12-18T15:00:21Z",
+      "source": "Unit 42",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+      "link": "https://securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft",
+      "canonical_url": "https://securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft",
+      "date": "2026-12-18T14:36:17Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Fake Job Interview Led to 1Password Data Breach",
+      "link": "https://securityweek.com/fake-job-interview-led-to-1password-data-breach",
+      "canonical_url": "https://securityweek.com/fake-job-interview-led-to-1password-data-breach",
+      "date": "2026-12-18T14:31:09Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "link": "https://cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-18T12:00:00Z",
+      "source": "CISA Advisories",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+      "link": "https://securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks",
+      "canonical_url": "https://securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks",
+      "date": "2026-12-18T11:41:57Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "canonical_url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "date": "2026-12-18T11:37:38Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+      "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+      "canonical_url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+      "date": "2026-12-18T11:26:00Z",
+      "source": "The Record",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+        {
+          "name": "Christmas",
+          "url": "/christmas",
+          "matched_alias": "christmas"
+        }
+      ]
+    },
+    {
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "canonical_url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "date": "2026-12-18T11:13:35Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "link": "https://securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november",
+      "canonical_url": "https://securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november",
+      "date": "2026-12-18T09:12:30Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+        {
+          "name": "Barracuda",
+          "url": "/barracuda",
+          "matched_alias": "barracuda"
+        }
+      ]
+    },
+    {
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "canonical_url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "date": "2026-12-18T08:56:08Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+        {
+          "name": "Barracuda",
+          "url": "/barracuda",
+          "matched_alias": "barracuda"
+        }
+      ]
+    },
     {
       "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
@@ -13,6 +313,22 @@
       ],
       "tags": [
 
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical Authentication Bypass Vulnerability in Keycloak (CVE-2026-127227)",
+      "link": "https://labs.beazley.security/advisories/BSL-A1272",
+      "canonical_url": "https://labs.beazley.security/advisories/BSL-A1272",
+      "date": "2026-12-18T06:00:00Z",
+      "source": "Beazley Security Labs Advisories",
+      "cves": [
+        "CVE-2026-127227"
+      ],
+      "tags": [
+        "cve"
       ],
       "actors": [
 
