@@ -16,8 +16,8 @@ provenance:
     source_dataset_url: "https://raw.githubusercontent.com/MISP/misp-galaxy/main/clusters/ransomware.json"
     source_record_id: "3c5832ae-3961-423e-8331-218a7aa6e5db"
     source_record_ids: ["3c5832ae-3961-423e-8331-218a7aa6e5db"]
-    source_retrieved_at: "2026-12-13T16:57:17Z"
+    source_retrieved_at: "2026-12-20T08:57:24Z"
   source_dataset_url: "https://www.ransomlook.io/api/groups"
   source_record_id: "hotarus"
-  source_retrieved_at: "2026-11-22T10:26:29Z"
+  source_retrieved_at: "2026-12-20T08:51:45Z"
   source_transforms: ["normalized-name","deduplicated-aliases","omitted-volatile-iocs","adapted-for-threatactor-info"]
