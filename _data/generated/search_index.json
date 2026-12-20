@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:36:56Z",
+  "generated_at": "2026-12-20T08:58:10Z",
   "actors": [
     {
       "kind": "actor",
@@ -27792,6 +27792,19 @@
     },
     {
       "kind": "actor",
+      "name": "Kotik",
+      "permalink": "/kotik/",
+      "description": "Kotik is an active extortion or ransomware group tracked by RansomLook.",
+      "country": null,
+      "attck_techniques": [
+
+      ],
+      "targeted_sectors": [
+
+      ]
+    },
+    {
+      "kind": "actor",
       "name": "Kovter",
       "permalink": "/kovter/",
       "description": "ransomware",
@@ -34504,6 +34517,19 @@
     },
     {
       "kind": "actor",
+      "name": "Onslaught",
+      "permalink": "/onslaught/",
+      "description": "Onslaught is an active extortion or ransomware group tracked by RansomLook.",
+      "country": null,
+      "attck_techniques": [
+
+      ],
+      "targeted_sectors": [
+
+      ]
+    },
+    {
+      "kind": "actor",
       "name": "ONYX Ransomeware",
       "permalink": "/onyx-ransomeware/",
       "description": "This is most likely to affect English speaking users, since the note is written in English. English is understood worldwide, thus anyone can be harmed. The hacker spread the virus using email spam, fake updates, and harmful attachments. All your files are compromised including mus",
@@ -37391,6 +37417,19 @@
       "permalink": "/punk-003/",
       "description": "puNK-003 is a North Korean APT group known for deploying the Lilith RAT, a sophisticated C++ remote access trojan, and its AutoIt variant, CURKON, which functions as a downloader. The group primarily distributes malware through targeted phishing attacks using malicious LNK files. ",
       "country": "North Korea",
+      "attck_techniques": [
+
+      ],
+      "targeted_sectors": [
+
+      ]
+    },
+    {
+      "kind": "actor",
+      "name": "Puppeteer",
+      "permalink": "/puppeteer/",
+      "description": "Puppeteer is an active extortion or ransomware group tracked by RansomLook.",
+      "country": null,
       "attck_techniques": [
 
       ],
@@ -41837,6 +41876,19 @@
       "permalink": "/shamoon-group/",
       "description": "Shamoon Group is an Iran-linked threat actor associated with destructive Shamoon wiper operations targeting organizations in the Middle East, especially in the energy sector.",
       "country": "Iran",
+      "attck_techniques": [
+
+      ],
+      "targeted_sectors": [
+
+      ]
+    },
+    {
+      "kind": "actor",
+      "name": "Shard",
+      "permalink": "/shard/",
+      "description": "Shard is an active extortion or ransomware group tracked by RansomLook.",
+      "country": null,
       "attck_techniques": [
 
       ],
