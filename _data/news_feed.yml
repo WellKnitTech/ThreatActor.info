@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-21T08:24:42Z",
+  "updated": "2026-12-22T08:29:23Z",
   "window_days": 14,
   "display_items": 100,
-  "item_count_total": 1304,
+  "item_count_total": 1330,
   "item_count": 100,
   "retention": "additive_archive",
   "archive_dir": "data/news/archive",
@@ -29,7 +29,7 @@
     },
     {
       "month": "2026-12",
-      "item_count": 323,
+      "item_count": 349,
       "path": "data/news/archive/2026-12.json"
     }
   ],
@@ -62,256 +62,707 @@
     "BleepingComputer": {
       "ok": true,
       "items": 15,
-      "latency_ms": 508,
-      "fetch_ms": 142,
+      "latency_ms": 623,
+      "fetch_ms": 264,
       "parse_ms": 18,
       "url": "https://feeds.feedburner.com/BleepingComputer",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:38Z",
+      "last_success_at": "2026-12-22T08:26:04Z",
       "unhealthy": false
     },
     "The Hacker News": {
       "ok": true,
       "items": 15,
-      "latency_ms": 474,
-      "fetch_ms": 181,
-      "parse_ms": 281,
+      "latency_ms": 507,
+      "fetch_ms": 345,
+      "parse_ms": 159,
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:38Z",
+      "last_success_at": "2026-12-22T08:26:04Z",
       "unhealthy": false
     },
     "KrebsOnSecurity": {
       "ok": true,
       "items": 10,
-      "latency_ms": 458,
-      "fetch_ms": 153,
-      "parse_ms": 301,
+      "latency_ms": 499,
+      "fetch_ms": 137,
+      "parse_ms": 358,
       "url": "https://krebsonsecurity.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:38Z",
+      "last_success_at": "2026-12-22T08:26:04Z",
       "unhealthy": false
     },
     "DarkReading": {
       "ok": true,
       "items": 15,
-      "latency_ms": 474,
-      "fetch_ms": 408,
-      "parse_ms": 62,
+      "latency_ms": 2655,
+      "fetch_ms": 2643,
+      "parse_ms": 9,
       "url": "https://www.darkreading.com/rss.xml",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:38Z",
+      "last_success_at": "2026-12-22T08:26:06Z",
       "unhealthy": false
     },
     "SecurityWeek": {
       "ok": true,
       "items": 10,
-      "latency_ms": 440,
-      "fetch_ms": 83,
-      "parse_ms": 329,
+      "latency_ms": 480,
+      "fetch_ms": 135,
+      "parse_ms": 341,
       "url": "https://www.securityweek.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:38Z",
+      "last_success_at": "2026-12-22T08:26:04Z",
       "unhealthy": false
     },
     "The Record": {
       "ok": true,
       "items": 5,
-      "latency_ms": 440,
-      "fetch_ms": 111,
-      "parse_ms": 326,
+      "latency_ms": 479,
+      "fetch_ms": 102,
+      "parse_ms": 338,
       "url": "https://therecord.media/feed",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:38Z",
+      "last_success_at": "2026-12-22T08:26:04Z",
       "unhealthy": false
     },
     "CISA Advisories": {
       "ok": true,
       "items": 15,
-      "latency_ms": 127,
-      "fetch_ms": 81,
-      "parse_ms": 28,
+      "latency_ms": 102,
+      "fetch_ms": 57,
+      "parse_ms": 25,
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:38Z",
+      "last_success_at": "2026-12-22T08:26:04Z",
       "unhealthy": false
     },
     "Microsoft Security": {
       "ok": true,
       "items": 10,
-      "latency_ms": 149,
-      "fetch_ms": 133,
-      "parse_ms": 9,
+      "latency_ms": 134,
+      "fetch_ms": 117,
+      "parse_ms": 8,
       "url": "https://www.microsoft.com/en-us/security/blog/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:38Z",
+      "last_success_at": "2026-12-22T08:26:04Z",
       "unhealthy": false
     },
     "Cisco Talos": {
       "ok": true,
       "items": 15,
-      "latency_ms": 136,
-      "fetch_ms": 116,
-      "parse_ms": 12,
+      "latency_ms": 96,
+      "fetch_ms": 83,
+      "parse_ms": 13,
       "url": "https://blog.talosintelligence.com/rss/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:38Z",
+      "last_success_at": "2026-12-22T08:26:04Z",
       "unhealthy": false
     },
     "Securelist": {
       "ok": true,
       "items": 10,
-      "latency_ms": 943,
-      "fetch_ms": 922,
-      "parse_ms": 20,
+      "latency_ms": 944,
+      "fetch_ms": 924,
+      "parse_ms": 18,
       "url": "https://securelist.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:39Z",
+      "last_success_at": "2026-12-22T08:26:05Z",
       "unhealthy": false
     },
     "Malwarebytes": {
       "ok": true,
       "items": 15,
-      "latency_ms": 240,
-      "fetch_ms": 230,
-      "parse_ms": 10,
+      "latency_ms": 225,
+      "fetch_ms": 212,
+      "parse_ms": 11,
       "url": "https://www.malwarebytes.com/blog/feed",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:38Z",
+      "last_success_at": "2026-12-22T08:26:04Z",
       "unhealthy": false
     },
     "Unit 42": {
       "ok": true,
       "items": 15,
-      "latency_ms": 117,
-      "fetch_ms": 102,
+      "latency_ms": 80,
+      "fetch_ms": 64,
       "parse_ms": 15,
       "url": "https://unit42.paloaltonetworks.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:38Z",
+      "last_success_at": "2026-12-22T08:26:04Z",
       "unhealthy": false
     },
     "Palo Alto Networks": {
       "ok": true,
       "items": 10,
-      "latency_ms": 405,
-      "fetch_ms": 395,
-      "parse_ms": 10,
+      "latency_ms": 303,
+      "fetch_ms": 291,
+      "parse_ms": 11,
       "url": "https://blog.paloaltonetworks.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:38Z",
+      "last_success_at": "2026-12-22T08:26:05Z",
       "unhealthy": false
     },
     "Elastic Security": {
       "ok": true,
       "items": 15,
-      "latency_ms": 530,
-      "fetch_ms": 515,
-      "parse_ms": 14,
+      "latency_ms": 573,
+      "fetch_ms": 545,
+      "parse_ms": 27,
       "url": "https://www.elastic.co/security-labs/rss/feed.xml",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:38Z",
+      "last_success_at": "2026-12-22T08:26:05Z",
       "unhealthy": false
     },
     "Cloudflare": {
       "ok": true,
       "items": 15,
-      "latency_ms": 79,
-      "fetch_ms": 64,
+      "latency_ms": 82,
+      "fetch_ms": 66,
       "parse_ms": 15,
       "url": "https://blog.cloudflare.com/rss/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:38Z",
+      "last_success_at": "2026-12-22T08:26:04Z",
       "unhealthy": false
     },
     "Check Point": {
       "ok": true,
       "items": 10,
-      "latency_ms": 140,
-      "fetch_ms": 130,
-      "parse_ms": 9,
+      "latency_ms": 129,
+      "fetch_ms": 118,
+      "parse_ms": 11,
       "url": "https://blog.checkpoint.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:38Z",
+      "last_success_at": "2026-12-22T08:26:05Z",
       "unhealthy": false
     },
     "SentinelOne": {
       "ok": true,
       "items": 10,
-      "latency_ms": 145,
-      "fetch_ms": 136,
-      "parse_ms": 9,
+      "latency_ms": 130,
+      "fetch_ms": 118,
+      "parse_ms": 10,
       "url": "https://www.sentinelone.com/blog/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:38Z",
+      "last_success_at": "2026-12-22T08:26:05Z",
       "unhealthy": false
     },
     "Rapid7": {
       "ok": true,
       "items": 15,
-      "latency_ms": 165,
-      "fetch_ms": 153,
-      "parse_ms": 12,
+      "latency_ms": 170,
+      "fetch_ms": 158,
+      "parse_ms": 11,
       "url": "https://www.rapid7.com/blog/rss",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:38Z",
+      "last_success_at": "2026-12-22T08:26:05Z",
       "unhealthy": false
     },
     "Ars Technica": {
       "ok": true,
       "items": 15,
-      "latency_ms": 541,
-      "fetch_ms": 510,
-      "parse_ms": 31,
+      "latency_ms": 481,
+      "fetch_ms": 463,
+      "parse_ms": 17,
       "url": "https://arstechnica.com/security/rss",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:39Z",
+      "last_success_at": "2026-12-22T08:26:05Z",
       "unhealthy": false
     },
     "TechCrunch": {
       "ok": true,
       "items": 15,
-      "latency_ms": 75,
-      "fetch_ms": 50,
-      "parse_ms": 25,
+      "latency_ms": 72,
+      "fetch_ms": 55,
+      "parse_ms": 15,
       "url": "https://techcrunch.com/tag/security/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:38Z",
+      "last_success_at": "2026-12-22T08:26:05Z",
       "unhealthy": false
     },
     "Wired Security": {
       "ok": true,
       "items": 15,
-      "latency_ms": 138,
-      "fetch_ms": 124,
+      "latency_ms": 85,
+      "fetch_ms": 73,
       "parse_ms": 12,
       "url": "https://www.wired.com/feed/category/security/latest/rss",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:38Z",
+      "last_success_at": "2026-12-22T08:26:05Z",
       "unhealthy": false
     },
     "Beazley Security Labs Articles": {
       "ok": true,
       "items": 10,
-      "latency_ms": 496,
-      "fetch_ms": 488,
-      "parse_ms": 7,
+      "latency_ms": 585,
+      "fetch_ms": 578,
+      "parse_ms": 8,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:39Z",
+      "last_success_at": "2026-12-22T08:26:07Z",
       "unhealthy": false
     },
     "Beazley Security Labs Advisories": {
       "ok": true,
       "items": 10,
-      "latency_ms": 416,
-      "fetch_ms": 410,
-      "parse_ms": 6,
+      "latency_ms": 440,
+      "fetch_ms": 434,
+      "parse_ms": 5,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-21T08:21:39Z",
+      "last_success_at": "2026-12-22T08:26:07Z",
       "unhealthy": false
     }
   },
   "items": [
+    {
+      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+      "link": "https://securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack",
+      "canonical_url": "https://securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack",
+      "date": "2026-12-22T07:06:58Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "canonical_url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "date": "2026-12-22T02:39:40Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "canonical_url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "date": "2026-12-22T02:28:11Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "canonical_url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "date": "2026-12-22T02:26:28Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+      "link": "https://darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "canonical_url": "https://darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "date": "2026-12-21T21:48:37Z",
+      "source": "DarkReading",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+      "link": "https://darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+      "canonical_url": "https://darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+      "date": "2026-12-21T19:31:58Z",
+      "source": "DarkReading",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+      "canonical_url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+      "date": "2026-12-21T17:56:57Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+        {
+          "name": "Void Arachne",
+          "url": "/void-arachne",
+          "matched_alias": "silver fox"
+        }
+      ]
+    },
+    {
+      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+      "link": "https://wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed",
+      "canonical_url": "https://wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed",
+      "date": "2026-12-21T16:23:31Z",
+      "source": "Wired Security",
+      "weight": 1,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+        {
+          "name": "ShinyHunters",
+          "url": "/shinyhunters",
+          "matched_alias": "shinyhunters"
+        }
+      ]
+    },
+    {
+      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+      "link": "https://therecord.media/quest-cyberattack-data-sec",
+      "canonical_url": "https://therecord.media/quest-cyberattack-data-sec",
+      "date": "2026-12-21T16:15:00Z",
+      "source": "The Record",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access",
+      "link": "https://rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access",
+      "canonical_url": "https://rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access",
+      "date": "2026-12-21T15:32:08Z",
+      "source": "Rapid7",
+      "weight": 1,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+      "link": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+      "canonical_url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+      "date": "2026-12-21T15:00:00Z",
+      "source": "The Record",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "America's Cybersecurity Wake-Up Call",
+      "link": "https://darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
+      "canonical_url": "https://darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
+      "date": "2026-12-21T14:00:24Z",
+      "source": "DarkReading",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "2026: The Year Cybersecurity Changed Speed",
+      "link": "https://securityweek.com/2026-the-year-cybersecurity-changed-speed",
+      "canonical_url": "https://securityweek.com/2026-the-year-cybersecurity-changed-speed",
+      "date": "2026-12-21T14:00:00Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+      "link": "https://securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people",
+      "canonical_url": "https://securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people",
+      "date": "2026-12-21T13:45:35Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+      "link": "https://therecord.media/eurostar-cyberattack-europe-trains",
+      "canonical_url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+      "date": "2026-12-21T13:15:00Z",
+      "source": "The Record",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+      "link": "https://securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server",
+      "canonical_url": "https://securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server",
+      "date": "2026-12-21T13:10:55Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "canonical_url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "date": "2026-12-21T12:29:54Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Quest Diagnostics reveals scale of breach as 2.45 million patients are notified",
+      "link": "https://malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
+      "canonical_url": "https://malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
+      "date": "2026-12-21T11:59:00Z",
+      "source": "Malwarebytes",
+      "weight": 1,
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "canonical_url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "date": "2026-12-21T11:30:25Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+      "link": "https://darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+      "canonical_url": "https://darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+      "date": "2026-12-21T11:05:15Z",
+      "source": "DarkReading",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+      "link": "https://securityweek.com/british-tax-agency-data-breach-impacts-8-5-million",
+      "canonical_url": "https://securityweek.com/british-tax-agency-data-breach-impacts-8-5-million",
+      "date": "2026-12-21T10:40:10Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+      "link": "https://securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people",
+      "canonical_url": "https://securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people",
+      "date": "2026-12-21T09:50:31Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Konami Data Breach May Affect 2.2 Million Records",
+      "link": "https://securityweek.com/konami-data-breach-may-affect-2-2-million-records",
+      "canonical_url": "https://securityweek.com/konami-data-breach-may-affect-2-2-million-records",
+      "date": "2026-12-21T08:26:35Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Would You Hear About Your Supplier’s Breach from the News? Half of UK Security Leaders Say Yes",
+      "link": "https://blog.checkpoint.com/security/would-you-hear-about-your-suppliers-breach-from-the-news-half-of-uk-security-leaders-say-yes",
+      "canonical_url": "https://blog.checkpoint.com/security/would-you-hear-about-your-suppliers-breach-from-the-news-half-of-uk-security-leaders-say-yes",
+      "date": "2026-12-21T07:00:46Z",
+      "source": "Check Point",
+      "weight": 1,
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical Vulnerabilities in Mitel MiCollab and MiVB SVI Under Active Exploitation",
+      "link": "https://labs.beazley.security/advisories/BSL-A1273",
+      "canonical_url": "https://labs.beazley.security/advisories/BSL-A1273",
+      "date": "2026-12-20T23:00:00Z",
+      "source": "Beazley Security Labs Advisories",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical Vulnerabilities in Samba (CVE-2026-125632, CVE-2026-135113)",
+      "link": "https://labs.beazley.security/advisories/BSL-A1274",
+      "canonical_url": "https://labs.beazley.security/advisories/BSL-A1274",
+      "date": "2026-12-20T23:00:00Z",
+      "source": "Beazley Security Labs Advisories",
+      "weight": 2,
+      "cves": [
+        "CVE-2026-125632",
+        "CVE-2026-135113"
+      ],
+      "tags": [
+        "cve"
+      ],
+      "actors": [
+
+      ]
+    },
     {
       "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
       "link": "https://securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm",
@@ -1594,471 +2045,265 @@
       "actors": [
 
       ]
-    },
-    {
-      "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
-      "link": "https://therecord.media/trend-micro-nemesiis-breach",
-      "canonical_url": "https://therecord.media/trend-micro-nemesiis-breach",
-      "date": "2026-12-16T00:00:00Z",
-      "source": "The Record",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-        "breach"
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Critical Remote Code Execution Vulnerability in Oracle Database Server (CVE-2026-127507)",
-      "link": "https://labs.beazley.security/advisories/BSL-A1265",
-      "canonical_url": "https://labs.beazley.security/advisories/BSL-A1265",
-      "date": "2026-12-15T23:00:00Z",
-      "source": "Beazley Security Labs Advisories",
-      "weight": 2,
-      "cves": [
-        "CVE-2026-127507"
-      ],
-      "tags": [
-        "cve"
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-      "link": "https://darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-      "canonical_url": "https://darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-      "date": "2026-12-15T22:27:20Z",
-      "source": "DarkReading",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-        {
-          "name": "Kryptos",
-          "url": "/kryptos",
-          "matched_alias": "kryptos"
-        }
-      ]
-    },
-    {
-      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-      "link": "https://darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-      "canonical_url": "https://darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-      "date": "2026-12-15T22:06:45Z",
-      "source": "DarkReading",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-      "link": "https://darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-      "canonical_url": "https://darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-      "date": "2026-12-15T21:06:58Z",
-      "source": "DarkReading",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
-      "link": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
-      "canonical_url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
-      "date": "2026-12-15T18:26:00Z",
-      "source": "The Record",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "canonical_url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "date": "2026-12-15T16:22:43Z",
-      "source": "The Hacker News",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "link": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum",
-      "canonical_url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum",
-      "date": "2026-12-15T15:00:08Z",
-      "source": "Unit 42",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
-      "link": "https://securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores",
-      "canonical_url": "https://securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores",
-      "date": "2026-12-15T13:24:51Z",
-      "source": "SecurityWeek",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
-      "link": "https://securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks",
-      "canonical_url": "https://securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks",
-      "date": "2026-12-15T13:19:29Z",
-      "source": "SecurityWeek",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-      "link": "https://securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations",
-      "canonical_url": "https://securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations",
-      "date": "2026-12-15T12:54:33Z",
-      "source": "SecurityWeek",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-      "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "canonical_url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "date": "2026-12-15T12:40:00Z",
-      "source": "The Hacker News",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-      "link": "https://securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple",
-      "canonical_url": "https://securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple",
-      "date": "2026-12-15T12:28:46Z",
-      "source": "SecurityWeek",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "link": "https://cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-15T12:00:00Z",
-      "source": "CISA Advisories",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-      "link": "https://securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days",
-      "canonical_url": "https://securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days",
-      "date": "2026-12-15T11:37:57Z",
-      "source": "SecurityWeek",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-        {
-          "name": "Predator",
-          "url": "/predator",
-          "matched_alias": "predator"
-        }
-      ]
-    },
-    {
-      "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
-      "link": "https://securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested",
-      "canonical_url": "https://securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested",
-      "date": "2026-12-15T11:29:22Z",
-      "source": "SecurityWeek",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-        "ransomware"
-      ],
-      "actors": [
-        {
-          "name": "Akira",
-          "url": "/akira",
-          "matched_alias": "akira ransomware"
-        }
-      ]
-    },
-    {
-      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-      "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-      "canonical_url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-      "date": "2026-12-15T11:00:00Z",
-      "source": "The Hacker News",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "EVE Online breach exposes players’ real names",
-      "link": "https://malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names",
-      "canonical_url": "https://malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names",
-      "date": "2026-12-15T10:32:54Z",
-      "source": "Malwarebytes",
-      "weight": 1,
-      "cves": [
-
-      ],
-      "tags": [
-        "breach"
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-      "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-      "canonical_url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-      "date": "2026-12-15T09:27:30Z",
-      "source": "The Hacker News",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
-      "link": "https://securelist.com/tr/valleyrat-targets-belarus/122281",
-      "canonical_url": "https://securelist.com/tr/valleyrat-targets-belarus/122281",
-      "date": "2026-12-15T08:48:06Z",
-      "source": "Securelist",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-        {
-          "name": "Void Arachne",
-          "url": "/void-arachne",
-          "matched_alias": "silver fox"
-        }
-      ]
-    },
-    {
-      "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
-      "link": "https://securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel",
-      "canonical_url": "https://securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel",
-      "date": "2026-12-15T07:56:38Z",
-      "source": "SecurityWeek",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Booba Project: A New Extortion Group Targeting Healthcare",
-      "link": "https://unit42.paloaltonetworks.com/booba-project-extortion",
-      "canonical_url": "https://unit42.paloaltonetworks.com/booba-project-extortion",
-      "date": "2026-12-14T23:00:26Z",
-      "source": "Unit 42",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-        "breach"
-      ],
-      "actors": [
-        {
-          "name": "Booba Project",
-          "url": "/booba-project",
-          "matched_alias": "booba project"
-        }
-      ]
-    },
-    {
-      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-      "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered",
-      "canonical_url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered",
-      "date": "2026-12-14T21:38:06Z",
-      "source": "Ars Technica",
-      "weight": 1,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
-      "link": "https://darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
-      "canonical_url": "https://darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
-      "date": "2026-12-14T20:49:59Z",
-      "source": "DarkReading",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
-      "link": "https://therecord.media/ransomware-kazu-morocco-arrest",
-      "canonical_url": "https://therecord.media/ransomware-kazu-morocco-arrest",
-      "date": "2026-12-14T20:00:00Z",
-      "source": "The Record",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-        "ransomware"
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-      "link": "https://microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds",
-      "canonical_url": "https://microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds",
-      "date": "2026-12-14T18:45:07Z",
-      "source": "Microsoft Security",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
     }
   ],
   "actor_news": {
+    "Void Arachne": [
+      {
+        "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+        "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+        "date": "2026-12-21T17:56:57Z",
+        "source": "The Hacker News",
+        "cves": [
+
+        ],
+        "tags": [
+
+        ]
+      },
+      {
+        "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+        "link": "https://securelist.com/tr/valleyrat-targets-belarus/122281",
+        "date": "2026-12-15T08:48:06Z",
+        "source": "Securelist",
+        "cves": [
+
+        ],
+        "tags": [
+
+        ]
+      }
+    ],
+    "ShinyHunters": [
+      {
+        "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+        "link": "https://wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed",
+        "date": "2026-12-21T16:23:31Z",
+        "source": "Wired Security",
+        "cves": [
+
+        ],
+        "tags": [
+
+        ]
+      },
+      {
+        "title": "Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site",
+        "link": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
+        "date": "2026-11-24T13:28:21Z",
+        "source": "The Hacker News",
+        "cves": [
+
+        ],
+        "tags": [
+          "breach"
+        ]
+      },
+      {
+        "title": "ShinyHunters-Exploited Oracle PeopleSoft Zero-Day Turns Out to Be Three Chained Flaws",
+        "link": "https://thehackernews.com/2026/10/shinyhunters-exploited-oracle.html",
+        "date": "2026-10-28T06:04:58Z",
+        "source": "The Hacker News",
+        "cves": [
+
+        ],
+        "tags": [
+
+        ]
+      },
+      {
+        "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
+        "link": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site",
+        "date": "2026-10-19T13:48:56Z",
+        "source": "KrebsOnSecurity",
+        "cves": [
+
+        ],
+        "tags": [
+          "breach"
+        ]
+      },
+      {
+        "title": "Cyber exec arrested in case allegedly tied to ShinyHunters hackers",
+        "link": "https://bleepingcomputer.com/news/security/cyber-exec-arrested-in-case-allegedly-tied-to-shinyhunters-hackers",
+        "date": "2026-10-10T15:07:54Z",
+        "source": "BleepingComputer",
+        "cves": [
+
+        ],
+        "tags": [
+
+        ]
+      },
+      {
+        "title": "FBI arrests another suspected ShinyHunters hacker after agency breach",
+        "link": "https://bleepingcomputer.com/news/security/fbi-arrests-another-suspected-shinyhunters-hacker-after-agency-breach",
+        "date": "2026-10-09T17:02:29Z",
+        "source": "BleepingComputer",
+        "cves": [
+
+        ],
+        "tags": [
+          "breach"
+        ]
+      },
+      {
+        "title": "FBI Removes Accenture Contractor After Patch Failure Led to ShinyHunters Breach",
+        "link": "https://thehackernews.com/2026/10/fbi-removes-accenture-contractor-after.html",
+        "date": "2026-10-06T06:56:57Z",
+        "source": "The Hacker News",
+        "cves": [
+
+        ],
+        "tags": [
+          "breach"
+        ]
+      },
+      {
+        "title": "ShinyHunters hacker reportedly detained in Jordan, aiding FBI",
+        "link": "https://bleepingcomputer.com/news/security/shinyhunters-hacker-reportedly-detained-in-jordan-aiding-fbi",
+        "date": "2026-10-03T19:09:38Z",
+        "source": "BleepingComputer",
+        "cves": [
+
+        ],
+        "tags": [
+
+        ]
+      },
+      {
+        "title": "Dutch police arrest ShinyHunters hacker accused of planning two murders",
+        "link": "https://techcrunch.com/2026/09/29/dutch-police-arrest-shinyhunters-hacker-accused-of-planning-two-murders",
+        "date": "2026-09-29T17:27:09Z",
+        "source": "TechCrunch",
+        "cves": [
+
+        ],
+        "tags": [
+
+        ]
+      },
+      {
+        "title": "Dutch police confirm arrest in ShinyHunters hacking investigation",
+        "link": "https://bleepingcomputer.com/news/security/dutch-police-confirm-arrest-in-shinyhunters-hacking-investigation",
+        "date": "2026-09-28T19:49:10Z",
+        "source": "BleepingComputer",
+        "cves": [
+
+        ],
+        "tags": [
+
+        ]
+      },
+      {
+        "title": "Dutch Police Arrest ‘Reformed’ Hacker in Shiny Hunters Investigation",
+        "link": "https://krebsonsecurity.com/2026/09/dutch-police-arrest-reformed-hacker-in-shiny-hunters-investigation",
+        "date": "2026-09-28T15:08:57Z",
+        "source": "KrebsOnSecurity",
+        "cves": [
+
+        ],
+        "tags": [
+
+        ]
+      },
+      {
+        "title": "ShinyHunters Claims FBI Breach, Says It Stole Data on Agents and Job Applicants",
+        "link": "https://thehackernews.com/2026/09/shinyhunters-claims-fbi-breach-says-it.html",
+        "date": "2026-09-23T05:30:09Z",
+        "source": "The Hacker News",
+        "cves": [
+
+        ],
+        "tags": [
+          "breach"
+        ]
+      },
+      {
+        "title": "ShinyHunters claims FBI hack, data theft in PeopleSoft zero-day breach",
+        "link": "https://bleepingcomputer.com/news/security/shinyhunters-claims-fbi-hack-data-theft-in-peoplesoft-zero-day-breach",
+        "date": "2026-09-22T19:13:29Z",
+        "source": "BleepingComputer",
+        "cves": [
+
+        ],
+        "tags": [
+          "breach"
+        ]
+      },
+      {
+        "title": "Hacking group ShinyHunters claims it breached the FBI, stole agents’ and applicants’ data",
+        "link": "https://techcrunch.com/2026/09/22/hacking-group-shinyhunters-claims-it-breached-the-fbi-stole-agents-and-applicants-data",
+        "date": "2026-09-22T18:40:30Z",
+        "source": "TechCrunch",
+        "cves": [
+
+        ],
+        "tags": [
+          "breach"
+        ]
+      },
+      {
+        "title": "ShinyHunters hacks Clop leak site, threatens to extort ransomware gang",
+        "link": "https://bleepingcomputer.com/news/security/shinyhunters-hacks-clop-leak-site-threatens-to-extort-ransomware-gang",
+        "date": "2026-09-19T13:48:32Z",
+        "source": "BleepingComputer",
+        "cves": [
+
+        ],
+        "tags": [
+          "ransomware"
+        ]
+      },
+      {
+        "title": "ShinyHunters hackers claim breach of Florida \"DAVID\" DMV database",
+        "link": "https://bleepingcomputer.com/news/security/shinyhunters-hackers-claim-breach-of-florida-david-dmv-database",
+        "date": "2026-09-08T16:35:47Z",
+        "source": "BleepingComputer",
+        "cves": [
+
+        ],
+        "tags": [
+          "breach"
+        ]
+      },
+      {
+        "title": "What We Missed: Did ShinyHunters 'Breach' ReliaQuest?",
+        "link": "https://darkreading.com/cybersecurity-operations/what-we-missed-did-shinyhunters-breach-reliaquest",
+        "date": "2026-09-03T19:42:39Z",
+        "source": "DarkReading",
+        "cves": [
+
+        ],
+        "tags": [
+          "breach"
+        ]
+      },
+      {
+        "title": "McKesson discloses breach after ShinyHunters claims patient data theft",
+        "link": "https://bleepingcomputer.com/news/security/mckesson-discloses-breach-after-shinyhunters-claims-patient-data-theft",
+        "date": "2026-08-28T22:40:17Z",
+        "source": "BleepingComputer",
+        "cves": [
+
+        ],
+        "tags": [
+          "breach"
+        ]
+      },
+      {
+        "title": "ReliaQuest confirms failed data-theft attack after ShinyHunters breach",
+        "link": "https://bleepingcomputer.com/news/security/reliaquest-confirms-failed-data-theft-attack-after-shinyhunters-breach",
+        "date": "2026-08-24T15:17:16Z",
+        "source": "BleepingComputer",
+        "cves": [
+
+        ],
+        "tags": [
+          "breach"
+        ]
+      }
+    ],
     "Christmas": [
       {
         "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
@@ -2261,20 +2506,6 @@
         ],
         "tags": [
           "ransomware"
-        ]
-      }
-    ],
-    "Void Arachne": [
-      {
-        "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
-        "link": "https://securelist.com/tr/valleyrat-targets-belarus/122281",
-        "date": "2026-12-15T08:48:06Z",
-        "source": "Securelist",
-        "cves": [
-
-        ],
-        "tags": [
-
         ]
       }
     ],
@@ -2587,224 +2818,6 @@
         "link": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
         "date": "2026-11-24T13:28:21Z",
         "source": "The Hacker News",
-        "cves": [
-
-        ],
-        "tags": [
-          "breach"
-        ]
-      }
-    ],
-    "ShinyHunters": [
-      {
-        "title": "Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site",
-        "link": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
-        "date": "2026-11-24T13:28:21Z",
-        "source": "The Hacker News",
-        "cves": [
-
-        ],
-        "tags": [
-          "breach"
-        ]
-      },
-      {
-        "title": "ShinyHunters-Exploited Oracle PeopleSoft Zero-Day Turns Out to Be Three Chained Flaws",
-        "link": "https://thehackernews.com/2026/10/shinyhunters-exploited-oracle.html",
-        "date": "2026-10-28T06:04:58Z",
-        "source": "The Hacker News",
-        "cves": [
-
-        ],
-        "tags": [
-
-        ]
-      },
-      {
-        "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
-        "link": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site",
-        "date": "2026-10-19T13:48:56Z",
-        "source": "KrebsOnSecurity",
-        "cves": [
-
-        ],
-        "tags": [
-          "breach"
-        ]
-      },
-      {
-        "title": "Cyber exec arrested in case allegedly tied to ShinyHunters hackers",
-        "link": "https://bleepingcomputer.com/news/security/cyber-exec-arrested-in-case-allegedly-tied-to-shinyhunters-hackers",
-        "date": "2026-10-10T15:07:54Z",
-        "source": "BleepingComputer",
-        "cves": [
-
-        ],
-        "tags": [
-
-        ]
-      },
-      {
-        "title": "FBI arrests another suspected ShinyHunters hacker after agency breach",
-        "link": "https://bleepingcomputer.com/news/security/fbi-arrests-another-suspected-shinyhunters-hacker-after-agency-breach",
-        "date": "2026-10-09T17:02:29Z",
-        "source": "BleepingComputer",
-        "cves": [
-
-        ],
-        "tags": [
-          "breach"
-        ]
-      },
-      {
-        "title": "FBI Removes Accenture Contractor After Patch Failure Led to ShinyHunters Breach",
-        "link": "https://thehackernews.com/2026/10/fbi-removes-accenture-contractor-after.html",
-        "date": "2026-10-06T06:56:57Z",
-        "source": "The Hacker News",
-        "cves": [
-
-        ],
-        "tags": [
-          "breach"
-        ]
-      },
-      {
-        "title": "ShinyHunters hacker reportedly detained in Jordan, aiding FBI",
-        "link": "https://bleepingcomputer.com/news/security/shinyhunters-hacker-reportedly-detained-in-jordan-aiding-fbi",
-        "date": "2026-10-03T19:09:38Z",
-        "source": "BleepingComputer",
-        "cves": [
-
-        ],
-        "tags": [
-
-        ]
-      },
-      {
-        "title": "Dutch police arrest ShinyHunters hacker accused of planning two murders",
-        "link": "https://techcrunch.com/2026/09/29/dutch-police-arrest-shinyhunters-hacker-accused-of-planning-two-murders",
-        "date": "2026-09-29T17:27:09Z",
-        "source": "TechCrunch",
-        "cves": [
-
-        ],
-        "tags": [
-
-        ]
-      },
-      {
-        "title": "Dutch police confirm arrest in ShinyHunters hacking investigation",
-        "link": "https://bleepingcomputer.com/news/security/dutch-police-confirm-arrest-in-shinyhunters-hacking-investigation",
-        "date": "2026-09-28T19:49:10Z",
-        "source": "BleepingComputer",
-        "cves": [
-
-        ],
-        "tags": [
-
-        ]
-      },
-      {
-        "title": "Dutch Police Arrest ‘Reformed’ Hacker in Shiny Hunters Investigation",
-        "link": "https://krebsonsecurity.com/2026/09/dutch-police-arrest-reformed-hacker-in-shiny-hunters-investigation",
-        "date": "2026-09-28T15:08:57Z",
-        "source": "KrebsOnSecurity",
-        "cves": [
-
-        ],
-        "tags": [
-
-        ]
-      },
-      {
-        "title": "ShinyHunters Claims FBI Breach, Says It Stole Data on Agents and Job Applicants",
-        "link": "https://thehackernews.com/2026/09/shinyhunters-claims-fbi-breach-says-it.html",
-        "date": "2026-09-23T05:30:09Z",
-        "source": "The Hacker News",
-        "cves": [
-
-        ],
-        "tags": [
-          "breach"
-        ]
-      },
-      {
-        "title": "ShinyHunters claims FBI hack, data theft in PeopleSoft zero-day breach",
-        "link": "https://bleepingcomputer.com/news/security/shinyhunters-claims-fbi-hack-data-theft-in-peoplesoft-zero-day-breach",
-        "date": "2026-09-22T19:13:29Z",
-        "source": "BleepingComputer",
-        "cves": [
-
-        ],
-        "tags": [
-          "breach"
-        ]
-      },
-      {
-        "title": "Hacking group ShinyHunters claims it breached the FBI, stole agents’ and applicants’ data",
-        "link": "https://techcrunch.com/2026/09/22/hacking-group-shinyhunters-claims-it-breached-the-fbi-stole-agents-and-applicants-data",
-        "date": "2026-09-22T18:40:30Z",
-        "source": "TechCrunch",
-        "cves": [
-
-        ],
-        "tags": [
-          "breach"
-        ]
-      },
-      {
-        "title": "ShinyHunters hacks Clop leak site, threatens to extort ransomware gang",
-        "link": "https://bleepingcomputer.com/news/security/shinyhunters-hacks-clop-leak-site-threatens-to-extort-ransomware-gang",
-        "date": "2026-09-19T13:48:32Z",
-        "source": "BleepingComputer",
-        "cves": [
-
-        ],
-        "tags": [
-          "ransomware"
-        ]
-      },
-      {
-        "title": "ShinyHunters hackers claim breach of Florida \"DAVID\" DMV database",
-        "link": "https://bleepingcomputer.com/news/security/shinyhunters-hackers-claim-breach-of-florida-david-dmv-database",
-        "date": "2026-09-08T16:35:47Z",
-        "source": "BleepingComputer",
-        "cves": [
-
-        ],
-        "tags": [
-          "breach"
-        ]
-      },
-      {
-        "title": "What We Missed: Did ShinyHunters 'Breach' ReliaQuest?",
-        "link": "https://darkreading.com/cybersecurity-operations/what-we-missed-did-shinyhunters-breach-reliaquest",
-        "date": "2026-09-03T19:42:39Z",
-        "source": "DarkReading",
-        "cves": [
-
-        ],
-        "tags": [
-          "breach"
-        ]
-      },
-      {
-        "title": "McKesson discloses breach after ShinyHunters claims patient data theft",
-        "link": "https://bleepingcomputer.com/news/security/mckesson-discloses-breach-after-shinyhunters-claims-patient-data-theft",
-        "date": "2026-08-28T22:40:17Z",
-        "source": "BleepingComputer",
-        "cves": [
-
-        ],
-        "tags": [
-          "breach"
-        ]
-      },
-      {
-        "title": "ReliaQuest confirms failed data-theft attack after ShinyHunters breach",
-        "link": "https://bleepingcomputer.com/news/security/reliaquest-confirms-failed-data-theft-attack-after-shinyhunters-breach",
-        "date": "2026-08-24T15:17:16Z",
-        "source": "BleepingComputer",
         "cves": [
 
         ],

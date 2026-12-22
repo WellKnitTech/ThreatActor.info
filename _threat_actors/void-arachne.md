@@ -46,6 +46,8 @@ Void Arachne is a threat actor group targeting Chinese-speaking users with malic
 ## Recent News
 *Latest articles from security news feeds mentioning this actor.*
 
+- [Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks](https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html)
+  The Hacker News — 2026-12-21
 - [Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT](https://securelist.com/tr/valleyrat-targets-belarus/122281)
   Securelist — 2026-12-15
 

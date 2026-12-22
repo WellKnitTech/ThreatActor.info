@@ -281,6 +281,8 @@ ShinyHunters is a cyber criminal collective that has been active since at least 
 ## Recent News
 *Latest articles from security news feeds mentioning this actor.*
 
+- [Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed](https://wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed)
+  Wired Security — 2026-12-21
 - [Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site](https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html)
   The Hacker News — 2026-11-24 — tags: breach
 - [ShinyHunters-Exploited Oracle PeopleSoft Zero-Day Turns Out to Be Three Chained Flaws](https://thehackernews.com/2026/10/shinyhunters-exploited-oracle.html)
@@ -295,8 +297,6 @@ ShinyHunters is a cyber criminal collective that has been active since at least 
   The Hacker News — 2026-10-06 — tags: breach
 - [ShinyHunters hacker reportedly detained in Jordan, aiding FBI](https://bleepingcomputer.com/news/security/shinyhunters-hacker-reportedly-detained-in-jordan-aiding-fbi)
   BleepingComputer — 2026-10-03
-- [Dutch police arrest ShinyHunters hacker accused of planning two murders](https://techcrunch.com/2026/09/29/dutch-police-arrest-shinyhunters-hacker-accused-of-planning-two-murders)
-  TechCrunch — 2026-09-29
 
-*18 matched articles total. [Browse all security news](/news/archive/).*
+*19 matched articles total. [Browse all security news](/news/archive/).*
 
