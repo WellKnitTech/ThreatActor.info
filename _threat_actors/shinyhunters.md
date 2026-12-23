@@ -281,6 +281,8 @@ ShinyHunters is a cyber criminal collective that has been active since at least 
 ## Recent News
 *Latest articles from security news feeds mentioning this actor.*
 
+- [US Charges Two Suspected ShinyHunters Hackers Held in France](https://securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france)
+  SecurityWeek — 2026-12-22
 - [Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed](https://wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed)
   Wired Security — 2026-12-21
 - [Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site](https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html)
@@ -295,8 +297,6 @@ ShinyHunters is a cyber criminal collective that has been active since at least 
   BleepingComputer — 2026-10-09 — tags: breach
 - [FBI Removes Accenture Contractor After Patch Failure Led to ShinyHunters Breach](https://thehackernews.com/2026/10/fbi-removes-accenture-contractor-after.html)
   The Hacker News — 2026-10-06 — tags: breach
-- [ShinyHunters hacker reportedly detained in Jordan, aiding FBI](https://bleepingcomputer.com/news/security/shinyhunters-hacker-reportedly-detained-in-jordan-aiding-fbi)
-  BleepingComputer — 2026-10-03
 
-*19 matched articles total. [Browse all security news](/news/archive/).*
+*20 matched articles total. [Browse all security news](/news/archive/).*
 

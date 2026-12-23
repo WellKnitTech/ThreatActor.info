@@ -1,7 +1,285 @@
 {
   "month": "2026-12",
-  "item_count": 349,
+  "item_count": 367,
   "items": [
+    {
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "link": "https://securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks",
+      "canonical_url": "https://securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks",
+      "date": "2026-12-23T06:47:22Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "link": "https://microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js",
+      "canonical_url": "https://microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js",
+      "date": "2026-12-23T02:43:08Z",
+      "source": "Microsoft Security",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "link": "https://darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "canonical_url": "https://darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "date": "2026-12-22T19:22:06Z",
+      "source": "DarkReading",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+      "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+      "canonical_url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+      "date": "2026-12-22T18:51:00Z",
+      "source": "The Record",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "link": "https://wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report",
+      "canonical_url": "https://wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report",
+      "date": "2026-12-22T18:00:43Z",
+      "source": "Wired Security",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "date": "2026-12-22T17:42:41Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "canonical_url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "date": "2026-12-22T17:31:20Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs",
+      "link": "https://rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
+      "canonical_url": "https://rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
+      "date": "2026-12-22T17:17:56Z",
+      "source": "Rapid7",
+      "cves": [
+        "CVE-2026-113805",
+        "CVE-2026-113806",
+        "CVE-2026-113807"
+      ],
+      "tags": [
+        "cve"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+      "link": "https://securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users",
+      "canonical_url": "https://securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users",
+      "date": "2026-12-22T16:33:51Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+      "link": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+      "canonical_url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+      "date": "2026-12-22T15:30:00Z",
+      "source": "The Record",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "date": "2026-12-22T14:53:38Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Yazio breach exposes deeply personal data of millions of users",
+      "link": "https://malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
+      "canonical_url": "https://malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
+      "date": "2026-12-22T13:24:18Z",
+      "source": "Malwarebytes",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+      "link": "https://securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach",
+      "canonical_url": "https://securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach",
+      "date": "2026-12-22T12:26:58Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+      "link": "https://securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners",
+      "canonical_url": "https://securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners",
+      "date": "2026-12-22T12:18:55Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "link": "https://cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-22T12:00:00Z",
+      "source": "CISA Advisories",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+      "link": "https://securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france",
+      "canonical_url": "https://securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france",
+      "date": "2026-12-22T11:52:33Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+        {
+          "name": "ShinyHunters",
+          "url": "/shinyhunters",
+          "matched_alias": "shinyhunters"
+        }
+      ]
+    },
+    {
+      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+      "link": "https://securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack",
+      "canonical_url": "https://securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack",
+      "date": "2026-12-22T09:44:41Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
     {
       "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
       "link": "https://securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack",
@@ -13,6 +291,38 @@
       ],
       "tags": [
 
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical Sandbox Escape Vulnerability in ServiceNow AI Platform Under Active Exploitation (CVE-2026-138442)",
+      "link": "https://labs.beazley.security/advisories/BSL-A1276",
+      "canonical_url": "https://labs.beazley.security/advisories/BSL-A1276",
+      "date": "2026-12-22T06:00:00Z",
+      "source": "Beazley Security Labs Advisories",
+      "cves": [
+        "CVE-2026-138442"
+      ],
+      "tags": [
+        "cve"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Emerging Threat: Ivanti Cloud IT Service Management Breach Exposes Customer Integration Credentials",
+      "link": "https://labs.beazley.security/advisories/BSL-A1275",
+      "canonical_url": "https://labs.beazley.security/advisories/BSL-A1275",
+      "date": "2026-12-22T06:00:00Z",
+      "source": "Beazley Security Labs Advisories",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
       ],
       "actors": [
 
@@ -1838,22 +2148,6 @@
       "canonical_url": "https://securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple",
       "date": "2026-12-15T12:28:46Z",
       "source": "SecurityWeek",
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "link": "https://cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-15T12:00:00Z",
-      "source": "CISA Advisories",
       "cves": [
 
       ],
