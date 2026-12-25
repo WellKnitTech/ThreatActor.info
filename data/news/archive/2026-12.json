@@ -1,7 +1,177 @@
 {
   "month": "2026-12",
-  "item_count": 382,
+  "item_count": 392,
   "items": [
+    {
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "canonical_url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "date": "2026-12-25T05:46:28Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+      "link": "https://darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+      "canonical_url": "https://darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+      "date": "2026-12-24T14:30:00Z",
+      "source": "DarkReading",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "date": "2026-12-24T14:09:37Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "canonical_url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "date": "2026-12-24T14:06:20Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+      "link": "https://darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "canonical_url": "https://darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "date": "2026-12-24T14:00:33Z",
+      "source": "DarkReading",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Ransomware as a Business Model: Inside the Cybercrime Economy",
+      "link": "https://blog.checkpoint.com/security/ransomware-as-a-business-model-inside-the-cybercrime-economy",
+      "canonical_url": "https://blog.checkpoint.com/security/ransomware-as-a-business-model-inside-the-cybercrime-economy",
+      "date": "2026-12-24T13:00:51Z",
+      "source": "Check Point",
+      "weight": 1,
+      "cves": [
+
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "link": "https://securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days",
+      "canonical_url": "https://securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days",
+      "date": "2026-12-24T12:34:14Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "link": "https://securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks",
+      "canonical_url": "https://securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks",
+      "date": "2026-12-24T12:25:47Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "link": "https://securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code",
+      "canonical_url": "https://securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code",
+      "date": "2026-12-24T12:19:04Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "canonical_url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "date": "2026-12-24T09:24:16Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
     {
       "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
       "link": "https://securelist.com/operation-system-vulnerability-management/122477",
