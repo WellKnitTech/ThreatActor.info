@@ -1,7 +1,58 @@
 {
   "month": "2026-12",
-  "item_count": 392,
+  "item_count": 395,
   "items": [
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "date": "2026-12-25T17:19:21Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "canonical_url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "date": "2026-12-25T15:53:47Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "The Best, the Worst and the Ugliest in Cybersecurity | 2026 Edition",
+      "link": "https://sentinelone.com/blog/the-best-the-worst-and-the-ugliest-in-cybersecurity-2026-edition",
+      "canonical_url": "https://sentinelone.com/blog/the-best-the-worst-and-the-ugliest-in-cybersecurity-2026-edition",
+      "date": "2026-12-25T14:00:00Z",
+      "source": "SentinelOne",
+      "weight": 1,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
     {
       "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
       "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
