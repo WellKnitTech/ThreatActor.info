@@ -24,7 +24,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "attor"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/attor"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "947a450a-df6c-4c2e-807b-0da8ecea1d26"
   misp_galaxy:
     meta_keys: ["cfr-target-category","cfr-type-of-incident","refs","name-attribution"]
@@ -40,4 +40,4 @@ provenance:
     ioc_hashes_url: "https://raw.githubusercontent.com/RedDrip7/APT_Digital_Weapon/master/Attor/Attor_hash.md"
     source_attribution: "Indicators of compromise were reviewed from RedDrip7/APT_Digital_Weapon and are treated as secondary, community-curated leads requiring independent verification before operational use."
     source_dataset_url: "https://github.com/RedDrip7/APT_Digital_Weapon"
-    source_retrieved_at: "2026-12-20T08:57:41Z"
+    source_retrieved_at: "2026-12-27T09:45:35Z"

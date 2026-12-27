@@ -32,12 +32,12 @@ provenance:
     sheet_id: "1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU"
     source_dataset_url: "https://apt.threattracking.com/"
     source_links: ["https://www.fireeye.com/blog/threat-research/2020/11/live-off-the-land-an-overview-of-unc1945.html","https://www.fireeye.com/blog/threat-research/2020/11/critical-buffer-overflow-vulnerability-in-solaris-can-allow-remote-takeover.html","https://yoroi.company/research/shadows-from-the-past-threaten-italian-enterprises/","https://www.crowdstrike.com/blog/an-analysis-of-lightbasin-telecommunications-attacks/","https://www.crowdstrike.com/blog/how-to-hunt-for-decisivearchitect-and-justforfun-implant/"]
-    source_retrieved_at: "2026-12-20T08:57:35Z"
+    source_retrieved_at: "2026-12-27T09:45:31Z"
     tab_name: "others"
   etda_thai_group_cards:
     source_dataset_url: "https://apt.etda.or.th/cgi-bin/getmisp.cgi?o=g"
     source_record_id: "19246de9-ed86-49fc-9153-49f0bbe20feb"
-    source_retrieved_at: "2026-12-20T08:48:06Z"
+    source_retrieved_at: "2026-12-27T09:33:45Z"
     source_transforms: ["normalized-name","deduplicated-aliases","normalized-optional-fields","adapted-for-threatactor-info"]
   eternal_liberty:
     aliases_by_entity:
@@ -55,7 +55,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "lightbasin"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/lightbasin"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "a1955738-563c-413c-8602-ea5b8c89ce21"
   misp_galaxy:
     meta_keys: ["origin:UNC1945","refs","synonyms","name-attribution"]

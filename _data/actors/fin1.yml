@@ -24,7 +24,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "fin1"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/fin1"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "13289552-596e-4592-9c81-eeb4db6baf3c"
   misp_galaxy:
     meta_keys: ["country","origin:FIN1","refs","name-attribution"]

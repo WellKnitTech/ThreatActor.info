@@ -22,7 +22,7 @@ provenance:
     sample_titles: ["ChChes - Malware that Communicates with C&C Servers Using Cookie Headers"]
     source_dataset_url: "https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.csv"
     source_repository: "https://github.com/aptnotes/data"
-    source_retrieved_at: "2026-12-20T08:57:36Z"
+    source_retrieved_at: "2026-12-27T09:45:33Z"
     sources: ["JPCERT"]
   misp_galaxy:
     meta_keys: ["country","microsoft-origin-threat","refs","synonyms"]
@@ -38,4 +38,4 @@ provenance:
     ioc_hashes_url: "https://raw.githubusercontent.com/RedDrip7/APT_Digital_Weapon/master/APT10/APT10_hash.md"
     source_attribution: "Indicators of compromise were reviewed from RedDrip7/APT_Digital_Weapon and are treated as secondary, community-curated leads requiring independent verification before operational use."
     source_dataset_url: "https://github.com/RedDrip7/APT_Digital_Weapon"
-    source_retrieved_at: "2026-12-20T08:57:40Z"
+    source_retrieved_at: "2026-12-27T09:45:35Z"

@@ -31,7 +31,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "apt20"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/apt20"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "8bcd855f-a4c1-453a-bede-ff36582f4f40"
   misp_galaxy:
     meta_keys: ["attribution-confidence","country","refs","synonyms","group_attack_id","observed_countries","observed_motivations","owner","source","target_categories","name-attribution"]

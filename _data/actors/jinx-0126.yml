@@ -13,7 +13,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "jinx-0126"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/jinx-0126"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "597d4cfa-c8f0-4354-9d51-89f4380acc7b"
   misp_galaxy:
     meta_keys: ["refs"]
@@ -28,4 +28,4 @@ provenance:
     source_name: "Wiz Cloud Threat Landscape"
     source_record_id: "threat-actor--8978fcfe-e6d2-5ada-96d4-23b14ee0dd75"
     source_record_modified: "2025-02-27T14:39:00.000Z"
-    source_retrieved_at: "2026-12-20T08:47:51Z"
+    source_retrieved_at: "2026-12-27T09:33:32Z"

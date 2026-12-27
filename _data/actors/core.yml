@@ -18,7 +18,7 @@ provenance:
     sample_titles: ["Mm Core In-Memory Backdoor Returns As Bigboss And Sillygoose","DNS Hijacking Abuses Trust In Core Internet Service"]
     source_dataset_url: "https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.csv"
     source_repository: "https://github.com/aptnotes/data"
-    source_retrieved_at: "2026-12-20T08:57:36Z"
+    source_retrieved_at: "2026-12-27T09:45:33Z"
     sources: ["Cisco","Forcepoint"]
   misp_galaxy:
     meta_keys: ["links","refs"]

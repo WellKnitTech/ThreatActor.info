@@ -40,7 +40,7 @@ provenance:
     source_dataset_url: https://malpedia.caad.fkie.fraunhofer.de/api/get/actors
     source_record_id: jackpot_panda
     source_record_url: https://malpedia.caad.fkie.fraunhofer.de/actor/jackpot_panda
-    source_retrieved_at: '2026-12-20T08:57:28Z'
+    source_retrieved_at: '2026-12-27T09:45:25Z'
     source_uuid: e7278476-22c1-4bc1-a7cf-25d8a2deec30
   misp_galaxy:
     meta_keys:
@@ -58,5 +58,5 @@ provenance:
   unit42_threat_actor_groups:
     source_name: Palo Alto Networks Unit 42 Threat Actor Groups
     source_dataset_url: https://unit42.paloaltonetworks.com/threat-actor-groups-tracked-by-palo-alto-networks-unit-42/
-    source_retrieved_at: '2026-12-20T08:56:59Z'
+    source_retrieved_at: '2026-12-27T09:45:04Z'
     source_record_id: Dicing Taurus

@@ -13,7 +13,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "venom_spider"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/venom_spider"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "86b4e2f3-8bbf-48fd-9d27-034d3ac3b187"
   misp_galaxy:
     meta_keys: ["refs","synonyms","name-attribution"]

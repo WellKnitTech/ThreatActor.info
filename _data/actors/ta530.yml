@@ -25,7 +25,7 @@ provenance:
   etda_thai_group_cards:
     source_dataset_url: "https://apt.etda.or.th/cgi-bin/getmisp.cgi?o=g"
     source_record_id: "dc4db7a7-996d-4e90-8468-4ab4393b490d"
-    source_retrieved_at: "2026-12-20T08:48:06Z"
+    source_retrieved_at: "2026-12-27T09:33:45Z"
     source_transforms: ["normalized-name","deduplicated-aliases","normalized-optional-fields","adapted-for-threatactor-info"]
   eternal_liberty:
     aliases_by_entity:
@@ -41,7 +41,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "ta530"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/ta530"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "4b79d1f6-8333-44b6-ac32-d1ea7e47e77f"
   misp_galaxy:
     meta_keys: ["attribution-confidence","country","refs","name-attribution"]

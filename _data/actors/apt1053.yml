@@ -276,12 +276,15 @@ sources:
   - source: "mitre-attack"
     imported_at: "2026-12-20T08:57:13Z"
     dataset_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
+  - source: "mitre-attack"
+    imported_at: "2026-12-27T09:45:19Z"
+    dataset_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 provenance:
   malpedia:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "storm-0501"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-0501"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "f6a60403-4bcc-4fc6-ac07-abb913c1f080"
   microsoft_threat_actor_list:
     categories: ["Financially motivated"]
@@ -290,7 +293,7 @@ provenance:
     origin_category: "Financially motivated"
     source_dataset_url: "https://download.microsoft.com/download/4/5/2/45208247-c1e9-432d-a9a2-1554d81074d9/microsoft-threat-actor-list.xlsx"
     source_record_id: "storm0501"
-    source_retrieved_at: "2026-12-20T08:48:23Z"
+    source_retrieved_at: "2026-12-27T09:34:07Z"
   misp_galaxy:
     meta_keys: ["origin:Storm-0501","refs","microsoft-origin-threat","group_attack_id","observed_countries","observed_motivations","owner","source","tags","target_categories","name-attribution"]
     source_cluster: "threat-actor.json"
@@ -300,19 +303,19 @@ provenance:
     source_record_ids: ["f6a60403-4bcc-4fc6-ac07-abb913c1f080","559c8dc4-1022-50ed-9f1c-d7715737fd87","de72d564-6487-4cf3-be3e-0a961cf15d5d"]
     source_retrieved_at: "2026-12-20T08:57:23Z"
   mitre:
-    attack_version: "20.1"
+    attack_version: "20.2"
     attack_version_by_domain:
-      enterprise: "20.1"
-      ics: "20.1"
-      mobile: "20.1"
-    relationships_imported_at: "2026-12-20T08:57:13Z"
+      enterprise: "20.2"
+      ics: "20.2"
+      mobile: "20.2"
+    relationships_imported_at: "2026-12-27T09:45:19Z"
     source_dataset_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
     source_dataset_urls:
       enterprise: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
       ics: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack.json"
       mobile: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack.json"
     source_record_id: "G1053"
-    source_retrieved_at: "2026-12-20T08:57:13Z"
+    source_retrieved_at: "2026-12-27T09:45:19Z"
     stix_intrusion_set_id: "intrusion-set--7b404cd0-3ae9-41d4-90c0-023793d35d97"
   ransomware_tool_matrix:
     actor_roles: ["ransomware_affiliate"]
@@ -384,5 +387,5 @@ provenance:
     source_name: "Wiz Cloud Threat Landscape"
     source_record_id: "threat-actor--8f0db9e2-8318-515d-9447-72aa092c946e"
     source_record_modified: "2024-10-27T07:59:00.000Z"
-    source_retrieved_at: "2026-12-20T08:47:51Z"
+    source_retrieved_at: "2026-12-27T09:33:32Z"
 source: "MITRE ATT&CK"

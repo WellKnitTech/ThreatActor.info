@@ -24,7 +24,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "carmine_tsunami"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/carmine_tsunami"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "fa76ce6a-f434-4d4a-817f-c4bd0a3f803c"
   microsoft_threat_actor_list:
     categories: ["Private sector offensive actor"]
@@ -33,7 +33,7 @@ provenance:
     origin_category: "Private sector offensive actor"
     source_dataset_url: "https://download.microsoft.com/download/4/5/2/45208247-c1e9-432d-a9a2-1554d81074d9/microsoft-threat-actor-list.xlsx"
     source_record_id: "carminetsunami"
-    source_retrieved_at: "2026-12-20T08:48:23Z"
+    source_retrieved_at: "2026-12-27T09:34:07Z"
   misp_galaxy:
     meta_keys: ["country","origin:DEV-0196","refs","synonyms","microsoft-origin-threat","sector","name-attribution"]
     source_cluster: "threat-actor.json"

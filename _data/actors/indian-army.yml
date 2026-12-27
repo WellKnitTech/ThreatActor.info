@@ -16,7 +16,7 @@ provenance:
     sample_titles: ["Cyber Attack Impersonating Identity Of Indian Think Tank To Target Central Bureau Of Investigation (cbi) And Possibly Indian Army Officials"]
     source_dataset_url: "https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.csv"
     source_repository: "https://github.com/aptnotes/data"
-    source_retrieved_at: "2026-12-20T08:57:36Z"
+    source_retrieved_at: "2026-12-27T09:45:33Z"
     sources: ["Cysinfo"]
   misp_galaxy:
     meta_keys: ["country","country_name","refs"]

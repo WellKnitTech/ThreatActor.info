@@ -26,7 +26,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "rebel_jackal"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/rebel_jackal"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "29af2812-f7fb-4edb-8cc4-86d0d9e3644b"
   misp_galaxy:
     meta_keys: ["attribution-confidence","cfr-type-of-incident","country","motive","synonyms","name-attribution"]

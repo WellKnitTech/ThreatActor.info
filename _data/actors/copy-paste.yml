@@ -23,7 +23,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "copy-paste"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/copy-paste"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "38d75c89-f243-45ee-87e7-e4675f0c53b3"
   misp_galaxy:
     meta_keys: ["cfr-suspected-victims","cfr-target-category","cfr-type-of-incident","refs","synonyms"]

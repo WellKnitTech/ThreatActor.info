@@ -22,7 +22,7 @@ provenance:
     sample_titles: ["Connecting The Dots: Syrian Malware Team Uses Blackworm For Attacks"]
     source_dataset_url: "https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.csv"
     source_repository: "https://github.com/aptnotes/data"
-    source_retrieved_at: "2026-12-20T08:57:36Z"
+    source_retrieved_at: "2026-12-27T09:45:33Z"
     sources: ["FireEye"]
   misp_galaxy:
     meta_keys: ["payment-method","price","refs"]

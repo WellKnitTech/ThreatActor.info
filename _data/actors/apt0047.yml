@@ -508,6 +508,9 @@ sources:
 - source: mitre-attack
   imported_at: '2026-12-20T08:57:13Z'
   dataset_url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
+- source: mitre-attack
+  imported_at: '2026-12-27T09:45:19Z'
+  dataset_url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
 provenance:
   apt_groups_operations:
     matched_mitre_ids:
@@ -532,7 +535,7 @@ provenance:
     - https://unit42.paloaltonetworks.com/trident-ursa/
     - https://www.secureworks.com/research/threat-profiles/iron-tilden
     - https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/shuckworm-russia-ukraine-military
-    source_retrieved_at: '2026-12-20T08:57:35Z'
+    source_retrieved_at: '2026-12-27T09:45:31Z'
     tab_name: russia
   aptnotes:
     earliest_report_year: '2022'
@@ -550,7 +553,7 @@ provenance:
     - Gamaredon APT targets Ukrainian government agencies in new campaign
     source_dataset_url: https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.csv
     source_repository: https://github.com/aptnotes/data
-    source_retrieved_at: '2026-12-20T08:57:36Z'
+    source_retrieved_at: '2026-12-27T09:45:33Z'
     sources:
     - CiscoTalos
     - Symantec
@@ -559,7 +562,7 @@ provenance:
     source_dataset_url: https://malpedia.caad.fkie.fraunhofer.de/api/get/actors
     source_record_id: gamaredon_group
     source_record_url: https://malpedia.caad.fkie.fraunhofer.de/actor/gamaredon_group
-    source_retrieved_at: '2026-12-20T08:57:28Z'
+    source_retrieved_at: '2026-12-27T09:45:25Z'
     source_uuid: 1a77e156-76bc-43f5-bdd7-bd67f30fbbbb
   microsoft_threat_actor_list:
     license_status: Microsoft publishes this workbook for public reuse and regular
@@ -568,7 +571,7 @@ provenance:
     origin_category: Russia
     source_dataset_url: https://download.microsoft.com/download/4/5/2/45208247-c1e9-432d-a9a2-1554d81074d9/microsoft-threat-actor-list.xlsx
     source_record_id: aquablizzard
-    source_retrieved_at: '2026-12-20T08:48:23Z'
+    source_retrieved_at: '2026-12-27T09:34:07Z'
   misp_galaxy:
     meta_keys:
     - cfr-suspected-victims
@@ -604,19 +607,19 @@ provenance:
     - d2ff3b81-3d0c-471d-8f57-cfa7eaf75e7e
     source_retrieved_at: '2026-12-20T08:57:23Z'
   mitre:
-    attack_version: '20.1'
+    attack_version: '20.2'
     attack_version_by_domain:
-      enterprise: '20.1'
-      ics: '20.1'
-      mobile: '20.1'
-    relationships_imported_at: '2026-12-20T08:57:13Z'
+      enterprise: '20.2'
+      ics: '20.2'
+      mobile: '20.2'
+    relationships_imported_at: '2026-12-27T09:45:19Z'
     source_dataset_url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
     source_dataset_urls:
       enterprise: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
       ics: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack.json
       mobile: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack.json
     source_record_id: G0047
-    source_retrieved_at: '2026-12-20T08:57:13Z'
+    source_retrieved_at: '2026-12-27T09:45:19Z'
     stix_intrusion_set_id: intrusion-set--2e290bfe-93b5-48ce-97d6-edcd6d32b7cf
   reddrip7_apt_digital_weapon:
     actor_folder: Gamaredon Group
@@ -626,7 +629,7 @@ provenance:
       and are treated as secondary, community-curated leads requiring independent
       verification before operational use.
     source_dataset_url: https://github.com/RedDrip7/APT_Digital_Weapon
-    source_retrieved_at: '2026-12-20T08:57:40Z'
+    source_retrieved_at: '2026-12-27T09:45:35Z'
   russian_apt_tool_matrix:
     references:
     - title: harfanglab.io
@@ -677,6 +680,6 @@ provenance:
   unit42_threat_actor_groups:
     source_name: Palo Alto Networks Unit 42 Threat Actor Groups
     source_dataset_url: https://unit42.paloaltonetworks.com/threat-actor-groups-tracked-by-palo-alto-networks-unit-42/
-    source_retrieved_at: '2026-12-20T08:56:59Z'
+    source_retrieved_at: '2026-12-27T09:45:04Z'
     source_record_id: Trident Ursa
 source: MITRE ATT&CK

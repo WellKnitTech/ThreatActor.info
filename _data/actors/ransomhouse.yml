@@ -13,7 +13,7 @@ provenance:
     sheet_id: "1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU"
     source_dataset_url: "https://apt.threattracking.com/"
     source_links: ["https://techcrunch.com/2022/06/28/amd-extortion-ransomhouse/","https://webz.io/dwp/new-ransomware-group-ransomhouse-is-it-real-or-fake/"]
-    source_retrieved_at: "2026-12-20T08:57:35Z"
+    source_retrieved_at: "2026-12-27T09:45:31Z"
     tab_name: "unknown"
   eternal_liberty:
     confidence: "Mid"
@@ -27,7 +27,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "ransomhouse"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/ransomhouse"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "4d522fad-452c-46be-94ea-5803aec9b709"
   misp_galaxy:
     meta_keys: ["cfr-target-category","refs","links"]

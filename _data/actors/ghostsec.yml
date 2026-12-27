@@ -13,7 +13,7 @@ provenance:
     sheet_id: "1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU"
     source_dataset_url: "https://apt.threattracking.com/"
     source_links: ["https://www.cybersecurity-help.cz/blog/2882.html"]
-    source_retrieved_at: "2026-12-20T08:57:35Z"
+    source_retrieved_at: "2026-12-27T09:45:31Z"
     tab_name: "unknown"
   eternal_liberty:
     aliases_by_entity:
@@ -29,7 +29,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "ghostsec"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/ghostsec"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "a1315451-326f-4185-8d71-80f9243f395f"
   misp_galaxy:
     meta_keys: ["refs","synonyms","group_attack_id","observed_countries","observed_motivations","owner","source","tags","target_categories"]

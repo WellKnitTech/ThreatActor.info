@@ -25,7 +25,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "storm-1084"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1084"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "2cc32087-f242-4091-8634-4554635b7a58"
   misp_galaxy:
     meta_keys: ["country","origin:DEV-1084","origin:Storm-1084","refs","synonyms","name-attribution"]

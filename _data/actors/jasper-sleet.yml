@@ -12,7 +12,7 @@ provenance:
     origin_category: "North Korea"
     source_dataset_url: "https://download.microsoft.com/download/4/5/2/45208247-c1e9-432d-a9a2-1554d81074d9/microsoft-threat-actor-list.xlsx"
     source_record_id: "jaspersleet"
-    source_retrieved_at: "2026-12-20T08:48:23Z"
+    source_retrieved_at: "2026-12-27T09:34:07Z"
   misp_galaxy:
     meta_keys: ["country","microsoft-origin-threat","refs","synonyms"]
     source_cluster: "microsoft-activity-group.json"

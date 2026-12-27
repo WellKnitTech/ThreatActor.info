@@ -17,7 +17,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "void_manticore"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/void_manticore"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "53ac2695-35ba-4ab2-a5cd-48ca533f1b72"
   misp_galaxy:
     meta_keys: ["attribution-confidence","cfr-suspected-state-sponsor","cfr-suspected-victims","cfr-target-category","cfr-type-of-incident","country","origin:Storm-0842","refs","synonyms","microsoft-origin-threat"]

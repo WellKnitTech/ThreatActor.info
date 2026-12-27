@@ -14,7 +14,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "brazenbamboo"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/brazenbamboo"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "305fbff0-d3ff-43e3-8741-63bad68e47ee"
   misp_galaxy:
     meta_keys: ["country","refs","name-attribution"]
@@ -29,4 +29,4 @@ provenance:
     source_name: "Wiz Cloud Threat Landscape"
     source_record_id: "threat-actor--bdca3605-c4c8-5024-a782-c2a664149f9e"
     source_record_modified: "2024-11-19T15:59:00.000Z"
-    source_retrieved_at: "2026-12-20T08:47:51Z"
+    source_retrieved_at: "2026-12-27T09:33:32Z"

@@ -23,7 +23,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "gold_fairfax"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/gold_fairfax"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "eadc8c5c-a97d-454e-8e67-475ac60749bf"
   misp_galaxy:
     meta_keys: ["origin:GOLD FAIRFAX","refs","name-attribution"]

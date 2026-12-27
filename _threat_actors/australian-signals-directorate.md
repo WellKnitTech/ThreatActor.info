@@ -1,7 +1,7 @@
 ---
 layout: threat_actor
 title: "Australian Signals Directorate"
-aliases: ["Australian Signals Directorate"]
+aliases: ["Australian Signals Directorate","ASD"]
 description: "Australian Signals Directorate (ASD)"
 permalink: /australian-signals-directorate/
 ---
@@ -10,11 +10,14 @@ permalink: /australian-signals-directorate/
 Australian Signals Directorate (ASD)
 
 ## Activities and Tactics
+**Targeted Sectors**: Private sector
+
 **Country of Origin**: 🏳️ Australia
 
 
 
 
+**Incident Type**: Data destruction
 
 ## Notable Campaigns
 *Information pending cataloguing.*

@@ -16,7 +16,7 @@ provenance:
     sheet_id: "1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU"
     source_dataset_url: "https://apt.threattracking.com/"
     source_links: ["https://malpedia.caad.fkie.fraunhofer.de/actor/red_menshen"]
-    source_retrieved_at: "2026-12-20T08:57:35Z"
+    source_retrieved_at: "2026-12-27T09:45:31Z"
     tab_name: "china"
   eternal_liberty:
     aliases_by_entity:
@@ -32,7 +32,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "red_menshen"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/red_menshen"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "bfe66711-32dc-4c1f-b78b-9b2f9e4c1525"
   misp_galaxy:
     meta_keys: ["cfr-suspected-victims","cfr-target-category","country","origin:Earth Bluecrow","refs","synonyms"]
@@ -47,4 +47,4 @@ provenance:
     source_name: "Wiz Cloud Threat Landscape"
     source_record_id: "threat-actor--a1f142d8-fa9d-5b7b-b76c-040faf6c271d"
     source_record_modified: "2025-04-14T12:17:00.000Z"
-    source_retrieved_at: "2026-12-20T08:47:51Z"
+    source_retrieved_at: "2026-12-27T09:33:32Z"

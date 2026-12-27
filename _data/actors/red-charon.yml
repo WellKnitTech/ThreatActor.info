@@ -1,5 +1,5 @@
 name: "Red Charon"
-aliases: ["Red Charon"]
+aliases: ["Red Charon","Chimera","G0114"]
 description: "Throughout 2019, multiple companies in the Taiwan high-tech ecosystem were victims of an advanced persistent threat (APT) attack. Due to these APT attacks having similar behavior profiles (similar adversarial techniques, tactics, and procedures or TTP) with each other and previously documented cyberattacks, CyCraft assess with high confidence these new attacks were conducted by the same foreign threat actor. During their investigation, they dubbed this threat actor Chimera. “Chimera” stands for the synthesis of hacker tools that they’ve seen the group use, such as the skeleton key malware that contained code extracted from both Dumpert and Mimikatz — hence Chimera. Their operation — the entirety of the new attacks utilizing the Skeleton Key attack (described below) from late 2018 to late 2019, CyCraft have dubbed Operation Skeleton Key."
 url: "/red-charon"
 source_name: "MISP Galaxy"
@@ -13,7 +13,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "red_charon"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/red_charon"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "c8b961fe-3698-41ac-aba1-002ee3c19531"
   misp_galaxy:
     meta_keys: ["refs"]

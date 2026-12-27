@@ -23,7 +23,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "velvet_tempest"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/velvet_tempest"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "209b1452-7062-46f8-9037-3be5f7eda54f"
   misp_galaxy:
     meta_keys: ["origin:DEV-0504","refs","synonyms","microsoft-origin-threat","sector","name-attribution"]

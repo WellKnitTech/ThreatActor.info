@@ -13,7 +13,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "storm-2139"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-2139"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "07e1bbc4-19ad-4706-a5fe-cf28f0b67300"
   misp_galaxy:
     meta_keys: ["origin:Storm-2139","refs","group_attack_id","observed_motivations","owner","source","tags","target_categories","name-attribution"]

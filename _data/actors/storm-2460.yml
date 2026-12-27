@@ -13,7 +13,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "storm-2460"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-2460"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "0efde041-204e-46ba-9819-7c0ff2b34b42"
   microsoft_threat_actor_list:
     categories: ["Group in development"]
@@ -22,7 +22,7 @@ provenance:
     origin_category: "Group in development"
     source_dataset_url: "https://download.microsoft.com/download/4/5/2/45208247-c1e9-432d-a9a2-1554d81074d9/microsoft-threat-actor-list.xlsx"
     source_record_id: "storm2477"
-    source_retrieved_at: "2026-12-20T08:48:23Z"
+    source_retrieved_at: "2026-12-27T09:34:07Z"
   misp_galaxy:
     meta_keys: ["origin:Storm-2460","refs","microsoft-origin-threat","synonyms","name-attribution"]
     source_cluster: "threat-actor.json"

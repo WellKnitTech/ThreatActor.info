@@ -15,7 +15,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "storm-2603"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-2603"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "981402be-3b2d-4310-a7c6-c773aec869c1"
   microsoft_threat_actor_list:
     license_status: "Microsoft publishes this workbook for public reuse and regular updates; imports preserve source attribution and importer provenance."
@@ -23,7 +23,7 @@ provenance:
     origin_category: "China"
     source_dataset_url: "https://download.microsoft.com/download/4/5/2/45208247-c1e9-432d-a9a2-1554d81074d9/microsoft-threat-actor-list.xlsx"
     source_record_id: "storm2603"
-    source_retrieved_at: "2026-12-20T08:48:23Z"
+    source_retrieved_at: "2026-12-27T09:34:07Z"
   misp_galaxy:
     meta_keys: ["country","origin:Storm-2603","refs","microsoft-origin-threat","name-attribution","synonyms"]
     source_cluster: "threat-actor.json"

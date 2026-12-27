@@ -31,7 +31,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "killnet"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/killnet"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "ad2d6946-1ec2-4d77-b864-39980af4e103"
   misp_galaxy:
     meta_keys: ["cfr-suspected-victims","cfr-target-category","cfr-type-of-incident","refs","synonyms","group_attack_id","observed_countries","owner","source","tags","target_categories"]

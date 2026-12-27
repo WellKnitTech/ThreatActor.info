@@ -1,5 +1,5 @@
 name: "GreenSpot"
-aliases: ["PoisonVine","APT-Q-20","GreenSpot"]
+aliases: ["PoisonVine","APT-Q-20","GreenSpot","APT-C-01","Poison Ivy Group"]
 description: "GreenSpot is an APT group believed to operate from Taiwan, active since at least 2007, primarily targeting government, academic, and military entities in China through phishing campaigns. The group frequently targets 163.com, aiming to steal login credentials using deceptive domains, manipulated TLS certificates, and counterfeit interfaces. Their tactics highlight the sophistication of modern credential theft operations, necessitating detection efforts focused on irregular domain registrations and certificate anomalies."
 url: "/greenspot"
 country: "Taiwan"
@@ -14,7 +14,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "greenspot"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/greenspot"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "cff9cc85-6f34-4deb-9239-730e34e639f3"
   misp_galaxy:
     meta_keys: ["country","refs","synonyms"]
@@ -30,4 +30,4 @@ provenance:
     ioc_hashes_url: "https://raw.githubusercontent.com/RedDrip7/APT_Digital_Weapon/master/APT-Q-20/APT-Q-20_hash.md"
     source_attribution: "Indicators of compromise were reviewed from RedDrip7/APT_Digital_Weapon and are treated as secondary, community-curated leads requiring independent verification before operational use."
     source_dataset_url: "https://github.com/RedDrip7/APT_Digital_Weapon"
-    source_retrieved_at: "2026-12-20T08:57:41Z"
+    source_retrieved_at: "2026-12-27T09:45:35Z"

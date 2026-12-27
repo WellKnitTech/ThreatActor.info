@@ -16,7 +16,7 @@ provenance:
     sample_titles: ["Stuxnet/Duqu: The Evolution Of Drivers","Evolution Of Sophisticated Spyware: From Agent.Btz To Comrat","Evolution of Cyber Threats in the Corporate Sector","Apt Reports And Opsec Evolution, Or: These Are Not The Apt Reports You Are Looking For"]
     source_dataset_url: "https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.csv"
     source_repository: "https://github.com/aptnotes/data"
-    source_retrieved_at: "2026-12-20T08:57:36Z"
+    source_retrieved_at: "2026-12-27T09:45:33Z"
     sources: ["Gdata","Kaspersky","Virus Bulletin"]
   misp_galaxy:
     meta_keys: ["links","refs"]

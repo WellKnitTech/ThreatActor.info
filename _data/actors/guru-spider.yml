@@ -19,7 +19,7 @@ provenance:
   etda_thai_group_cards:
     source_dataset_url: "https://apt.etda.or.th/cgi-bin/getmisp.cgi?o=g"
     source_record_id: "37981739-ee01-4d4f-aa5f-aa1c76d23b0d"
-    source_retrieved_at: "2026-12-20T08:48:06Z"
+    source_retrieved_at: "2026-12-27T09:33:45Z"
     source_transforms: ["normalized-name","deduplicated-aliases","normalized-optional-fields","adapted-for-threatactor-info"]
   eternal_liberty:
     aliases_by_entity:
@@ -35,7 +35,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "guru_spider"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/guru_spider"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "0a667713-bc31-4a72-9ea3-34fc094a9dde"
   misp_galaxy:
     meta_keys: ["refs","name-attribution"]

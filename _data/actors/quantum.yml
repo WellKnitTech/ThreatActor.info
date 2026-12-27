@@ -19,7 +19,7 @@ provenance:
     sample_titles: ["Operation Quantum Entanglement"]
     source_dataset_url: "https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.csv"
     source_repository: "https://github.com/aptnotes/data"
-    source_retrieved_at: "2026-12-20T08:57:36Z"
+    source_retrieved_at: "2026-12-27T09:45:33Z"
     sources: ["FireEye"]
   ransomware_tool_matrix:
     references:
@@ -102,7 +102,7 @@ provenance:
     ioc_hashes_url: "https://raw.githubusercontent.com/RedDrip7/APT_Digital_Weapon/master/Quantum/Quantum_hash.md"
     source_attribution: "Indicators of compromise were reviewed from RedDrip7/APT_Digital_Weapon and are treated as secondary, community-curated leads requiring independent verification before operational use."
     source_dataset_url: "https://github.com/RedDrip7/APT_Digital_Weapon"
-    source_retrieved_at: "2026-12-20T08:57:41Z"
+    source_retrieved_at: "2026-12-27T09:45:35Z"
   source_dataset_url: "https://www.ransomlook.io/api/groups"
   source_record_id: "quantum"
   source_retrieved_at: "2026-11-22T10:34:20Z"

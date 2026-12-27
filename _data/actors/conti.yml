@@ -167,7 +167,7 @@ provenance:
     source_repository: "https://github.com/BushidoUK/Breach-Report-Collection"
     source_dataset_url: "https://raw.githubusercontent.com/BushidoUK/Breach-Report-Collection/main/README.md"
     source_attribution: "References were identified via the BushidoToken Breach Report Collection (https://github.com/BushidoUK/Breach-Report-Collection), which is used here as a report index. Copyright in linked reports remains with the original publishers."
-    source_retrieved_at: "2026-12-20T08:57:46Z"
+    source_retrieved_at: "2026-12-27T09:45:37Z"
     reports:
       - organization: "Gloucester Council"
         breach_date: "November 2021"
@@ -183,7 +183,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "wizard_spider"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/wizard_spider"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "bdf4fe4f-af8a-495f-a719-cf175cecda1f"
   misp_galaxy:
     meta_keys: ["attribution-confidence","country","extensions","links","ransomnotes","refs"]
@@ -386,7 +386,7 @@ provenance:
     ioc_hashes_url: "https://raw.githubusercontent.com/RedDrip7/APT_Digital_Weapon/master/Ryuk/Ryuk_hash.md"
     source_attribution: "Indicators of compromise were reviewed from RedDrip7/APT_Digital_Weapon and are treated as secondary, community-curated leads requiring independent verification before operational use."
     source_dataset_url: "https://github.com/RedDrip7/APT_Digital_Weapon"
-    source_retrieved_at: "2026-12-20T08:57:41Z"
+    source_retrieved_at: "2026-12-27T09:45:35Z"
   source_dataset_url: "https://www.ransomlook.io/api/groups"
   source_record_id: "conti"
   source_retrieved_at: "2026-11-22T10:26:58Z"

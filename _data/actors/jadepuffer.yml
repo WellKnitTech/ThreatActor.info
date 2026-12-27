@@ -15,7 +15,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "jadepuffer"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/jadepuffer"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "3ba33e02-c485-40dd-b9af-c4f9a7c46fd5"
   microsoft_threat_actor_list:
     categories: ["Group in development"]
@@ -24,7 +24,7 @@ provenance:
     origin_category: "Group in development"
     source_dataset_url: "https://download.microsoft.com/download/4/5/2/45208247-c1e9-432d-a9a2-1554d81074d9/microsoft-threat-actor-list.xlsx"
     source_record_id: "storm3168"
-    source_retrieved_at: "2026-12-20T08:48:23Z"
+    source_retrieved_at: "2026-12-27T09:34:07Z"
   misp_galaxy:
     meta_keys: ["refs","synonyms"]
     source_cluster: "threat-actor.json"
@@ -38,4 +38,4 @@ provenance:
     source_name: "Wiz Cloud Threat Landscape"
     source_record_id: "threat-actor--66a2e35b-d76e-5852-83c6-b10062fdaa2e"
     source_record_modified: "2026-10-04T13:16:00.000Z"
-    source_retrieved_at: "2026-12-20T08:47:51Z"
+    source_retrieved_at: "2026-12-27T09:33:32Z"
