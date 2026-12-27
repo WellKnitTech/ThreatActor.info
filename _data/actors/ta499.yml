@@ -19,7 +19,7 @@ provenance:
     sample_titles: ["Don't Answer That! Russia-Aligned TA499 Beleaguers Targets with Video Call Requests"]
     source_dataset_url: "https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.csv"
     source_repository: "https://github.com/aptnotes/data"
-    source_retrieved_at: "2026-12-20T08:57:36Z"
+    source_retrieved_at: "2026-12-27T09:45:33Z"
     sources: ["Proofpoint"]
   eternal_liberty:
     aliases_by_entity:
@@ -35,7 +35,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "ta499"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/ta499"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "0e9bbcf1-9273-4438-b437-287317bfb989"
   misp_galaxy:
     meta_keys: ["refs","synonyms","name-attribution"]

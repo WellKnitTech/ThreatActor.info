@@ -13,7 +13,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "storm-1977"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1977"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "e02cea12-e033-49ab-843d-d67b45bfd794"
   misp_galaxy:
     meta_keys: ["origin:Storm-1977","refs","name-attribution"]
@@ -28,4 +28,4 @@ provenance:
     source_name: "Wiz Cloud Threat Landscape"
     source_record_id: "threat-actor--7284147c-3dfa-5892-8edf-b9c1da56d80c"
     source_record_modified: "2025-05-13T14:50:00.000Z"
-    source_retrieved_at: "2026-12-20T08:47:51Z"
+    source_retrieved_at: "2026-12-27T09:33:32Z"

@@ -9,7 +9,7 @@ provenance:
   etda_thai_group_cards:
     source_dataset_url: "https://apt.etda.or.th/cgi-bin/getmisp.cgi?o=g"
     source_record_id: "dffc1f9c-bc02-4755-8e7b-e452f3362607"
-    source_retrieved_at: "2026-12-20T08:48:06Z"
+    source_retrieved_at: "2026-12-27T09:33:44Z"
     source_transforms: ["normalized-name","deduplicated-aliases","normalized-optional-fields","adapted-for-threatactor-info"]
   eternal_liberty:
     aliases_by_entity:

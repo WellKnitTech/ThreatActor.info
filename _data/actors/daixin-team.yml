@@ -13,7 +13,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "daixin_team"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/daixin_team"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "5e32baed-f4b5-4149-8540-7515ad8c4dc0"
   misp_galaxy:
     meta_keys: ["refs","group_attack_id","observed_countries","observed_motivations","owner","source","tags","target_categories"]

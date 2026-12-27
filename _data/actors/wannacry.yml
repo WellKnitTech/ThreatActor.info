@@ -19,7 +19,7 @@ provenance:
     sample_titles: ["Investigation: WannaCry cyber attack and the NHS"]
     source_dataset_url: "https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.csv"
     source_repository: "https://github.com/aptnotes/data"
-    source_retrieved_at: "2026-12-20T08:57:36Z"
+    source_retrieved_at: "2026-12-27T09:45:33Z"
     sources: ["NAO UK"]
   misp_galaxy:
     meta_keys: ["date","payment-method","price","refs","synonyms"]

@@ -15,7 +15,7 @@ provenance:
     sample_titles: ["Operation Arachnophobia Caught In The Spider's Web"]
     source_dataset_url: "https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.csv"
     source_repository: "https://github.com/aptnotes/data"
-    source_retrieved_at: "2026-12-20T08:57:36Z"
+    source_retrieved_at: "2026-12-27T09:45:33Z"
     sources: ["ThreatConnect"]
   misp_galaxy:
     meta_keys: ["extensions","payment-method","price","ransomnotes","ransomnotes-filenames","refs","synonyms"]

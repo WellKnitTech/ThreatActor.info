@@ -20,7 +20,7 @@ provenance:
   etda_thai_group_cards:
     source_dataset_url: "https://apt.etda.or.th/cgi-bin/getmisp.cgi?o=g"
     source_record_id: "4362a46c-19a1-444e-9755-a46be517f039"
-    source_retrieved_at: "2026-12-20T08:48:06Z"
+    source_retrieved_at: "2026-12-27T09:33:44Z"
     source_transforms: ["normalized-name","deduplicated-aliases","normalized-optional-fields","adapted-for-threatactor-info"]
   eternal_liberty:
     aliases_by_entity:
@@ -36,7 +36,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "earth_longzhi"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/earth_longzhi"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "b21dbf83-3459-44f4-b91b-6157379e430a"
   misp_galaxy:
     meta_keys: ["origin:Earth Longzhi","refs","synonyms","name-attribution"]

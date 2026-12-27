@@ -23,12 +23,12 @@ provenance:
     sheet_id: "1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU"
     source_dataset_url: "https://apt.threattracking.com/"
     source_links: ["https://www.trendmicro.com/en_dk/research/21/a/an-overview-of-the-doppelpaymer-ransomware.html","https://www.malwarebytes.com/blog/news/2023/03/doppelpaymer-ransomware-group-disrupted-by-fbi-and-european-police-agencies"]
-    source_retrieved_at: "2026-12-20T08:57:35Z"
+    source_retrieved_at: "2026-12-27T09:45:31Z"
     tab_name: "russia"
   etda_thai_group_cards:
     source_dataset_url: "https://apt.etda.or.th/cgi-bin/getmisp.cgi?o=g"
     source_record_id: "9e088fdc-e4b7-4ab2-b7b5-8b85b4f7b8b8"
-    source_retrieved_at: "2026-12-20T08:48:06Z"
+    source_retrieved_at: "2026-12-27T09:33:44Z"
     source_transforms: ["normalized-name","deduplicated-aliases","normalized-optional-fields","adapted-for-threatactor-info"]
   eternal_liberty:
     aliases_by_entity:
@@ -46,7 +46,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "doppel_spider"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/doppel_spider"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "2154b183-c5c5-418f-8e47-f6e999b64e30"
   misp_galaxy:
     meta_keys: ["origin:GOLD HERON","refs","synonyms","encryption","links","name-attribution"]

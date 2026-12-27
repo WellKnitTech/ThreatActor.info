@@ -13,7 +13,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "storm-1567"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-1567"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "3a912680-6f38-4fe7-9941-744f0e2280b3"
   misp_galaxy:
     meta_keys: ["origin:GOLD SAHARA","origin:Storm-1567","refs","synonyms","microsoft-origin-threat","name-attribution"]

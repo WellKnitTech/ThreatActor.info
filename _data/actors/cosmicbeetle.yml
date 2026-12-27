@@ -14,7 +14,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "cosmicbeetle"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/cosmicbeetle"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "9686ff2b-01e0-46eb-9169-9e8d115be345"
   misp_galaxy:
     meta_keys: ["refs","group_attack_id","observed_countries","observed_motivations","owner","source","tags","target_categories","name-attribution"]

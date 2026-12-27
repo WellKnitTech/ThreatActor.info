@@ -27,7 +27,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "prophet_spider"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/prophet_spider"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "eb0b100c-8a4e-4859-b6f8-eebd66c3d20c"
   misp_galaxy:
     meta_keys: ["country","origin:GOLD MELODY","origin:UNC961","refs","synonyms","group_attack_id","observed_motivations","owner","source","tags","target_categories","name-attribution"]
@@ -215,4 +215,4 @@ provenance:
     source_name: "Wiz Cloud Threat Landscape"
     source_record_id: "threat-actor--69651dda-8a84-5af2-b49e-038df494bfb4"
     source_record_modified: "2024-01-18T13:25:00.000Z"
-    source_retrieved_at: "2026-12-20T08:47:51Z"
+    source_retrieved_at: "2026-12-27T09:33:32Z"

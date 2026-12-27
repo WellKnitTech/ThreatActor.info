@@ -7176,14 +7176,74 @@
       "description": null
     },
     {
-      "source": "Soldiers of Soloman",
+      "source": "Soldiers of Solomon",
       "url": null,
-      "description": "CyberAv3ngers reportedly has connections to the IRGC-linked group Soldiers of Solomon.(Citation: CISA AA23-335A IRGC-Affiliated December 2023)"
+      "description": "(Citation: CISA AA23-335A IRGC-Affiliated December 2023)"
+    },
+    {
+      "source": "HYDRO KITTEN",
+      "url": null,
+      "description": "(Citation: CISA-AA26-097A)"
+    },
+    {
+      "source": "UNC5691",
+      "url": null,
+      "description": "(Citation: CISA-AA26-097A)"
+    },
+    {
+      "source": "Storm-0784",
+      "url": null,
+      "description": "(Citation: CISA-AA26-097A)"
+    },
+    {
+      "source": "TGR-STA-1128",
+      "url": null,
+      "description": "(Citation: Palo Alto CyberAv3ngers NOV 2026)"
+    },
+    {
+      "source": "Check Point Shahid Kaveh November 2026",
+      "url": "https://blog.checkpoint.com/security/from-water-systems-to-supermarket-refrigerators-inside-shahid-kaveh-and-cyberav3ngers-ot-attacks/",
+      "description": "Check Point Research. (2026, November 11). From Water Systems to Supermarket Refrigerators: Inside Shahid Kaveh and CyberAv3ngers’ OT Attacks. Retrieved December 22, 2026."
+    },
+    {
+      "source": "Claroty-IOCONTROL",
+      "url": "https://claroty.com/team82/research/inside-a-new-ot-iot-cyber-weapon-iocontrol",
+      "description": "Claroty Team82. (2024, December 10). Inside a New OT/IoT Cyberweapon: IOCONTROL. Retrieved September 2, 2026."
+    },
+    {
+      "source": "CISA-AA26-097A",
+      "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-097a",
+      "description": "Cybersecurity and Infrastructure Security Agency. (2026, July 22). Iranian-Affiliated Cyber Actors Exploit Programmable Logic Controllers Across US Critical Infrastructure. Retrieved September 26, 2026."
     },
     {
       "source": "CISA AA23-335A IRGC-Affiliated December 2023",
       "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-335a",
       "description": "DHS/CISA. (2023, December 1). IRGC-Affiliated Cyber Actors Exploit PLCs in Multiple Sectors, Including U.S. Water and Wastewater Systems Facilities. Retrieved March 25, 2024."
+    },
+    {
+      "source": "CISA Unitronics November 2023",
+      "url": "https://www.cisa.gov/news-events/alerts/2023/11/28/exploitation-unitronics-plcs-used-water-and-wastewater-systems",
+      "description": "DHS/CISA. (2023, November 28). Exploitation of Unitronics PLCs used in Water and Wastewater Systems. Retrieved March 25, 2024."
+    },
+    {
+      "source": "DomainTools Intelligence Group 13 2026",
+      "url": "https://dti.domaintools.com/research/irans-intelligence-group-13",
+      "description": "DomainTools Investigations. (2025, July 3). Iran's Intelligence Group 13. Retrieved December 22, 2026."
+    },
+    {
+      "source": "Refrigerator-Attacks-CERTFR",
+      "url": "https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-009.pdf",
+      "description": "French Cyber Crisis Coordination Center (C4) / CERT-FR. (2026, November 9). Activités cyber offensives menées par des acteurs iraniens liés au CGRI. Retrieved December 11, 2026."
+    },
+    {
+      "source": "Treasury JY2072 February 2024",
+      "url": "https://home.treasury.gov/news/press-releases/jy2072",
+      "description": "U.S. Department of the Treasury. (2024, February 2). Treasury Sanctions Actors Responsible for Malicious Cyber Activities on Critical Infrastructure. Retrieved December 22, 2026."
+    },
+    {
+      "source": "Palo Alto CyberAv3ngers NOV 2026",
+      "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+      "description": "Unit 42. (2026, November 30). The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting. Retrieved December 22, 2026."
     }
   ],
   "Domestic Kitten": [
@@ -7921,6 +7981,23 @@
       "source": "Sophos Iran Cobalt Smokey Nimbus Manticore October 2026",
       "url": "https://www.sophos.com/en-us/threat-profiles/cobalt-smokey",
       "description": "Sophos. (2026, October 5). Iran COBALT SMOKEY. Retrieved October 5, 2026."
+    }
+  ],
+  "Vapor Panda": [
+    {
+      "source": "mitre-attack",
+      "url": "https://attack.mitre.org/groups/G1060",
+      "description": null
+    },
+    {
+      "source": "CrowdStrike_VAPORPANDANew_Dec2026",
+      "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+      "description": " Counter Adversary Operations. (2026, December 10). New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign. Retrieved December 10, 2026."
+    },
+    {
+      "source": "CrowdStrike_VAPORPANDA_Oct2026",
+      "url": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/",
+      "description": "Counter Adversary Operations. (2026, October 29). VAPOR PANDA Uses AI-Driven ARTEX to Scale a Global Espionage Campaign. Retrieved December 2, 2026."
     }
   ],
   "Void Manticore": [

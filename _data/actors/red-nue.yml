@@ -14,7 +14,7 @@ provenance:
     sheet_id: "1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU"
     source_dataset_url: "https://apt.threattracking.com/"
     source_links: ["https://thestack.technology/kaspersky-luoyu-windealer-man-on-the-side/"]
-    source_retrieved_at: "2026-12-20T08:57:35Z"
+    source_retrieved_at: "2026-12-27T09:45:31Z"
     tab_name: "china"
   eternal_liberty:
     aliases_by_entity:
@@ -31,7 +31,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "red_nue"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/red_nue"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "c73c8a76-1e44-44d6-b955-79f3a73582a1"
   misp_galaxy:
     meta_keys: ["country","refs","synonyms"]

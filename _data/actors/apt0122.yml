@@ -173,6 +173,9 @@ sources:
 - source: mitre-attack
   imported_at: '2026-12-20T08:57:13Z'
   dataset_url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
+- source: mitre-attack
+  imported_at: '2026-12-27T09:45:19Z'
+  dataset_url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
 provenance:
   apt_groups_operations:
     matched_mitre_ids:
@@ -190,14 +193,14 @@ provenance:
     - https://www.secureworks.com/research/threat-profiles/cobalt-dickens
     - https://blog.malwarebytes.com/malwarebytes-news/2020/10/silent-librarian-apt-phishing-attack/
     - https://blog.malwarebytes.com/cybercrime/2020/10/fake-covid-19-survey-hides-ransomware-in-canadian-university-attack/
-    source_retrieved_at: '2026-12-20T08:57:35Z'
+    source_retrieved_at: '2026-12-27T09:45:31Z'
     tab_name: iran
   etda_thai_group_cards:
     mitre_group_ids:
     - G0122
     source_dataset_url: https://apt.etda.or.th/cgi-bin/getmisp.cgi?o=g
     source_record_id: dfa23dfc-0cb8-4621-bde5-1583e1e7bfa4
-    source_retrieved_at: '2026-12-20T08:48:06Z'
+    source_retrieved_at: '2026-12-27T09:33:45Z'
     source_transforms:
     - normalized-name
     - deduplicated-aliases
@@ -231,7 +234,7 @@ provenance:
     source_dataset_url: https://malpedia.caad.fkie.fraunhofer.de/api/get/actors
     source_record_id: silent_librarian
     source_record_url: https://malpedia.caad.fkie.fraunhofer.de/actor/silent_librarian
-    source_retrieved_at: '2026-12-20T08:57:28Z'
+    source_retrieved_at: '2026-12-27T09:45:25Z'
     source_uuid: 5059b44d-2753-4977-b987-4922f09afe6b
   misp_galaxy:
     meta_keys:
@@ -256,23 +259,23 @@ provenance:
     - 0e7bd4da-7974-49c9-b213-116bd7157761
     source_retrieved_at: '2026-12-20T08:57:23Z'
   mitre:
-    attack_version: '20.1'
+    attack_version: '20.2'
     attack_version_by_domain:
-      enterprise: '20.1'
-      ics: '20.1'
-      mobile: '20.1'
-    relationships_imported_at: '2026-12-20T08:57:13Z'
+      enterprise: '20.2'
+      ics: '20.2'
+      mobile: '20.2'
+    relationships_imported_at: '2026-12-27T09:45:19Z'
     source_dataset_url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
     source_dataset_urls:
       enterprise: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
       ics: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack.json
       mobile: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack.json
     source_record_id: G0122
-    source_retrieved_at: '2026-12-20T08:57:13Z'
+    source_retrieved_at: '2026-12-27T09:45:19Z'
     stix_intrusion_set_id: intrusion-set--90784c1e-4aba-40eb-9adf-7556235e6384
   unit42_threat_actor_groups:
     source_name: Palo Alto Networks Unit 42 Threat Actor Groups
     source_dataset_url: https://unit42.paloaltonetworks.com/threat-actor-groups-tracked-by-palo-alto-networks-unit-42/
-    source_retrieved_at: '2026-12-20T08:56:59Z'
+    source_retrieved_at: '2026-12-27T09:45:04Z'
     source_record_id: Academic Serpens
 source: MITRE ATT&CK

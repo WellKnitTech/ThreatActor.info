@@ -15,7 +15,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "vice_spider"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/vice_spider"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "2be3426b-c216-499f-b111-6694e96918f7"
   misp_galaxy:
     meta_keys: ["origin:DEV-0832","refs","synonyms","microsoft-origin-threat","sector","group_attack_id","observed_countries","observed_motivations","owner","source","tags","target_categories","links","name-attribution"]

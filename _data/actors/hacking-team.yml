@@ -13,7 +13,7 @@ provenance:
   etda_thai_group_cards:
     source_dataset_url: "https://apt.etda.or.th/cgi-bin/getmisp.cgi?o=g"
     source_record_id: "b85d5342-8008-4410-9fb2-5eaf76141909"
-    source_retrieved_at: "2026-12-20T08:48:06Z"
+    source_retrieved_at: "2026-12-27T09:33:45Z"
     source_transforms: ["normalized-name","deduplicated-aliases","normalized-optional-fields","adapted-for-threatactor-info"]
   eternal_liberty:
     confidence: "High"
@@ -27,7 +27,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "hacking_team"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/hacking_team"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "d7f0d2a8-9329-11e9-851e-dbfc1c517e4e"
   misp_galaxy:
     meta_keys: ["refs","name-attribution"]
@@ -43,4 +43,4 @@ provenance:
     ioc_hashes_url: "https://raw.githubusercontent.com/RedDrip7/APT_Digital_Weapon/master/HackingTeam/HackingTeam_hash.md"
     source_attribution: "Indicators of compromise were reviewed from RedDrip7/APT_Digital_Weapon and are treated as secondary, community-curated leads requiring independent verification before operational use."
     source_dataset_url: "https://github.com/RedDrip7/APT_Digital_Weapon"
-    source_retrieved_at: "2026-12-20T08:57:41Z"
+    source_retrieved_at: "2026-12-27T09:45:35Z"

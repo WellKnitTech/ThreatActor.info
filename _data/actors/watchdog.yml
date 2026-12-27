@@ -23,7 +23,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "watchdog"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/watchdog"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "4b4b4717-d31e-4be6-a3ba-b13edb42decd"
   misp_galaxy:
     meta_keys: ["refs","synonyms","name-attribution"]
@@ -38,4 +38,4 @@ provenance:
     source_name: "Wiz Cloud Threat Landscape"
     source_record_id: "threat-actor--43a7c0e5-554c-5149-b605-fd21076e4894"
     source_record_modified: "2024-01-18T13:29:00.000Z"
-    source_retrieved_at: "2026-12-20T08:47:51Z"
+    source_retrieved_at: "2026-12-27T09:33:32Z"

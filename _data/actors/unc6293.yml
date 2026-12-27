@@ -13,7 +13,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "unc6293"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/unc6293"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "4fc6dfbc-90de-47d2-82af-f271eb972fa0"
   misp_galaxy:
     meta_keys: ["country","origin:UNC6293","refs","name-attribution"]

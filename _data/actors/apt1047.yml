@@ -1,8 +1,11 @@
 name: "Velvet Ant"
-aliases: ["Velvet Ant"]
+aliases: ["Velvet Ant","G1047"]
 description: "Velvet Ant is a threat actor operating since at least 2021. Velvet Ant is associated with complex persistence mechanisms, the targeting of network devices and appliances during operations, and the use of zero day exploits. [Sygnia VelvetAnt 2024A](https://www.sygnia.co/blog/china-nexus-threat-group-velvet-ant/) [Sygnia VelvetAnt 2024B](https://www.sygnia.co/threat-reports-and-advisories/china-nexus-threat-group-velvet-ant-exploits-cisco-0-day/)"
 url: "/apt1047"
 country: "China"
+sector_focus: ["Private sector"]
+targeted_victims: ["An unnamed company in East Asia"]
+incident_type: "Espionage"
 confidence: "high"
 external_id: "G1047"
 external_url: "https://attack.mitre.org/groups/G1047"
@@ -10,6 +13,9 @@ mitre_id: "G1047"
 mitre_url: "https://attack.mitre.org/groups/G1047"
 source_name: "MISP Galaxy"
 source_attribution: "© The MITRE Corporation. This work is reproduced and distributed with the permission of The MITRE Corporation."
+source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/velvet_ant"
+source_license: "CC BY-NC-SA 3.0"
+source_license_url: "https://malpedia.caad.fkie.fraunhofer.de/legal"
 operations: ["2024-07","China-Nexus Threat Group ‘Velvet Ant’ Exploits Cisco Zero-Day (CVE-2024-20399) to Compromise Nexus Switch Devices – Advisory for Mitigation and Response","https://www.sygnia.co/blog/china-threat-group-velvet-ant-cisco-zero-day/","https://www.sygnia.co/threat-reports-and-advisories/china-nexus-threat-group-velvet-ant-exploits-cisco-0-day/"]
 malware:
   - name: "CyberGate"
@@ -167,12 +173,21 @@ sources:
   - source: "mitre-attack"
     imported_at: "2026-12-20T08:57:13Z"
     dataset_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
+  - source: "mitre-attack"
+    imported_at: "2026-12-27T09:45:19Z"
+    dataset_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 provenance:
   etda_thai_group_cards:
     source_dataset_url: "https://apt.etda.or.th/cgi-bin/getmisp.cgi?o=g"
     source_record_id: "7cf72da5-8428-4878-bf14-2f4e4e1ba7dc"
-    source_retrieved_at: "2026-12-20T08:48:06Z"
+    source_retrieved_at: "2026-12-27T09:33:45Z"
     source_transforms: ["normalized-name","deduplicated-aliases","normalized-optional-fields","adapted-for-threatactor-info"]
+  malpedia:
+    source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
+    source_record_id: "velvet_ant"
+    source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/velvet_ant"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
+    source_uuid: "030d4c5f-b5d1-4838-b4fb-74351a7012c5"
   misp_galaxy:
     meta_keys: ["country","group_attack_id","observed_motivations","source","tags"]
     source_cluster: "tidal-groups.json"
@@ -182,18 +197,18 @@ provenance:
     source_record_ids: ["f1c80880-e3ed-5223-90f5-840a3b89fe39"]
     source_retrieved_at: "2026-12-20T08:57:23Z"
   mitre:
-    attack_version: "20.1"
+    attack_version: "20.2"
     attack_version_by_domain:
-      enterprise: "20.1"
-      ics: "20.1"
-      mobile: "20.1"
-    relationships_imported_at: "2026-12-20T08:57:13Z"
+      enterprise: "20.2"
+      ics: "20.2"
+      mobile: "20.2"
+    relationships_imported_at: "2026-12-27T09:45:19Z"
     source_dataset_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
     source_dataset_urls:
       enterprise: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
       ics: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack.json"
       mobile: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack.json"
     source_record_id: "G1047"
-    source_retrieved_at: "2026-12-20T08:57:13Z"
+    source_retrieved_at: "2026-12-27T09:45:19Z"
     stix_intrusion_set_id: "intrusion-set--e1fc262c-dad2-4b82-abda-5f08dd134971"
 source: "MITRE ATT&CK"

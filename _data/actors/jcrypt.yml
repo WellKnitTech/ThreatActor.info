@@ -15,7 +15,7 @@ provenance:
     sample_titles: ["Poison Ivy: Assessing Damage And Extracting Intelligence"]
     source_dataset_url: "https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.csv"
     source_repository: "https://github.com/aptnotes/data"
-    source_retrieved_at: "2026-12-20T08:57:36Z"
+    source_retrieved_at: "2026-12-27T09:45:33Z"
     sources: ["FireEye"]
   misp_galaxy:
     meta_keys: ["date","extensions","payment-method","ransomenotes","ransomenotes-refs","ransomnotes-filenames","refs","synonyms"]

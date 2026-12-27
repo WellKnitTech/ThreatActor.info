@@ -26,13 +26,13 @@ provenance:
     sheet_id: "1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU"
     source_dataset_url: "https://apt.threattracking.com/"
     source_links: ["https://www.trendmicro.com/en_nl/research/22/j/tracking-earth-aughiskys-malware-and-changes.html"]
-    source_retrieved_at: "2026-12-20T08:57:35Z"
+    source_retrieved_at: "2026-12-27T09:45:31Z"
     tab_name: "china"
   malpedia:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "taidoor"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/taidoor"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "e6669606-91ad-11e9-b6f5-374843911989"
   misp_galaxy:
     meta_keys: ["origin:Earth Aughisky","refs","synonyms","name-attribution"]
@@ -48,4 +48,4 @@ provenance:
     ioc_hashes_url: "https://raw.githubusercontent.com/RedDrip7/APT_Digital_Weapon/master/Taidoor/Taidoor_hash.md"
     source_attribution: "Indicators of compromise were reviewed from RedDrip7/APT_Digital_Weapon and are treated as secondary, community-curated leads requiring independent verification before operational use."
     source_dataset_url: "https://github.com/RedDrip7/APT_Digital_Weapon"
-    source_retrieved_at: "2026-12-20T08:57:41Z"
+    source_retrieved_at: "2026-12-27T09:45:35Z"

@@ -14,7 +14,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "elusive_comet"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/elusive_comet"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "49751cf1-f3b9-4d5b-99d1-7378d1bc2298"
   misp_galaxy:
     meta_keys: ["country","refs","group_attack_id","observed_countries","observed_motivations","owner","source","tags","target_categories"]

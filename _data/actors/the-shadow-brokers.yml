@@ -14,7 +14,7 @@ provenance:
   etda_thai_group_cards:
     source_dataset_url: "https://apt.etda.or.th/cgi-bin/getmisp.cgi?o=g"
     source_record_id: "4c7e8be4-5f97-4ca9-a4bd-eaa1709661c1"
-    source_retrieved_at: "2026-12-20T08:48:06Z"
+    source_retrieved_at: "2026-12-27T09:33:45Z"
     source_transforms: ["normalized-name","deduplicated-aliases","normalized-optional-fields","adapted-for-threatactor-info"]
   eternal_liberty:
     confidence: "High"
@@ -28,7 +28,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "the_shadow_brokers"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/the_shadow_brokers"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "d5e90854-d5c9-11e8-98b9-1f98eb80d30a"
   misp_galaxy:
     meta_keys: ["refs","synonyms"]

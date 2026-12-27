@@ -14,7 +14,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "redjuliett"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/redjuliett"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "d20f5398-a362-4c88-b3fb-7e952dcf3948"
   misp_galaxy:
     meta_keys: ["country","refs","name-attribution"]
@@ -29,4 +29,4 @@ provenance:
     source_name: "Wiz Cloud Threat Landscape"
     source_record_id: "threat-actor--281c6972-f595-5e9a-bb85-29ceed0f4b1a"
     source_record_modified: "2024-08-28T06:37:00.000Z"
-    source_retrieved_at: "2026-12-20T08:47:51Z"
+    source_retrieved_at: "2026-12-27T09:33:32Z"

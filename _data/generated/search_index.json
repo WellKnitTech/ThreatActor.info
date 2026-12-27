@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:11:32Z",
+  "generated_at": "2026-12-27T09:45:59Z",
   "actors": [
     {
       "kind": "actor",
@@ -14626,26 +14626,10 @@
       "kind": "actor",
       "name": "Cyber Av3ngers",
       "permalink": "/cyber-av3ngers/",
-      "description": "The CyberAv3ngers are a suspected Iranian Government Islamic Revolutionary Guard Corps (IRGC)-affiliated APT group. The CyberAv3ngers have been known to be active since at least 2020, with disputed and false claims of critical infrastructure compromises in Israel. [CISA AA23-335A ",
+      "description": "CyberAv3ngers is an Iranian threat group that has been attributed to the Islamic Revolutionary Guard Corps Cyber-Electronic Command (IRGC-CEC). [CISA-AA26-097A](https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-097a) [CISA AA23-335A IRGC-Affiliated December 2023](http",
       "country": "Iran",
       "attck_techniques": [
-        "T0826",
-        "T0827",
-        "T0829",
-        "T0838",
-        "T0843",
-        "T0845",
-        "T0871",
-        "T0879",
-        "T0880",
-        "T0883",
-        "T0885",
-        "T0886",
-        "T0889",
-        "T0892",
-        "T1692.001",
-        "T1694.001",
-        "T1695"
+        "T1491"
       ],
       "targeted_sectors": [
 
@@ -49876,7 +49860,30 @@
       "description": "China-nexus targeted intrusion adversary tracked by CrowdStrike, formerly tracked as VexatiousTemper, active since at least 2021 against government, think tank, energy and extractive organisations across Europe, North America, Oceania and the UK. From 17 October 2026 CrowdStrike o",
       "country": "China",
       "attck_techniques": [
-
+        "T1003",
+        "T1036.005",
+        "T1046",
+        "T1057",
+        "T1078",
+        "T1083",
+        "T1098",
+        "T1105",
+        "T1110.003",
+        "T1114",
+        "T1190",
+        "T1210",
+        "T1212",
+        "T1505.003",
+        "T1518.001",
+        "T1550.001",
+        "T1552.001",
+        "T1552.004",
+        "T1552.005",
+        "T1555",
+        "T1558.001",
+        "T1566.002",
+        "T1572",
+        "T1587.001"
       ],
       "targeted_sectors": [
 
@@ -59091,6 +59098,18 @@
       "title": "2026 U.S. Water Utilities Attacks",
       "mitre_id": "C0066",
       "permalink": "/campaigns/C0066/"
+    },
+    {
+      "kind": "campaign",
+      "title": "2026 Attacks on Refrigeration Systems",
+      "mitre_id": "C0067",
+      "permalink": "/campaigns/C0067/"
+    },
+    {
+      "kind": "campaign",
+      "title": "Hugging Face Agent Intrusion Campaign",
+      "mitre_id": "C0068",
+      "permalink": "/campaigns/C0068/"
     }
   ]
 }

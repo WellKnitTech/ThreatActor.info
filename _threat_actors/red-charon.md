@@ -1,7 +1,7 @@
 ---
 layout: threat_actor
 title: "Red Charon"
-aliases: ["Red Charon"]
+aliases: ["Red Charon","Chimera","G0114"]
 description: "Throughout 2019, multiple companies in the Taiwan high-tech ecosystem were victims of an advanced persistent threat (APT) attack. Due to these APT attacks having similar behavior profiles (similar adve"
 permalink: /red-charon/
 ---

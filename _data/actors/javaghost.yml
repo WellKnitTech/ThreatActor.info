@@ -13,7 +13,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "javaghost"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/javaghost"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "eedb23e9-49f4-45ad-90b6-9ff3e9d7e2b6"
   misp_galaxy:
     meta_keys: ["refs","name-attribution"]
@@ -28,4 +28,4 @@ provenance:
     source_name: "Wiz Cloud Threat Landscape"
     source_record_id: "threat-actor--4b827fef-0961-574e-975d-8167e370e318"
     source_record_modified: "2026-07-24T13:28:00.000Z"
-    source_retrieved_at: "2026-12-20T08:47:51Z"
+    source_retrieved_at: "2026-12-27T09:33:32Z"

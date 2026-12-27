@@ -388,6 +388,9 @@ sources:
 - source: mitre-attack
   imported_at: '2026-12-20T08:57:13Z'
   dataset_url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
+- source: mitre-attack
+  imported_at: '2026-12-27T09:45:19Z'
+  dataset_url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
 provenance:
   apt_groups_operations:
     sheet_id: 1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU
@@ -397,12 +400,12 @@ provenance:
     - https://dragos.com/blog/industry-news/the-state-of-threats-to-electric-entities-in-north-america/
     - https://www.crowdstrike.com/blog/who-is-pioneer-kitten/
     - https://us-cert.cisa.gov/ncas/alerts/aa20-259a
-    source_retrieved_at: '2026-12-20T08:57:35Z'
+    source_retrieved_at: '2026-12-27T09:45:31Z'
     tab_name: iran
   dragos_threat_groups:
     source_name: Dragos Threat Groups
     source_dataset_url: https://www.dragos.com/threat-groups
-    source_retrieved_at: '2026-12-20T08:56:55Z'
+    source_retrieved_at: '2026-12-27T09:45:01Z'
     source_record_id: PARISITE
     source_urls:
     - https://www.dragos.com/threat/parisite
@@ -411,7 +414,7 @@ provenance:
     - G0117
     source_dataset_url: https://apt.etda.or.th/cgi-bin/getmisp.cgi?o=g
     source_record_id: 9d13d133-e25a-4de0-8952-6b0cbdb92899
-    source_retrieved_at: '2026-12-20T08:48:06Z'
+    source_retrieved_at: '2026-12-27T09:33:45Z'
     source_transforms:
     - normalized-name
     - deduplicated-aliases
@@ -448,7 +451,7 @@ provenance:
     source_dataset_url: https://malpedia.caad.fkie.fraunhofer.de/api/get/actors
     source_record_id: fox_kitten
     source_record_url: https://malpedia.caad.fkie.fraunhofer.de/actor/fox_kitten
-    source_retrieved_at: '2026-12-20T08:57:28Z'
+    source_retrieved_at: '2026-12-27T09:45:25Z'
     source_uuid: bfb0bc20-5bdf-47ff-b07f-dbd9a3cb9772
   microsoft_threat_actor_list:
     license_status: Microsoft publishes this workbook for public reuse and regular
@@ -457,7 +460,7 @@ provenance:
     origin_category: Iran
     source_dataset_url: https://download.microsoft.com/download/4/5/2/45208247-c1e9-432d-a9a2-1554d81074d9/microsoft-threat-actor-list.xlsx
     source_record_id: lemonsandstorm
-    source_retrieved_at: '2026-12-20T08:48:23Z'
+    source_retrieved_at: '2026-12-27T09:34:07Z'
   misp_galaxy:
     meta_keys:
     - country
@@ -490,19 +493,19 @@ provenance:
     - 678bc24d-a5c3-4ddd-9292-40958afa3492
     source_retrieved_at: '2026-12-20T08:57:24Z'
   mitre:
-    attack_version: '20.1'
+    attack_version: '20.2'
     attack_version_by_domain:
-      enterprise: '20.1'
-      ics: '20.1'
-      mobile: '20.1'
-    relationships_imported_at: '2026-12-20T08:57:13Z'
+      enterprise: '20.2'
+      ics: '20.2'
+      mobile: '20.2'
+    relationships_imported_at: '2026-12-27T09:45:19Z'
     source_dataset_url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
     source_dataset_urls:
       enterprise: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
       ics: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack.json
       mobile: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack.json
     source_record_id: G0117
-    source_retrieved_at: '2026-12-20T08:57:13Z'
+    source_retrieved_at: '2026-12-27T09:45:19Z'
     stix_intrusion_set_id: intrusion-set--c21dd6f1-1364-4a70-a1f7-783080ec34ee
   ransomware_vulnerability_matrix:
     actor_roles:
@@ -672,7 +675,7 @@ provenance:
       and are treated as secondary, community-curated leads requiring independent
       verification before operational use.
     source_dataset_url: https://github.com/RedDrip7/APT_Digital_Weapon
-    source_retrieved_at: '2026-12-20T08:57:40Z'
+    source_retrieved_at: '2026-12-27T09:45:35Z'
   source_dataset_url: https://www.ransomlook.io/api/groups
   source_record_id: pay2key
   source_retrieved_at: '2026-12-20T08:55:54Z'

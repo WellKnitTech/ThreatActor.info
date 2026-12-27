@@ -13,7 +13,7 @@ provenance:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "water_curupira"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/water_curupira"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "a36266ce-2374-472a-a715-13b99e38e74e"
   misp_galaxy:
     meta_keys: ["refs","group_attack_id","observed_motivations","owner","source","tags"]

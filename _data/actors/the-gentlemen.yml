@@ -140,12 +140,15 @@ sources:
   - source: "mitre-attack"
     imported_at: "2026-12-20T08:57:13Z"
     dataset_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
+  - source: "mitre-attack"
+    imported_at: "2026-12-27T09:45:19Z"
+    dataset_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 provenance:
   malpedia:
     source_dataset_url: "https://malpedia.caad.fkie.fraunhofer.de/api/get/actors"
     source_record_id: "the_gentlemen"
     source_record_url: "https://malpedia.caad.fkie.fraunhofer.de/actor/the_gentlemen"
-    source_retrieved_at: "2026-12-20T08:57:28Z"
+    source_retrieved_at: "2026-12-27T09:45:25Z"
     source_uuid: "1c047671-227b-466f-9929-37df40abd485"
   microsoft_threat_actor_list:
     categories: ["Financially motivated"]
@@ -154,7 +157,7 @@ provenance:
     origin_category: "Financially motivated"
     source_dataset_url: "https://download.microsoft.com/download/4/5/2/45208247-c1e9-432d-a9a2-1554d81074d9/microsoft-threat-actor-list.xlsx"
     source_record_id: "storm2697"
-    source_retrieved_at: "2026-12-20T08:48:23Z"
+    source_retrieved_at: "2026-12-27T09:34:07Z"
   misp_galaxy:
     meta_keys: ["refs","links","name-attribution"]
     source_cluster: "threat-actor.json"
@@ -164,19 +167,19 @@ provenance:
     source_record_ids: ["1c047671-227b-466f-9929-37df40abd485","fafe7e51-a0bb-57e4-ae61-1bd83907fc28"]
     source_retrieved_at: "2026-12-20T08:57:23Z"
   mitre:
-    attack_version: "20.1"
+    attack_version: "20.2"
     attack_version_by_domain:
-      enterprise: "20.1"
-      ics: "20.1"
-      mobile: "20.1"
-    relationships_imported_at: "2026-12-20T08:57:13Z"
+      enterprise: "20.2"
+      ics: "20.2"
+      mobile: "20.2"
+    relationships_imported_at: "2026-12-27T09:45:19Z"
     source_dataset_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
     source_dataset_urls:
       enterprise: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
       ics: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack.json"
       mobile: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack.json"
     source_record_id: "G1058"
-    source_retrieved_at: "2026-12-20T08:57:13Z"
+    source_retrieved_at: "2026-12-27T09:45:19Z"
     stix_intrusion_set_id: "intrusion-set--973abd91-322f-4756-94b6-67381c4089b3"
   ransomware_tool_matrix:
     references:
