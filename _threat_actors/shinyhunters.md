@@ -298,5 +298,5 @@ ShinyHunters is a cyber criminal collective that has been active since at least 
 - [FBI Removes Accenture Contractor After Patch Failure Led to ShinyHunters Breach](https://thehackernews.com/2026/10/fbi-removes-accenture-contractor-after.html)
   The Hacker News — 2026-10-06 — tags: breach
 
-*20 matched articles total. [Browse all security news](/news/archive/).* 
+*20 matched articles total. [Browse all security news](/news/archive/).*
 

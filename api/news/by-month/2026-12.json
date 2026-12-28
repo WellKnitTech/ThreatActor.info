@@ -1,7 +1,103 @@
 {
   "month": "2026-12",
-  "item_count": 396,
+  "item_count": 402,
   "items": [
+    {
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "link": "https://securityweek.com/blackboard-breach-triggers-global-learning-platform-outage",
+      "canonical_url": "https://securityweek.com/blackboard-breach-triggers-global-learning-platform-outage",
+      "date": "2026-12-28T09:04:53Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "link": "https://securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026",
+      "canonical_url": "https://securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026",
+      "date": "2026-12-28T05:41:08Z",
+      "source": "SecurityWeek",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "canonical_url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "date": "2026-12-28T04:34:56Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+        "breach"
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "canonical_url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "date": "2026-12-28T04:16:20Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "canonical_url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "date": "2026-12-28T03:49:24Z",
+      "source": "The Hacker News",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Turn Zero-Day Intelligence into Verified Protection",
+      "link": "https://blog.checkpoint.com/security/zero-day-response-and-safe-remediation-check-point",
+      "canonical_url": "https://blog.checkpoint.com/security/zero-day-response-and-safe-remediation-check-point",
+      "date": "2026-12-27T13:00:06Z",
+      "source": "Check Point",
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
     {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
       "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
