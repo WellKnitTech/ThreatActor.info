@@ -30,3 +30,9 @@ It’s directed to English speaking users, therefore is able to infect worldwide
 ## References
 *References pending cataloguing.*
 
+## Recent News
+*Latest articles from security news feeds mentioning this actor.*
+
+- [Industrial Automation Giant Phoenix Contact Hit by Cyberattack](https://securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack)
+  SecurityWeek — 2026-12-29
+

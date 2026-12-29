@@ -1,5 +1,281 @@
 [
   {
+    "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+    "link": "https://securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack",
+    "canonical_url": "https://securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack",
+    "date": "2026-12-29T08:22:46Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+      {
+        "name": "RIP (Phoenix) Ransomware",
+        "url": "/rip-phoenix-ransomware",
+        "matched_alias": "phoenix"
+      }
+    ]
+  },
+  {
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "date": "2026-12-29T07:50:25Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "canonical_url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "date": "2026-12-29T04:18:04Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+    "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+    "canonical_url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+    "date": "2026-12-29T04:07:44Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+      "breach"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+    "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "canonical_url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "date": "2026-12-29T03:48:40Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+      "breach"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+    "canonical_url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+    "date": "2026-12-29T03:36:54Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+    "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "canonical_url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "date": "2026-12-29T03:17:05Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+      "breach"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "University of Arizona delays classes after cyberattack",
+    "link": "https://therecord.media/arizona-cyberattack-university-ai",
+    "canonical_url": "https://therecord.media/arizona-cyberattack-university-ai",
+    "date": "2026-12-28T19:15:00Z",
+    "source": "The Record",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Cyberattack disrupts access to hundreds of scientific journals",
+    "link": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+    "canonical_url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+    "date": "2026-12-28T18:59:00Z",
+    "source": "The Record",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+    "link": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+    "canonical_url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+    "date": "2026-12-28T17:15:00Z",
+    "source": "The Record",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+    "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+    "canonical_url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+    "date": "2026-12-28T17:00:39Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+      "breach"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+    "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "canonical_url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "date": "2026-12-28T16:09:24Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+    "link": "https://therecord.media/france-cyberattack-ransomware-anubis",
+    "canonical_url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+    "date": "2026-12-28T14:45:00Z",
+    "source": "The Record",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+    "link": "https://securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users",
+    "canonical_url": "https://securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users",
+    "date": "2026-12-28T12:15:22Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+      "breach"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+    "link": "https://cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "date": "2026-12-28T12:00:00Z",
+    "source": "CISA Advisories",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "What happens after infection? A look at common C2 communication methods",
+    "link": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579",
+    "canonical_url": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579",
+    "date": "2026-12-28T11:00:16Z",
+    "source": "Securelist",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+    "link": "https://securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack",
+    "canonical_url": "https://securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack",
+    "date": "2026-12-28T09:57:23Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
     "title": "Blackboard Breach Triggers Global Learning Platform Outage",
     "link": "https://securityweek.com/blackboard-breach-triggers-global-learning-platform-outage",
     "canonical_url": "https://securityweek.com/blackboard-breach-triggers-global-learning-platform-outage",
@@ -10,6 +286,22 @@
     ],
     "tags": [
       "breach"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Critical Zero-Day in PaperCut NG/MF Under Active Exploitation",
+    "link": "https://labs.beazley.security/advisories/BSL-A1277",
+    "canonical_url": "https://labs.beazley.security/advisories/BSL-A1277",
+    "date": "2026-12-28T08:00:00Z",
+    "source": "Beazley Security Labs Advisories",
+    "cves": [
+
+    ],
+    "tags": [
+
     ],
     "actors": [
 
@@ -309,6 +601,22 @@
     "canonical_url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
     "date": "2026-12-24T09:24:16Z",
     "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Seven Themes That Will Shape Cybersecurity in 2027",
+    "link": "https://paloaltonetworks.com/blog/2026/12/seven-themes-that-will-shape-cybersecurity-in-2027",
+    "canonical_url": "https://paloaltonetworks.com/blog/2026/12/seven-themes-that-will-shape-cybersecurity-in-2027",
+    "date": "2026-12-24T09:14:05Z",
+    "source": "Palo Alto Networks",
     "cves": [
 
     ],
@@ -1944,22 +2252,6 @@
     "canonical_url": "https://wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks",
     "date": "2026-12-17T12:00:00Z",
     "source": "Wired Security",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-    "link": "https://cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "date": "2026-12-17T12:00:00Z",
-    "source": "CISA Advisories",
     "cves": [
 
     ],
@@ -7849,308 +8141,6 @@
     "canonical_url": "https://therecord.media/gta-vi-hacker-arion-kurtaj-released-on-license",
     "date": "2026-11-24T00:00:00Z",
     "source": "The Record",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "FBI reportedly facing second data breach involving National Crime Information Center",
-    "link": "https://therecord.media/fbi-cyberattack-data-breach",
-    "canonical_url": "https://therecord.media/fbi-cyberattack-data-breach",
-    "date": "2026-11-23T18:30:00Z",
-    "source": "The Record",
-    "cves": [
-
-    ],
-    "tags": [
-      "breach"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors",
-    "link": "https://darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors",
-    "canonical_url": "https://darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors",
-    "date": "2026-11-23T17:45:52Z",
-    "source": "DarkReading",
-    "cves": [
-
-    ],
-    "tags": [
-      "ransomware"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "N-able Patches Critical Flaw Discovered After Mail Assure Cyberattack ",
-    "link": "https://securityweek.com/n-able-patches-critical-flaw-disclosed-after-mail-assure-cyberattack",
-    "canonical_url": "https://securityweek.com/n-able-patches-critical-flaw-disclosed-after-mail-assure-cyberattack",
-    "date": "2026-11-23T15:06:49Z",
-    "source": "SecurityWeek",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "phpAfterShell Vulnerability Revives PHP2Shell’s Attack Path",
-    "link": "https://securityweek.com/phpaftershell-vulnerability-revives-php2shells-attack-path",
-    "canonical_url": "https://securityweek.com/phpaftershell-vulnerability-revives-php2shells-attack-path",
-    "date": "2026-11-23T13:58:07Z",
-    "source": "SecurityWeek",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "GL.iNet Routers, KVMs Compromised via Remote Management Service Flaw",
-    "link": "https://securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw",
-    "canonical_url": "https://securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw",
-    "date": "2026-11-23T13:26:22Z",
-    "source": "SecurityWeek",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
-    "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-    "canonical_url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-    "date": "2026-11-23T12:41:04Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
-    "link": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
-    "canonical_url": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
-    "date": "2026-11-23T12:28:09Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-      "breach"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "AI Inference Providers Failed to Detect Hacking and Prompt Theft, Says Dragos",
-    "link": "https://securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos",
-    "canonical_url": "https://securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos",
-    "date": "2026-11-23T12:16:20Z",
-    "source": "SecurityWeek",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "OXLoader abuses DLL hijacking to distribute different malware families",
-    "link": "https://malwarebytes.com/blog/threat-intel/2026/11/oxloader-abuses-dll-hijacking-to-distribute-different-malware-families",
-    "canonical_url": "https://malwarebytes.com/blog/threat-intel/2026/11/oxloader-abuses-dll-hijacking-to-distribute-different-malware-families",
-    "date": "2026-11-23T11:35:39Z",
-    "source": "Malwarebytes",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
-    "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
-    "canonical_url": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
-    "date": "2026-11-23T09:11:56Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
-    "link": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html",
-    "canonical_url": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html",
-    "date": "2026-11-23T09:04:08Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Critical Authentication Bypass Vulnerability in VMware vCenter Server Under Active Exploitation (CVE-2026-123890)",
-    "link": "https://labs.beazley.security/advisories/BSL-A1252",
-    "canonical_url": "https://labs.beazley.security/advisories/BSL-A1252",
-    "date": "2026-11-23T06:00:00Z",
-    "source": "Beazley Security Labs Advisories",
-    "cves": [
-      "CVE-2026-123890"
-    ],
-    "tags": [
-      "cve"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
-    "link": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-    "canonical_url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-    "date": "2026-11-22T05:03:41Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day",
-    "link": "https://securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day",
-    "canonical_url": "https://securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day",
-    "date": "2026-11-21T12:08:50Z",
-    "source": "SecurityWeek",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-    "link": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-    "canonical_url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-    "date": "2026-11-21T11:03:17Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge",
-    "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
-    "canonical_url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
-    "date": "2026-11-21T08:49:13Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
-    "link": "https://darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
-    "canonical_url": "https://darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
-    "date": "2026-11-20T21:03:27Z",
-    "source": "DarkReading",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-      {
-        "name": "Dragonfly",
-        "url": "/apt0035",
-        "matched_alias": "castle"
-      },
-      {
-        "name": "ENERGETIC BEAR",
-        "url": "/energetic-bear",
-        "matched_alias": "castle"
-      },
-      {
-        "name": "UTA0178",
-        "url": "/uta0178",
-        "matched_alias": "armory castle"
-      }
-    ]
-  },
-  {
-    "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-    "link": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate",
-    "canonical_url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate",
-    "date": "2026-11-20T20:59:08Z",
-    "source": "Ars Technica",
     "cves": [
 
     ],
