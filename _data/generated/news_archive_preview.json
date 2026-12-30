@@ -1,5 +1,185 @@
 [
   {
+    "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+    "link": "https://securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks",
+    "canonical_url": "https://securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks",
+    "date": "2026-12-30T08:22:42Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "canonical_url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "date": "2026-12-30T07:57:59Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+    "link": "https://securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people",
+    "canonical_url": "https://securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people",
+    "date": "2026-12-30T07:23:20Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+      "breach"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "canonical_url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "date": "2026-12-30T05:18:45Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+      "breach"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+    "link": "https://securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code",
+    "canonical_url": "https://securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code",
+    "date": "2026-12-29T17:58:28Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "canonical_url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "date": "2026-12-29T16:11:48Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+      {
+        "name": "Christmas",
+        "url": "/christmas",
+        "matched_alias": "christmas"
+      }
+    ]
+  },
+  {
+    "title": "Citrix says breach exposed customers’ device management credentials",
+    "link": "https://therecord.media/citrix-cyberattack-breach-cloud",
+    "canonical_url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+    "date": "2026-12-29T13:30:00Z",
+    "source": "The Record",
+    "cves": [
+
+    ],
+    "tags": [
+      "breach"
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+    "canonical_url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+    "date": "2026-12-29T12:03:05Z",
+    "source": "The Hacker News",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "link": "https://cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "date": "2026-12-29T12:00:00Z",
+    "source": "CISA Advisories",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+    "link": "https://securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability",
+    "canonical_url": "https://securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability",
+    "date": "2026-12-29T10:50:00Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
+    "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+    "link": "https://securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure",
+    "canonical_url": "https://securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure",
+    "date": "2026-12-29T10:25:43Z",
+    "source": "SecurityWeek",
+    "cves": [
+
+    ],
+    "tags": [
+
+    ],
+    "actors": [
+
+    ]
+  },
+  {
     "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
     "link": "https://securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack",
     "canonical_url": "https://securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack",
@@ -17,6 +197,22 @@
         "url": "/rip-phoenix-ransomware",
         "matched_alias": "phoenix"
       }
+    ]
+  },
+  {
+    "title": "Citrix Endpoint Management (CEM) Breach Exposes Sensitive Client Credentials and Data",
+    "link": "https://labs.beazley.security/advisories/BSL-A1278",
+    "canonical_url": "https://labs.beazley.security/advisories/BSL-A1278",
+    "date": "2026-12-29T08:00:00Z",
+    "source": "Beazley Security Labs Advisories",
+    "cves": [
+
+    ],
+    "tags": [
+      "breach"
+    ],
+    "actors": [
+
     ]
   },
   {
@@ -782,22 +978,6 @@
     ],
     "tags": [
       "breach"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-    "link": "https://cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-    "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-    "date": "2026-12-23T12:00:00Z",
-    "source": "CISA Advisories",
-    "cves": [
-
-    ],
-    "tags": [
-
     ],
     "actors": [
 
@@ -7973,182 +8153,6 @@
         "url": "/shinyhunters",
         "matched_alias": "shinyhunters"
       }
-    ]
-  },
-  {
-    "title": "Rapid7 Analysis: VMware vCenter SRP Authentication Bypass to Root (CVE-2026-123890)",
-    "link": "https://rapid7.com/blog/post/ra-rapid7-analysis-vmware-vcenter-srp-authentication-bypass-to-root-cve-2026-123890",
-    "canonical_url": "https://rapid7.com/blog/post/ra-rapid7-analysis-vmware-vcenter-srp-authentication-bypass-to-root-cve-2026-123890",
-    "date": "2026-11-24T13:01:25Z",
-    "source": "Rapid7",
-    "cves": [
-      "CVE-2026-123890"
-    ],
-    "tags": [
-      "cve"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Darknet Forums Are Fragmenting as Observed Breach Activity Rises",
-    "link": "https://blog.checkpoint.com/security/darknet-forums-are-fragmenting-as-observed-breach-activity-rises",
-    "canonical_url": "https://blog.checkpoint.com/security/darknet-forums-are-fragmenting-as-observed-breach-activity-rises",
-    "date": "2026-11-24T13:00:10Z",
-    "source": "Check Point",
-    "cves": [
-
-    ],
-    "tags": [
-      "breach"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Volant Manticore: New Iranian Threat Group Expands Cyber Espionage Across Europe and the Middle East",
-    "link": "https://blog.checkpoint.com/security/volant-manticore-new-iranian-threat-group-expands-cyber-espionage-across-europe-and-the-middle-east",
-    "canonical_url": "https://blog.checkpoint.com/security/volant-manticore-new-iranian-threat-group-expands-cyber-espionage-across-europe-and-the-middle-east",
-    "date": "2026-11-24T13:00:07Z",
-    "source": "Check Point",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap",
-    "link": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
-    "canonical_url": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
-    "date": "2026-11-24T12:42:09Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-    "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input",
-    "canonical_url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input",
-    "date": "2026-11-24T12:30:05Z",
-    "source": "Ars Technica",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO",
-    "link": "https://securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco",
-    "canonical_url": "https://securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco",
-    "date": "2026-11-24T11:50:21Z",
-    "source": "SecurityWeek",
-    "cves": [
-
-    ],
-    "tags": [
-      "breach"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking",
-    "link": "https://securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking",
-    "canonical_url": "https://securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking",
-    "date": "2026-11-24T10:44:44Z",
-    "source": "SecurityWeek",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-    "link": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-    "canonical_url": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-    "date": "2026-11-24T06:02:45Z",
-    "source": "The Hacker News",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Critical Remote Code Execution Vulnerability in Drupal Core Under Active Exploitation (CVE-2026-132165)",
-    "link": "https://labs.beazley.security/advisories/BSL-A1253",
-    "canonical_url": "https://labs.beazley.security/advisories/BSL-A1253",
-    "date": "2026-11-24T06:00:00Z",
-    "source": "Beazley Security Labs Advisories",
-    "cves": [
-      "CVE-2026-132165"
-    ],
-    "tags": [
-      "cve"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "Hackers breach Austrian Foreign Ministry website, access diplomats' contact details",
-    "link": "https://therecord.media/austrian-foreign-ministry-says-website-hacked",
-    "canonical_url": "https://therecord.media/austrian-foreign-ministry-says-website-hacked",
-    "date": "2026-11-24T00:00:00Z",
-    "source": "The Record",
-    "cves": [
-
-    ],
-    "tags": [
-      "breach"
-    ],
-    "actors": [
-
-    ]
-  },
-  {
-    "title": "‘Grand Theft Auto VI’ hacker sentenced to seven years, released the same day",
-    "link": "https://therecord.media/gta-vi-hacker-arion-kurtaj-released-on-license",
-    "canonical_url": "https://therecord.media/gta-vi-hacker-arion-kurtaj-released-on-license",
-    "date": "2026-11-24T00:00:00Z",
-    "source": "The Record",
-    "cves": [
-
-    ],
-    "tags": [
-
-    ],
-    "actors": [
-
     ]
   }
 ]
