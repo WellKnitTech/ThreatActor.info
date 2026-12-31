@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-30T09:00:19Z",
+  "updated": "2026-12-31T08:58:14Z",
   "window_days": 14,
   "display_items": 100,
-  "item_count_total": 1412,
+  "item_count_total": 1423,
   "item_count": 100,
   "retention": "additive_archive",
   "archive_dir": "data/news/archive",
@@ -29,7 +29,7 @@
     },
     {
       "month": "2026-12",
-      "item_count": 431,
+      "item_count": 442,
       "path": "data/news/archive/2026-12.json"
     }
   ],
@@ -62,256 +62,443 @@
     "BleepingComputer": {
       "ok": true,
       "items": 15,
-      "latency_ms": 598,
-      "fetch_ms": 186,
+      "latency_ms": 947,
+      "fetch_ms": 146,
       "parse_ms": 11,
       "url": "https://feeds.feedburner.com/BleepingComputer",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:44Z",
+      "last_success_at": "2026-12-31T08:55:54Z",
       "unhealthy": false
     },
     "The Hacker News": {
       "ok": true,
       "items": 15,
-      "latency_ms": 370,
-      "fetch_ms": 245,
-      "parse_ms": 111,
+      "latency_ms": 392,
+      "fetch_ms": 263,
+      "parse_ms": 127,
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:44Z",
+      "last_success_at": "2026-12-31T08:55:54Z",
       "unhealthy": false
     },
     "KrebsOnSecurity": {
       "ok": true,
       "items": 10,
-      "latency_ms": 371,
-      "fetch_ms": 335,
-      "parse_ms": 31,
+      "latency_ms": 387,
+      "fetch_ms": 111,
+      "parse_ms": 263,
       "url": "https://krebsonsecurity.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:44Z",
+      "last_success_at": "2026-12-31T08:55:54Z",
       "unhealthy": false
     },
     "DarkReading": {
       "ok": true,
       "items": 15,
-      "latency_ms": 1433,
-      "fetch_ms": 1425,
+      "latency_ms": 608,
+      "fetch_ms": 600,
       "parse_ms": 6,
       "url": "https://www.darkreading.com/rss.xml",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:45Z",
+      "last_success_at": "2026-12-31T08:55:54Z",
       "unhealthy": false
     },
     "SecurityWeek": {
       "ok": true,
       "items": 10,
-      "latency_ms": 353,
-      "fetch_ms": 106,
-      "parse_ms": 233,
+      "latency_ms": 391,
+      "fetch_ms": 146,
+      "parse_ms": 238,
       "url": "https://www.securityweek.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:44Z",
+      "last_success_at": "2026-12-31T08:55:54Z",
       "unhealthy": false
     },
     "The Record": {
       "ok": true,
       "items": 5,
-      "latency_ms": 374,
-      "fetch_ms": 368,
-      "parse_ms": 3,
+      "latency_ms": 393,
+      "fetch_ms": 261,
+      "parse_ms": 130,
       "url": "https://therecord.media/feed",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:44Z",
+      "last_success_at": "2026-12-31T08:55:54Z",
       "unhealthy": false
     },
     "CISA Advisories": {
       "ok": true,
       "items": 15,
-      "latency_ms": 165,
-      "fetch_ms": 136,
-      "parse_ms": 17,
+      "latency_ms": 63,
+      "fetch_ms": 44,
+      "parse_ms": 14,
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:44Z",
+      "last_success_at": "2026-12-31T08:55:54Z",
       "unhealthy": false
     },
     "Microsoft Security": {
       "ok": true,
       "items": 10,
-      "latency_ms": 90,
-      "fetch_ms": 81,
-      "parse_ms": 7,
+      "latency_ms": 134,
+      "fetch_ms": 123,
+      "parse_ms": 6,
       "url": "https://www.microsoft.com/en-us/security/blog/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:44Z",
+      "last_success_at": "2026-12-31T08:55:54Z",
       "unhealthy": false
     },
     "Cisco Talos": {
       "ok": true,
       "items": 15,
-      "latency_ms": 165,
+      "latency_ms": 164,
       "fetch_ms": 155,
-      "parse_ms": 10,
+      "parse_ms": 8,
       "url": "https://blog.talosintelligence.com/rss/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:44Z",
+      "last_success_at": "2026-12-31T08:55:54Z",
       "unhealthy": false
     },
     "Securelist": {
       "ok": true,
       "items": 10,
-      "latency_ms": 1263,
-      "fetch_ms": 1250,
-      "parse_ms": 13,
+      "latency_ms": 1301,
+      "fetch_ms": 1290,
+      "parse_ms": 11,
       "url": "https://securelist.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:45Z",
+      "last_success_at": "2026-12-31T08:55:55Z",
       "unhealthy": false
     },
     "Malwarebytes": {
       "ok": true,
       "items": 15,
-      "latency_ms": 226,
-      "fetch_ms": 218,
-      "parse_ms": 7,
+      "latency_ms": 151,
+      "fetch_ms": 142,
+      "parse_ms": 8,
       "url": "https://www.malwarebytes.com/blog/feed",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:44Z",
+      "last_success_at": "2026-12-31T08:55:54Z",
       "unhealthy": false
     },
     "Unit 42": {
       "ok": true,
       "items": 15,
-      "latency_ms": 195,
-      "fetch_ms": 185,
+      "latency_ms": 123,
+      "fetch_ms": 113,
       "parse_ms": 10,
       "url": "https://unit42.paloaltonetworks.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:44Z",
+      "last_success_at": "2026-12-31T08:55:54Z",
       "unhealthy": false
     },
     "Palo Alto Networks": {
       "ok": true,
       "items": 10,
-      "latency_ms": 421,
-      "fetch_ms": 403,
-      "parse_ms": 17,
+      "latency_ms": 205,
+      "fetch_ms": 198,
+      "parse_ms": 6,
       "url": "https://blog.paloaltonetworks.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:44Z",
+      "last_success_at": "2026-12-31T08:55:54Z",
       "unhealthy": false
     },
     "Elastic Security": {
       "ok": true,
       "items": 15,
-      "latency_ms": 309,
-      "fetch_ms": 298,
-      "parse_ms": 10,
+      "latency_ms": 222,
+      "fetch_ms": 212,
+      "parse_ms": 9,
       "url": "https://www.elastic.co/security-labs/rss/feed.xml",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:44Z",
+      "last_success_at": "2026-12-31T08:55:54Z",
       "unhealthy": false
     },
     "Cloudflare": {
       "ok": true,
       "items": 15,
-      "latency_ms": 122,
-      "fetch_ms": 111,
-      "parse_ms": 11,
+      "latency_ms": 128,
+      "fetch_ms": 117,
+      "parse_ms": 10,
       "url": "https://blog.cloudflare.com/rss/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:44Z",
+      "last_success_at": "2026-12-31T08:55:54Z",
       "unhealthy": false
     },
     "Check Point": {
       "ok": true,
       "items": 10,
-      "latency_ms": 167,
-      "fetch_ms": 161,
-      "parse_ms": 6,
+      "latency_ms": 94,
+      "fetch_ms": 88,
+      "parse_ms": 5,
       "url": "https://blog.checkpoint.com/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:44Z",
+      "last_success_at": "2026-12-31T08:55:54Z",
       "unhealthy": false
     },
     "SentinelOne": {
       "ok": true,
       "items": 10,
-      "latency_ms": 284,
-      "fetch_ms": 275,
-      "parse_ms": 7,
+      "latency_ms": 217,
+      "fetch_ms": 211,
+      "parse_ms": 5,
       "url": "https://www.sentinelone.com/blog/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:44Z",
+      "last_success_at": "2026-12-31T08:55:54Z",
       "unhealthy": false
     },
     "Rapid7": {
       "ok": true,
       "items": 15,
-      "latency_ms": 298,
-      "fetch_ms": 290,
-      "parse_ms": 8,
+      "latency_ms": 260,
+      "fetch_ms": 252,
+      "parse_ms": 7,
       "url": "https://www.rapid7.com/blog/rss",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:44Z",
+      "last_success_at": "2026-12-31T08:55:54Z",
       "unhealthy": false
     },
     "Ars Technica": {
       "ok": true,
       "items": 15,
-      "latency_ms": 487,
-      "fetch_ms": 476,
-      "parse_ms": 11,
+      "latency_ms": 757,
+      "fetch_ms": 745,
+      "parse_ms": 10,
       "url": "https://arstechnica.com/security/rss",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:45Z",
+      "last_success_at": "2026-12-31T08:55:55Z",
       "unhealthy": false
     },
     "TechCrunch": {
       "ok": true,
       "items": 15,
-      "latency_ms": 89,
-      "fetch_ms": 81,
-      "parse_ms": 8,
+      "latency_ms": 107,
+      "fetch_ms": 85,
+      "parse_ms": 22,
       "url": "https://techcrunch.com/tag/security/feed/",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:44Z",
+      "last_success_at": "2026-12-31T08:55:54Z",
       "unhealthy": false
     },
     "Wired Security": {
       "ok": true,
       "items": 15,
-      "latency_ms": 116,
-      "fetch_ms": 108,
+      "latency_ms": 87,
+      "fetch_ms": 80,
       "parse_ms": 7,
       "url": "https://www.wired.com/feed/category/security/latest/rss",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:44Z",
+      "last_success_at": "2026-12-31T08:55:54Z",
       "unhealthy": false
     },
     "Beazley Security Labs Articles": {
       "ok": true,
       "items": 10,
-      "latency_ms": 398,
-      "fetch_ms": 391,
-      "parse_ms": 6,
+      "latency_ms": 426,
+      "fetch_ms": 421,
+      "parse_ms": 5,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:45Z",
+      "last_success_at": "2026-12-31T08:55:55Z",
       "unhealthy": false
     },
     "Beazley Security Labs Advisories": {
       "ok": true,
       "items": 10,
-      "latency_ms": 389,
-      "fetch_ms": 385,
-      "parse_ms": 4,
+      "latency_ms": 419,
+      "fetch_ms": 416,
+      "parse_ms": 3,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-30T08:57:45Z",
+      "last_success_at": "2026-12-31T08:55:55Z",
       "unhealthy": false
     }
   },
   "items": [
+    {
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "canonical_url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "date": "2026-12-31T02:17:50Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "canonical_url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "date": "2026-12-31T01:18:44Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "canonical_url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "date": "2026-12-31T01:14:13Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+      "link": "https://microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks",
+      "canonical_url": "https://microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks",
+      "date": "2026-12-30T21:00:00Z",
+      "source": "Microsoft Security",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Rhode Island cancels New Year court dates after cyberattack",
+      "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+      "canonical_url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+      "date": "2026-12-30T19:55:00Z",
+      "source": "The Record",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "link": "https://securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities",
+      "canonical_url": "https://securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities",
+      "date": "2026-12-30T17:34:33Z",
+      "source": "SecurityWeek",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "date": "2026-12-30T15:18:58Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "Slovakia confirms cyberattack on government systems",
+      "link": "https://therecord.media/slovakia-cyberattack-government-office",
+      "canonical_url": "https://therecord.media/slovakia-cyberattack-government-office",
+      "date": "2026-12-30T13:15:00Z",
+      "source": "The Record",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "5 hard lessons in cybersecurity from 2026",
+      "link": "https://malwarebytes.com/blog/ai/2026/12/5-hard-lessons-in-cybersecurity-from-2026",
+      "canonical_url": "https://malwarebytes.com/blog/ai/2026/12/5-hard-lessons-in-cybersecurity-from-2026",
+      "date": "2026-12-30T13:11:00Z",
+      "source": "Malwarebytes",
+      "weight": 1,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "link": "https://cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "canonical_url": "https://cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-30T12:00:00Z",
+      "source": "CISA Advisories",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
+    {
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "canonical_url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "date": "2026-12-30T11:42:48Z",
+      "source": "The Hacker News",
+      "weight": 2,
+      "cves": [
+
+      ],
+      "tags": [
+
+      ],
+      "actors": [
+
+      ]
+    },
     {
       "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
       "link": "https://securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks",
@@ -1834,201 +2021,6 @@
       ],
       "tags": [
 
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-      "link": "https://darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-      "canonical_url": "https://darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-      "date": "2026-12-21T21:48:37Z",
-      "source": "DarkReading",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-        "breach"
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-      "link": "https://darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
-      "canonical_url": "https://darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
-      "date": "2026-12-21T19:31:58Z",
-      "source": "DarkReading",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-      "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-      "canonical_url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-      "date": "2026-12-21T17:56:57Z",
-      "source": "The Hacker News",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-        {
-          "name": "Void Arachne",
-          "url": "/void-arachne",
-          "matched_alias": "silver fox"
-        }
-      ]
-    },
-    {
-      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-      "link": "https://wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed",
-      "canonical_url": "https://wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed",
-      "date": "2026-12-21T16:23:31Z",
-      "source": "Wired Security",
-      "weight": 1,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-        {
-          "name": "ShinyHunters",
-          "url": "/shinyhunters",
-          "matched_alias": "shinyhunters"
-        }
-      ]
-    },
-    {
-      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
-      "link": "https://therecord.media/quest-cyberattack-data-sec",
-      "canonical_url": "https://therecord.media/quest-cyberattack-data-sec",
-      "date": "2026-12-21T16:15:00Z",
-      "source": "The Record",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access",
-      "link": "https://rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access",
-      "canonical_url": "https://rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access",
-      "date": "2026-12-21T15:32:08Z",
-      "source": "Rapid7",
-      "weight": 1,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
-      "link": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-      "canonical_url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-      "date": "2026-12-21T15:00:00Z",
-      "source": "The Record",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "America's Cybersecurity Wake-Up Call",
-      "link": "https://darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
-      "canonical_url": "https://darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
-      "date": "2026-12-21T14:00:24Z",
-      "source": "DarkReading",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "2026: The Year Cybersecurity Changed Speed",
-      "link": "https://securityweek.com/2026-the-year-cybersecurity-changed-speed",
-      "canonical_url": "https://securityweek.com/2026-the-year-cybersecurity-changed-speed",
-      "date": "2026-12-21T14:00:00Z",
-      "source": "SecurityWeek",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-      "link": "https://securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people",
-      "canonical_url": "https://securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people",
-      "date": "2026-12-21T13:45:35Z",
-      "source": "SecurityWeek",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-        "breach"
-      ],
-      "actors": [
-
-      ]
-    },
-    {
-      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
-      "link": "https://therecord.media/eurostar-cyberattack-europe-trains",
-      "canonical_url": "https://therecord.media/eurostar-cyberattack-europe-trains",
-      "date": "2026-12-21T13:15:00Z",
-      "source": "The Record",
-      "weight": 2,
-      "cves": [
-
-      ],
-      "tags": [
-        "breach"
       ],
       "actors": [
 
