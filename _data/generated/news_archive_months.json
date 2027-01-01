@@ -25,8 +25,14 @@
   },
   {
     "month": "2026-12",
-    "item_count": 442,
+    "item_count": 450,
     "path": "data/news/archive/2026-12.json",
     "api_path": "/api/news/by-month/2026-12.json"
+  },
+  {
+    "month": "2027-01",
+    "item_count": 4,
+    "path": "data/news/archive/2027-01.json",
+    "api_path": "/api/news/by-month/2027-01.json"
   }
 ]
